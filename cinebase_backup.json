@@ -16802,50 +16802,6 @@
     "sagaName": null
   },
   {
-    "id": 1297,
-    "title": "Pixels",
-    "year": "2015",
-    "duration": "105 minutos",
-    "director": "Chris Columbus",
-    "actors": [
-      {
-        "name": "Adam Sandler",
-        "photo": "https://image.tmdb.org/t/p/w185/iTMnXrPfC1rmom6a9q4hy6YSJWG.jpg"
-      },
-      {
-        "name": "Kevin James",
-        "photo": "https://image.tmdb.org/t/p/w185/dqyUARUWykoMT3eRDgy7vmQY5PG.jpg"
-      },
-      {
-        "name": "Michelle Monaghan",
-        "photo": "https://image.tmdb.org/t/p/w185/uK1qhSzKd9gkDh3p1H5e2PWMYyH.jpg"
-      },
-      {
-        "name": "Peter Dinklage",
-        "photo": "https://image.tmdb.org/t/p/w185/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
-      },
-      {
-        "name": "Josh Gad",
-        "photo": "https://image.tmdb.org/t/p/w185/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
-      }
-    ],
-    "genre": "Acción, Comedia, Ciencia ficción, Aventura, Fantasía",
-    "rating": "5.8",
-    "telegramLink": "https://t.me/c/2474087426/1297",
-    "fileMessageId": "https://t.me/c/2474087426/1298",
-    "fileName": "Pixels (2015).mp4",
-    "fileSize": "1,87 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Pixels cuenta como unos extraterrestres malinterpretan las imágenes de las máquinas recreativas como una declaración de guerra y deciden atacar la tierra, empleando dichos juegos como modelos para el asalto. El presidente de EEUU, Will Cooper (Kevin James), recurre entonces a su gran amigo de la infancia y campeón de las maquinitas de los años 80, Sam Brenner (Adam Sandler), quien actualmente trabaja como instalador de sistemas de home cinema, para encabezar un equipo de expertos jugadores de su época (Dinklage y Gad) cuya misión será derrotar a los extraterrestres y salvar al planeta. Monaghan interpreta al experto en armas del equipo.",
-    "cover": "https://image.tmdb.org/t/p/w500/d45faoiDeZsrdIdYpLy34vtYf3S.jpg",
-    "trailerKey": "Lo9IWjUnMeo",
-    "ageRatingSpain": "7",
-    "tmdbId": 257344,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 1309,
     "title": "Buscando a Eva",
     "year": "1999",
@@ -16930,50 +16886,6 @@
     "trailerKey": "3CHwXQjDM4Q",
     "ageRatingSpain": "12",
     "tmdbId": 544,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 1318,
-    "title": "Novio de alquiler",
-    "year": "1997",
-    "duration": "95 minutos",
-    "director": "Glenn Gordon Caron",
-    "actors": [
-      {
-        "name": "Jennifer Aniston",
-        "photo": "https://image.tmdb.org/t/p/w185/PBSCmHDFdCMBhjx0EbXpTw4Z94.jpg"
-      },
-      {
-        "name": "Jay Mohr",
-        "photo": "https://image.tmdb.org/t/p/w185/nk9q6JdcFQMLhaElN4lpUkxuqbd.jpg"
-      },
-      {
-        "name": "Kevin Bacon",
-        "photo": "https://image.tmdb.org/t/p/w185/rjX2Oz3tCZMfSwOoIAyEhdtXnTE.jpg"
-      },
-      {
-        "name": "Olympia Dukakis",
-        "photo": "https://image.tmdb.org/t/p/w185/pwoIzB9QSjKkWORQ7SpetnxFizf.jpg"
-      },
-      {
-        "name": "Illeana Douglas",
-        "photo": "https://image.tmdb.org/t/p/w185/78apBb2tg9e3L60e0Z9Sssroq7z.jpg"
-      }
-    ],
-    "genre": "Romance, Comedia, Drama",
-    "rating": "5.9",
-    "telegramLink": "https://t.me/c/2474087426/1318",
-    "fileMessageId": "https://t.me/c/2474087426/1319",
-    "fileName": "video_1319.mp4",
-    "fileSize": "1,62 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Kate intenta mejorar su posición en la agencia de publicidad donde trabaja, pero no lo consigue ya que no tiene la suficiente estabilidad, pues no tiene novio ni nada que la ate a la compañía. Por ello se inventa una historia sobre su compromiso con Nick, un tipo al que conoció en la boda de unos amigos. Todo parece ir bien para Kate, incluso consigue llamar la atención de un colega por el que se sentía atraída, pero todo se complica cuando tiene que presentar a su novio al jefe.",
-    "cover": "https://image.tmdb.org/t/p/w500/aYxJ310E3qLzGaFI7vKS2F6sjUF.jpg",
-    "trailerKey": "yAzzi9CJOZU",
-    "ageRatingSpain": "",
-    "tmdbId": 9413,
     "sagaId": null,
     "sagaName": null
   },
@@ -19615,50 +19527,6 @@
     "sagaName": null
   },
   {
-    "id": 1621,
-    "title": "The Interview",
-    "year": "2014",
-    "duration": "112 minutos",
-    "director": "Evan Goldberg",
-    "actors": [
-      {
-        "name": "James Franco",
-        "photo": "https://image.tmdb.org/t/p/w185/bjmAntHGiibLZixH8nTNVBzaFQn.jpg"
-      },
-      {
-        "name": "Seth Rogen",
-        "photo": "https://image.tmdb.org/t/p/w185/nYl9bvQzaPQLzlf0wf75clLN6Hi.jpg"
-      },
-      {
-        "name": "Lizzy Caplan",
-        "photo": "https://image.tmdb.org/t/p/w185/cHs9pPpjcEMpWrGmrAYAn0QOE78.jpg"
-      },
-      {
-        "name": "Randall Park",
-        "photo": "https://image.tmdb.org/t/p/w185/GpERQxWcT3TXLHpH8b6hIyUazK.jpg"
-      },
-      {
-        "name": "Diana Bang",
-        "photo": "https://image.tmdb.org/t/p/w185/8DTmzeUY4R1x8tYj1e1rvHZbB4y.jpg"
-      }
-    ],
-    "genre": "Acción, Comedia",
-    "rating": "6.2",
-    "telegramLink": "https://t.me/c/2474087426/1621",
-    "fileMessageId": "https://t.me/c/2474087426/1622",
-    "fileName": "la-entrevista-the-interview-2014-720p.mp4",
-    "fileSize": "1,91 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Dave Skylark, presentador de un conocido programa de entrevistas, y su productor, Aaron Rapoport, consiguen una entrevista exclusiva con Kim Jong-Un, dictador de Corea del Norte. Ante tal oportunidad, la CIA les pide un \"favorcillo\": asesinar a Kim. Pero lo cierto es que Dave y Aaron no son las personas más cualificadas para realizar un magnicidio.",
-    "cover": "https://image.tmdb.org/t/p/w500/kHM4MI4pLIhpxLXnbP874yGJbUq.jpg",
-    "trailerKey": "b21WLRGU8gI",
-    "ageRatingSpain": "",
-    "tmdbId": 228967,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 1624,
     "title": "20.000 leguas de viaje submarino",
     "year": "1954",
@@ -21811,50 +21679,6 @@
     "trailerKey": "XPqAai3WBag",
     "ageRatingSpain": "APTA",
     "tmdbId": 454626,
-    "sagaId": 720879,
-    "sagaName": "Sonic - Colección"
-  },
-  {
-    "id": 1816,
-    "title": "Sonic 2: La película",
-    "year": "2022",
-    "duration": "123 minutos",
-    "director": "Jeff Fowler",
-    "actors": [
-      {
-        "name": "Ben Schwartz",
-        "photo": "https://image.tmdb.org/t/p/w185/hWEQe66jXUAGVhbU5dy8s0IrrAQ.jpg"
-      },
-      {
-        "name": "James Marsden",
-        "photo": "https://image.tmdb.org/t/p/w185/lf7OnfKZnMgNh9b98764tqSocGK.jpg"
-      },
-      {
-        "name": "Tika Sumpter",
-        "photo": "https://image.tmdb.org/t/p/w185/1zTXufyuQFPXVthryH7KVoZAfb7.jpg"
-      },
-      {
-        "name": "Colleen O'Shaughnessey",
-        "photo": "https://image.tmdb.org/t/p/w185/y3Kl5tCX1XD6uyL9wefTRbEXTwj.jpg"
-      },
-      {
-        "name": "Idris Elba",
-        "photo": "https://image.tmdb.org/t/p/w185/be1bVF7qGX91a6c5WeRPs5pKXln.jpg"
-      }
-    ],
-    "genre": "Acción, Aventura, Familia, Comedia",
-    "rating": "7.4",
-    "telegramLink": "https://t.me/c/2474087426/1816",
-    "fileMessageId": "https://t.me/c/2474087426/1817",
-    "fileName": "sonic 2 @almazero.mp4",
-    "fileSize": "1,83 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Después de establecerse en Green Hills, Sonic se muere por demostrar que tiene madera de auténtico héroe. La prueba de fuego llega con el retorno del malvado Robotnik, en esta ocasión con un nuevo compinche, Knuckles, en busca de una esmeralda que tiene el poder de destruir civilizaciones. Sonic forma equipo con su propio compañero de fatigas, Tails, y juntos se lanzan a una aventura que les llevará por todo el mundo en busca de la preciada piedra para evitar que caiga en manos equivocadas.",
-    "cover": "https://image.tmdb.org/t/p/w500/sJiHVM0A3OXDVxl4Z6a7ihMPHfm.jpg",
-    "trailerKey": "cF5uf8a2Xds",
-    "ageRatingSpain": "A",
-    "tmdbId": 675353,
     "sagaId": 720879,
     "sagaName": "Sonic - Colección"
   },
@@ -25287,50 +25111,6 @@
     "trailerKey": "Z2SCh4nALUc",
     "ageRatingSpain": "",
     "tmdbId": 910858,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 2212,
-    "title": "El Señor Wakefield",
-    "year": "2017",
-    "duration": "106 minutos",
-    "director": "Robin Swicord",
-    "actors": [
-      {
-        "name": "Bryan Cranston",
-        "photo": "https://image.tmdb.org/t/p/w185/7Jahy5LZX2Fo8fGJltMreAI49hC.jpg"
-      },
-      {
-        "name": "Jennifer Garner",
-        "photo": "https://image.tmdb.org/t/p/w185/eiX083VOa0RCGSgwENZgVi5MgDi.jpg"
-      },
-      {
-        "name": "Jason O'Mara",
-        "photo": "https://image.tmdb.org/t/p/w185/9Cs9PD5pwUkFQPLmpp5e6wkFQoY.jpg"
-      },
-      {
-        "name": "Beverly D'Angelo",
-        "photo": "https://image.tmdb.org/t/p/w185/8fYQIA8dAaA4GOTxOFSKIvTqzi.jpg"
-      },
-      {
-        "name": "Ian Anthony Dale",
-        "photo": "https://image.tmdb.org/t/p/w185/x5ePN7j7C4ZmytO5VoUOpiPEyRm.jpg"
-      }
-    ],
-    "genre": "Drama",
-    "rating": "6.1",
-    "telegramLink": "https://t.me/c/2474087426/2212",
-    "fileMessageId": "https://t.me/c/2474087426/2213",
-    "fileName": "señor-wakefield-2016-seriescuellar-castellano.mp4",
-    "fileSize": "1,74 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Un hombre estresado y harto de su monótona vida decide abandonar a su familia para vivir en el ático de su casa durante meses sin que nadie lo sepa, considerándole tanto la policía como su familia una persona \"desparecida\".",
-    "cover": "https://image.tmdb.org/t/p/w500/iJpphHvQGGic2i1Xbpw2umLcwsx.jpg",
-    "trailerKey": "_58s4tQJO_c",
-    "ageRatingSpain": "7",
-    "tmdbId": 369894,
     "sagaId": null,
     "sagaName": null
   },
@@ -30689,50 +30469,6 @@
     "tmdbId": 567609,
     "sagaId": 1267164,
     "sagaName": "Noche de bodas - Colección"
-  },
-  {
-    "id": 2876,
-    "title": "El retrato de Dorian Gray",
-    "year": "1945",
-    "duration": "110 minutos",
-    "director": "Albert Lewin",
-    "actors": [
-      {
-        "name": "George Sanders",
-        "photo": "https://image.tmdb.org/t/p/w185/5tzdY4lCnfbLZU8Wblp5xfjn10B.jpg"
-      },
-      {
-        "name": "Hurd Hatfield",
-        "photo": "https://image.tmdb.org/t/p/w185/qKD6VLGdw8gW5nlK4r7AHnK7gvj.jpg"
-      },
-      {
-        "name": "Donna Reed",
-        "photo": "https://image.tmdb.org/t/p/w185/gO2sb3qfGWn9beecguFErp0tlv9.jpg"
-      },
-      {
-        "name": "Angela Lansbury",
-        "photo": "https://image.tmdb.org/t/p/w185/gGAWbfMqhJnXzC8dRLeOSXOo9vO.jpg"
-      },
-      {
-        "name": "Peter Lawford",
-        "photo": "https://image.tmdb.org/t/p/w185/bRZ2A4UR2JMMQxw0VxcMBQDgVQs.jpg"
-      }
-    ],
-    "genre": "Drama, Terror, Fantasía",
-    "rating": "7.1",
-    "telegramLink": "https://t.me/c/2474087426/2876",
-    "fileMessageId": "https://t.me/c/2474087426/2877",
-    "fileName": "1945-el-retrato-de-dorian-gray.mp4",
-    "fileSize": "1,90 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Dorian Gray es un joven aristócrata muy atractivo que vende su alma al Diablo a cambio de la eterna juventud. Gracias a una invocación consigue que sea el retrato que le ha hecho su amigo Basil Hallward el que sufra el proceso natural del envejecimiento.",
-    "cover": "https://image.tmdb.org/t/p/w500/f456gG1RPIuVvuHcaAWsp4M7dbx.jpg",
-    "trailerKey": "jp7xAM-ZCCg",
-    "ageRatingSpain": "",
-    "tmdbId": 16559,
-    "sagaId": null,
-    "sagaName": null
   },
   {
     "id": 2879,
@@ -37856,50 +37592,6 @@
     "sagaName": null
   },
   {
-    "id": 3638,
-    "title": "El Lobo",
-    "year": "2004",
-    "duration": "125 minutos",
-    "director": "Miguel Courtois",
-    "actors": [
-      {
-        "name": "Eduardo Noriega",
-        "photo": "https://image.tmdb.org/t/p/w185/wL2pCdw5lNsDrWRor3rxwLaSTQK.jpg"
-      },
-      {
-        "name": "Jose Coronado",
-        "photo": "https://image.tmdb.org/t/p/w185/9xo68HzH8n78Xv6gMzKK7XnjtHd.jpg"
-      },
-      {
-        "name": "Mélanie Doutey",
-        "photo": "https://image.tmdb.org/t/p/w185/xgLVvAhEOIY9Wsrcwpiw7mykmDB.jpg"
-      },
-      {
-        "name": "Silvia Abascal",
-        "photo": "https://image.tmdb.org/t/p/w185/eyCPRiZ96RN6dFa556d3b3trzK1.jpg"
-      },
-      {
-        "name": "Santiago Ramos",
-        "photo": "https://image.tmdb.org/t/p/w185/c90hbrOQRRUH08EZyE0ctvxweMU.jpg"
-      }
-    ],
-    "genre": "Suspense, Historia",
-    "rating": "6.5",
-    "telegramLink": "https://t.me/c/2474087426/3638",
-    "fileMessageId": "https://t.me/c/2474087426/3639",
-    "fileName": "El Lobo (2004).mp4",
-    "fileSize": "1,74 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Mikel Lejarza, alias \"Lobo\", fue un agente de los servicios secretos españoles que consiguió infiltrarse en ETA entre 1973 y 1975. Provocó la caída de unos 150 activistas y colaboradores, incluyendo a los miembros más destacados de los comandos especiales y a la cúpula dirigente. La \"Operación Lobo\", supuso un mazazo a la organización terrorista en un momento en el que sus sangrientos atentados se estaban convirtiendo en la excusa perfecta para que los sectores más involucionistas del franquismo intentaran bloquear la instauración de la democracia. El infiltrado era el mayor seguro policial contra ETA. Cuando ETA lo descubrió, lo condenó a muerte y empapeló el País Vasco de carteles con su fotografía bajo la leyenda \"Se busca\". \"El Lobo\" tuvo entonces que cambiar de identidad y de rostro y desaparecer sin dejar rastro.",
-    "cover": "https://image.tmdb.org/t/p/w500/grbm7ADpAzXCQLWPWITHtKP2UBa.jpg",
-    "trailerKey": null,
-    "ageRatingSpain": "18",
-    "tmdbId": 36610,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 3642,
     "title": "Civil War",
     "year": "2024",
@@ -38072,50 +37764,6 @@
     "trailerKey": "BLt3K0phvX0",
     "ageRatingSpain": "16",
     "tmdbId": 674944,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 3657,
-    "title": "Matar al Nani",
-    "year": "1988",
-    "duration": "112 minutos",
-    "director": "Roberto Bodegas",
-    "actors": [
-      {
-        "name": "Frédéric Deban",
-        "photo": "https://image.tmdb.org/t/p/w185/7ab2rGDeHtTB7mUE5ErA2feEfbW.jpg"
-      },
-      {
-        "name": "José Pedro Carrión",
-        "photo": "https://image.tmdb.org/t/p/w185/nWckZhviTyIB8n7bzo2qBOp3itJ.jpg"
-      },
-      {
-        "name": "Eulalia Ramon Estrach",
-        "photo": "https://image.tmdb.org/t/p/w185/erpJMOmTYaVQwfVwZM4yu6RPv9g.jpg"
-      },
-      {
-        "name": "Chema de Miguel",
-        "photo": "https://image.tmdb.org/t/p/w185/jAf66knHTMR5LZS6NO4dHj7yl4C.jpg"
-      },
-      {
-        "name": "Fermí Reixach",
-        "photo": "https://image.tmdb.org/t/p/w185/1V1K53TgdcH6WXNjPeZK77imE25.jpg"
-      }
-    ],
-    "genre": "Crimen, Drama",
-    "rating": "4.5",
-    "telegramLink": "https://t.me/c/2474087426/3657",
-    "fileMessageId": "https://t.me/c/2474087426/3658",
-    "fileName": "Matar al Nani.mp4",
-    "fileSize": "1,87 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Santiago Corella, El Nani, es un atracador de joyerías nacido en un familia marginal. Algunos altos cargos de la Policía, junto con el industrial y joyero Molero, montan una organización de estafa a las aseguradoras, para lo cual utilizan los servicios de una banda de atracadores para robar joyerías con total impunidad. Con el cambio de gobierno, el ministro del interior socialista pide mayor control policial en los atracos a joyerías y que se encuentre la mercancía robada. Es entonces cuando el Nani deja de ser útil a la organización.",
-    "cover": "https://image.tmdb.org/t/p/w500/kQQd03Joa4n1NNHcQsCWMzONqzu.jpg",
-    "trailerKey": "uHTgFqyHwiM",
-    "ageRatingSpain": "12",
-    "tmdbId": 276677,
     "sagaId": null,
     "sagaName": null
   },
@@ -39436,50 +39084,6 @@
     "sagaName": null
   },
   {
-    "id": 3816,
-    "title": "Noé",
-    "year": "2014",
-    "duration": "138 minutos",
-    "director": "Darren Aronofsky",
-    "actors": [
-      {
-        "name": "Russell Crowe",
-        "photo": "https://image.tmdb.org/t/p/w185/3IBZF0qCZMZ7zJYlgrH0sQzNZV.jpg"
-      },
-      {
-        "name": "Jennifer Connelly",
-        "photo": "https://image.tmdb.org/t/p/w185/wdmcJagSRJ65AuJ4IUCzuHAdvgy.jpg"
-      },
-      {
-        "name": "Ray Winstone",
-        "photo": "https://image.tmdb.org/t/p/w185/eSRgAC98u5hQroeZzDeRf60XE21.jpg"
-      },
-      {
-        "name": "Anthony Hopkins",
-        "photo": "https://image.tmdb.org/t/p/w185/iaf7SHSkGDpnyrDh1Jolilwk2TD.jpg"
-      },
-      {
-        "name": "Emma Watson",
-        "photo": "https://image.tmdb.org/t/p/w185/mf0OANvWYSzU1d8yggrhyw8IbIz.jpg"
-      }
-    ],
-    "genre": "Drama, Aventura",
-    "rating": "5.7",
-    "telegramLink": "https://t.me/c/2474087426/3816",
-    "fileMessageId": "https://t.me/c/2474087426/3817",
-    "fileName": "Noe (2014).mp4",
-    "fileSize": "1,83 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Superproducción épica sobre la figura bíblica de Noé. En un mundo destruido por la perversión de los hombres, un humilde carpintero llamado Noé recibe una importante misión que será trascendental para la evolución y el desarrollo de la raza humana.  Dios, cansado del corrupto y depravado comportamiento de los seres humanos a los que él mismo dio vida, advierte a Noé de un necesario e inminente diluvio universal que depure y libere a la tierra de la acción humana.  Noé tendrá que construir un arca gigante para salvar a su familia, donde deberá reunir a una pareja de cada especie animal para preservar su conservación y crecimiento tras el apocalíptico diluvio que acabará con la humanidad y su fatídica conducta. El arca evitará que los seres que estén dentro mueran ahogados y los mantendrá con vida para una posterior reconstrucción del universo.",
-    "cover": "https://image.tmdb.org/t/p/w500/aF3wGlkxLnMSul3wCuZdLnx793N.jpg",
-    "trailerKey": "mIgRvoeopPA",
-    "ageRatingSpain": "12",
-    "tmdbId": 86834,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 3825,
     "title": "El hábito no hace al monje",
     "year": "1980",
@@ -40668,50 +40272,6 @@
     "sagaName": null
   },
   {
-    "id": 3954,
-    "title": "Infestación",
-    "year": "2009",
-    "duration": "91 minutos",
-    "director": "Kyle Rankin",
-    "actors": [
-      {
-        "name": "Christopher Rodriguez Marquette",
-        "photo": "https://image.tmdb.org/t/p/w185/8AL7UPXM4sVkOMgTHIxNdRi2SXP.jpg"
-      },
-      {
-        "name": "Brooke Nevin",
-        "photo": "https://image.tmdb.org/t/p/w185/tVtVgUauFOWRZf5euyxLP9rn9LX.jpg"
-      },
-      {
-        "name": "Wesley Thompson",
-        "photo": "https://image.tmdb.org/t/p/w185/tElRlp4m2HCjL783fBXgviPfPMU.jpg"
-      },
-      {
-        "name": "Jim Cody Williams",
-        "photo": "https://image.tmdb.org/t/p/w185/7cDhMJ8GyZDPCSThAt1zzm2tvvg.jpg"
-      },
-      {
-        "name": "Deborah Geffner",
-        "photo": "https://image.tmdb.org/t/p/w185/nTBdg3oeydtn7aB8gNP63GNzNBx.jpg"
-      }
-    ],
-    "genre": "Acción, Comedia, Terror, Ciencia ficción",
-    "rating": "5.8",
-    "telegramLink": "https://t.me/c/2474087426/3954",
-    "fileMessageId": "https://t.me/c/2474087426/3955",
-    "fileName": "Infestación ·2009· [Dual Esp. Eng].mp4",
-    "fileSize": "1,56 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Cooper se despierta desorientado en su oficina, se siente débil, tiene náuseas, y está rodeado de una especie de telaraña. El mundo ha sido tomado por una especie de insectos gigantes de otro mundo. Cooper se une a un grupo de supervivientes -Entre los que se encuentra la atractiva Sarah- para hacer frente a los monstruos. Aunque la situación es desesperada, nuestro héroe no puede dejar de dedicarse a su nuevo problema sentimental mientras lucha por salvar la vida.",
-    "cover": "https://image.tmdb.org/t/p/w500/jtqrrXH9pwIhxgc17pQ3UKEnuSz.jpg",
-    "trailerKey": "axbACw0jQUw",
-    "ageRatingSpain": "",
-    "tmdbId": 22476,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 3975,
     "title": "El rey de Nueva York",
     "year": "1990",
@@ -41854,50 +41414,6 @@
     "tmdbId": 470,
     "sagaId": null,
     "sagaName": null
-  },
-  {
-    "id": 4089,
-    "title": "Blade Runner 2049",
-    "year": "2017",
-    "duration": "164 minutos",
-    "director": "Denis Villeneuve",
-    "actors": [
-      {
-        "name": "Ryan Gosling",
-        "photo": "https://image.tmdb.org/t/p/w185/lyUyVARQKhGxaxy0FbPJCQRpiaW.jpg"
-      },
-      {
-        "name": "Harrison Ford",
-        "photo": "https://image.tmdb.org/t/p/w185/pjBMJVPpcZK23Vt1nzr1zEBTWrP.jpg"
-      },
-      {
-        "name": "Ana de Armas",
-        "photo": "https://image.tmdb.org/t/p/w185/ngHnBOofQzCO3AvMyuW3UMRWg1B.jpg"
-      },
-      {
-        "name": "Dave Bautista",
-        "photo": "https://image.tmdb.org/t/p/w185/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
-      },
-      {
-        "name": "Robin Wright",
-        "photo": "https://image.tmdb.org/t/p/w185/d3rIv0y2p0jMsQ7ViR7O1606NZa.jpg"
-      }
-    ],
-    "genre": "Ciencia ficción, Drama",
-    "rating": "7.6",
-    "telegramLink": "https://t.me/c/2474087426/4089",
-    "fileMessageId": "https://t.me/c/2474087426/4090",
-    "fileName": "Blade_Runner_2049_Spanish_English_Subs_HD_1080p_x264_AC3_by_Phenom.mp4",
-    "fileSize": "1,94 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Han pasado 30 años desde los acontecimientos ocurridos en Blade Runner (1982). El oficial K, un blade runner caza-replicantes del Departamento de Policía de Los Ángeles, descubre un secreto que ha estado enterrado durante mucho tiempo y que tiene el potencial de llevar a la sociedad al caos. Su investigación le conducirá a la búsqueda del legendario Rick Deckard, un antiguo blade runner en paradero desconocido, que lleva desaparecido 30 años.",
-    "cover": "https://image.tmdb.org/t/p/w500/cOt8SQwrxpoTv9Bc3kyce3etkZX.jpg",
-    "trailerKey": "zRy9zzc1FLo",
-    "ageRatingSpain": "12",
-    "tmdbId": 335984,
-    "sagaId": 422837,
-    "sagaName": "Blade Runner - Colección"
   },
   {
     "id": 4092,
@@ -43921,50 +43437,6 @@
     "sagaName": null
   },
   {
-    "id": 4325,
-    "title": "¡Qué ruina de función!",
-    "year": "1992",
-    "duration": "101 minutos",
-    "director": "Peter Bogdanovich",
-    "actors": [
-      {
-        "name": "Carol Burnett",
-        "photo": "https://image.tmdb.org/t/p/w185/cxIvKChBGjmjsaLLX8CGivPRhZi.jpg"
-      },
-      {
-        "name": "Michael Caine",
-        "photo": "https://image.tmdb.org/t/p/w185/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
-      },
-      {
-        "name": "Denholm Elliott",
-        "photo": "https://image.tmdb.org/t/p/w185/qqgkT4QMMUbiFztfcUVLPYRXAxD.jpg"
-      },
-      {
-        "name": "Julie Hagerty",
-        "photo": "https://image.tmdb.org/t/p/w185/bQZ0bcFNyE4a3GDNfYMmfO7eWMl.jpg"
-      },
-      {
-        "name": "Marilu Henner",
-        "photo": "https://image.tmdb.org/t/p/w185/fuuVDigwqg5D2pioextPJJ4tLWg.jpg"
-      }
-    ],
-    "genre": "Comedia",
-    "rating": "7.2",
-    "telegramLink": "https://t.me/c/2474087426/4325",
-    "fileMessageId": "https://t.me/c/2474087426/4326",
-    "fileName": "¡qué-ruina-de-función-1992-m-p4.com.mp4",
-    "fileSize": "1,68 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Lloyd Fellow dirige a un grupo teatral se las ve y las desea para representar una función que está peligrando a causa de los conflictos personales surgidos entre sus heterogéneos y excéntricos actores y actrices.",
-    "cover": "https://image.tmdb.org/t/p/w500/ihytTYhtkKzMEXacuYCmdQMJNd9.jpg",
-    "trailerKey": "gHQZPtseP8E",
-    "ageRatingSpain": "",
-    "tmdbId": 26670,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 4337,
     "title": "Champions",
     "year": "2023",
@@ -44139,50 +43611,6 @@
     "tmdbId": 1089979,
     "sagaId": null,
     "sagaName": null
-  },
-  {
-    "id": 4367,
-    "title": "American Pie",
-    "year": "1999",
-    "duration": "95 minutos",
-    "director": "Paul Weitz",
-    "actors": [
-      {
-        "name": "Jason Biggs",
-        "photo": "https://image.tmdb.org/t/p/w185/3nRgOQylYbNuDiddtNoh8uWTz5P.jpg"
-      },
-      {
-        "name": "Chris Klein",
-        "photo": "https://image.tmdb.org/t/p/w185/56kCtPVfvjm5IRPa2GyaQHTPIOy.jpg"
-      },
-      {
-        "name": "Thomas Ian Nicholas",
-        "photo": "https://image.tmdb.org/t/p/w185/hQo2P9vwjJW6A1b327nl71a2JEW.jpg"
-      },
-      {
-        "name": "Alyson Hannigan",
-        "photo": "https://image.tmdb.org/t/p/w185/bO16z8rAzZWdjCga8dcbJ2AFAh2.jpg"
-      },
-      {
-        "name": "Shannon Elizabeth",
-        "photo": "https://image.tmdb.org/t/p/w185/1H99EVPLMQx3C0DKrVCiFKPpDB5.jpg"
-      }
-    ],
-    "genre": "Comedia, Romance",
-    "rating": "6.7",
-    "telegramLink": "https://t.me/c/2474087426/4367",
-    "fileMessageId": "https://t.me/c/2474087426/4368",
-    "fileName": "American Pie (1999).mp4",
-    "fileSize": "1,94 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Una legión de jóvenes inexpertos están intentando apuntarse un tanto con el sexo opuesto. Jim es como cualquier otro chico de su edad, un joven sano y vigoroso que también resulta ser virgen, el principal motivo de su galopante desesperación. Desde que sus padres le sorprendieron viendo películas pornográficas, las cosas han ido a peor. En casa, su bienintencionado padre extiende un celo mortificador en todo lo referente a la educación sexual de su hijo; en el colegio, las cosas no van mucho mejor: sus experiencias con una belleza perteneciente a un programa de intercambio tienen toda la pinta de fracasar. Así que su último recurso se llama Michelle, una integrante de la banda de música que resulta ser todo un prodigio.",
-    "cover": "https://image.tmdb.org/t/p/w500/sMG6u3qypPpru6GNV05WC3DdtfB.jpg",
-    "trailerKey": "_ULIV2sRSvk",
-    "ageRatingSpain": "18",
-    "tmdbId": 2105,
-    "sagaId": 2806,
-    "sagaName": "American Pie - Colección"
   },
   {
     "id": 4394,
@@ -44667,50 +44095,6 @@
     "tmdbId": 1180831,
     "sagaId": 1180834,
     "sagaName": "Troll (2022) Collection"
-  },
-  {
-    "id": 4455,
-    "title": "Munich",
-    "year": "2005",
-    "duration": "164 minutos",
-    "director": "Steven Spielberg",
-    "actors": [
-      {
-        "name": "Eric Bana",
-        "photo": "https://image.tmdb.org/t/p/w185/l9yoDgw3YFC2gMD1HTo5djGOwSY.jpg"
-      },
-      {
-        "name": "Daniel Craig",
-        "photo": "https://image.tmdb.org/t/p/w185/iFerDZUmC5Fu26i4qI8xnUVEHc7.jpg"
-      },
-      {
-        "name": "Ciarán Hinds",
-        "photo": "https://image.tmdb.org/t/p/w185/d8wLIX9VYgwXRGSp1gmUdUxmApv.jpg"
-      },
-      {
-        "name": "Mathieu Kassovitz",
-        "photo": "https://image.tmdb.org/t/p/w185/3FRBEdKKlxhvPWPt0jzgmSjeHwn.jpg"
-      },
-      {
-        "name": "Hanns Zischler",
-        "photo": "https://image.tmdb.org/t/p/w185/5O4Dum1OuKI4RMB24xjACkL22iA.jpg"
-      }
-    ],
-    "genre": "Drama, Historia, Suspense",
-    "rating": "7.1",
-    "telegramLink": "https://t.me/c/2474087426/4455",
-    "fileMessageId": "https://t.me/c/2474087426/4456",
-    "fileName": "Munich (Steven Spielberg) 2005 Hdrip.mp4",
-    "fileSize": "1,92 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Basada en hechos reales. Tras el asesinato de varios atletas israelíes por el grupo terrorista \"Septiembre negro\" en los Juegos Olímpicos de Múnich de 1972, un agente especial del Mossad tuvo que ejecutar una misión altamente secreta: asesinar a los responsables.",
-    "cover": "https://image.tmdb.org/t/p/w500/6YTX9q7Rpjxwn8FxWaxAyHDbsmN.jpg",
-    "trailerKey": "OuT_uh0CAf8",
-    "ageRatingSpain": "18",
-    "tmdbId": 612,
-    "sagaId": null,
-    "sagaName": null
   },
   {
     "id": 4458,
@@ -54961,50 +54345,6 @@
     "sagaName": null
   },
   {
-    "id": 5602,
-    "title": "Superagente 86 de película",
-    "year": "2008",
-    "duration": "110 minutos",
-    "director": "Peter Segal",
-    "actors": [
-      {
-        "name": "Steve Carell",
-        "photo": "https://image.tmdb.org/t/p/w185/sSxw69G0znJuettMYGDCAXfSwSY.jpg"
-      },
-      {
-        "name": "Anne Hathaway",
-        "photo": "https://image.tmdb.org/t/p/w185/nbccV2pMoyLTCeg5DQip24Eq0Jp.jpg"
-      },
-      {
-        "name": "Dwayne Johnson",
-        "photo": "https://image.tmdb.org/t/p/w185/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
-      },
-      {
-        "name": "Alan Arkin",
-        "photo": "https://image.tmdb.org/t/p/w185/AoMhBzvWMy8bAz14KdbQ30SF0RZ.jpg"
-      },
-      {
-        "name": "Terence Stamp",
-        "photo": "https://image.tmdb.org/t/p/w185/ept9urkuhPbGndVXkERw39R9oid.jpg"
-      }
-    ],
-    "genre": "Acción, Comedia, Suspense",
-    "rating": "6.2",
-    "telegramLink": "https://t.me/c/2474087426/5602",
-    "fileMessageId": "https://t.me/c/2474087426/5603",
-    "fileName": "Super Agente 86 (2008).mp4",
-    "fileSize": "1,73 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Adaptación de la serie de televisión de los años 60 \"Superagente 86\" interpretada por Don Adams y Barbara Feldon. Steve Carell interpreta al despistado y atolondrado Superagente 86 de la agencia de inteligencia gubernamental CONTROL, que lucha contra las fuerzas del mal encarnadas en KAOS, la agencia rival. Dicho agente siempre va acompañado de su compañera, la agente 99.",
-    "cover": "https://image.tmdb.org/t/p/w500/lKSOh8Sm0iFLeT5zmf2HyhBwfiF.jpg",
-    "trailerKey": "-fYuByCXniA",
-    "ageRatingSpain": "7",
-    "tmdbId": 11665,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 5611,
     "title": "Código 8 (Parte 2)",
     "year": "2024",
@@ -55529,50 +54869,6 @@
     "trailerKey": "EpbkJaVs3F8",
     "ageRatingSpain": "",
     "tmdbId": 10707,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 5691,
-    "title": "Vuelta al insti",
-    "year": "2022",
-    "duration": "113 minutos",
-    "director": "Alex Hardcastle",
-    "actors": [
-      {
-        "name": "Rebel Wilson",
-        "photo": "https://image.tmdb.org/t/p/w185/yuyRg1WaY616Uux3vP9ONsUjQTS.jpg"
-      },
-      {
-        "name": "Sam Richardson",
-        "photo": "https://image.tmdb.org/t/p/w185/hUN7IIbegvL7aSqQI5KRWoqqJLm.jpg"
-      },
-      {
-        "name": "Zoë Chao",
-        "photo": "https://image.tmdb.org/t/p/w185/lHz6ST2vJZcMy3fPlcnl8EqAjO6.jpg"
-      },
-      {
-        "name": "Mary Holland",
-        "photo": "https://image.tmdb.org/t/p/w185/iwEK2fIrU1q7aijjD8FI9hCUMEL.jpg"
-      },
-      {
-        "name": "Justin Hartley",
-        "photo": "https://image.tmdb.org/t/p/w185/oo7vqWz30pA1tY6quUOnS6O0AgB.jpg"
-      }
-    ],
-    "genre": "Comedia",
-    "rating": "5.9",
-    "telegramLink": "https://t.me/c/2474087426/5691",
-    "fileMessageId": "https://t.me/c/2474087426/5692",
-    "fileName": "Vuelta al insti HDRip - @estrenoscine1 - Telegram.mp4",
-    "fileSize": "1,74 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Una mujer de treinta y siete años se despierta de un coma de veinte años y regresa a la escuela secundaria donde una vez fue una popular animadora.",
-    "cover": "https://image.tmdb.org/t/p/w500/hGlpctlRkYqcfFxbNqmz8flQfRy.jpg",
-    "trailerKey": "HCtDkpe89aY",
-    "ageRatingSpain": "",
-    "tmdbId": 800937,
     "sagaId": null,
     "sagaName": null
   },
@@ -57689,50 +56985,6 @@
     "sagaName": null
   },
   {
-    "id": 5940,
-    "title": "Duelo de hermanos: La historia de Adidas y Puma",
-    "year": "2016",
-    "duration": "135 minutos",
-    "director": "Oliver Dommenget",
-    "actors": [
-      {
-        "name": "Ken Duken",
-        "photo": "https://image.tmdb.org/t/p/w185/y0W1vcjV7RWmVAIgm03erG47fHs.jpg"
-      },
-      {
-        "name": "Torben Liebrecht",
-        "photo": "https://image.tmdb.org/t/p/w185/2wOsGzDKRbKA5phd4o5zkx6lzIS.jpg"
-      },
-      {
-        "name": "Christopher Gareisen",
-        "photo": "https://image.tmdb.org/t/p/w185/xAJUFhBcb7rQuY5UT6JoautyQ0K.jpg"
-      },
-      {
-        "name": "Martin Hentschel",
-        "photo": "https://image.tmdb.org/t/p/w185/41SxP2KYhxsWfWhJce6sv0ovhUM.jpg"
-      },
-      {
-        "name": "David C. Bunners",
-        "photo": "https://image.tmdb.org/t/p/w185/oNtAC4qYkyRVynXJAU0x2yYYn0t.jpg"
-      }
-    ],
-    "genre": "Drama",
-    "rating": "7.0",
-    "telegramLink": "https://t.me/c/2474087426/5940",
-    "fileMessageId": "https://t.me/c/2474087426/5941",
-    "fileName": "Adidas.Vs.Puma.The.Brother.S.Feud.2016.1080P.Webrip.mp4",
-    "fileSize": "1,76 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "En los años 20, los hermanos Dassler se dedican a fabricar zapatillas deportivas. Tras la Segunda Guerra Mundial, la relación entre ellos se deteriora hasta el punto de convertirse en rivales.",
-    "cover": "https://image.tmdb.org/t/p/w500/6t2VO9KePtkG5ndZ8j7eNE52zWh.jpg",
-    "trailerKey": "MqLIp8kOkjY",
-    "ageRatingSpain": "",
-    "tmdbId": 359483,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 5952,
     "title": "50 primeras citas",
     "year": "2004",
@@ -57949,50 +57201,6 @@
     "trailerKey": "9JIQzq4CBBU",
     "ageRatingSpain": "16",
     "tmdbId": 1008409,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 5994,
-    "title": "El inolvidable Simon Birch",
-    "year": "1998",
-    "duration": "109 minutos",
-    "director": "Mark Steven Johnson",
-    "actors": [
-      {
-        "name": "Ian Michael Smith",
-        "photo": "https://image.tmdb.org/t/p/w185/fmaeuaOTXmmqfkMLDq7tkzjvhKH.jpg"
-      },
-      {
-        "name": "Joseph Mazzello",
-        "photo": "https://image.tmdb.org/t/p/w185/44gsv7TlXOOKDGg5aRtqxZjM9ae.jpg"
-      },
-      {
-        "name": "Ashley Judd",
-        "photo": "https://image.tmdb.org/t/p/w185/5771ZxVIs5rQbI1SV8TOlAFcF15.jpg"
-      },
-      {
-        "name": "Oliver Platt",
-        "photo": "https://image.tmdb.org/t/p/w185/ipBzOzgWRdxxYoM5xNN1cfenFaC.jpg"
-      },
-      {
-        "name": "David Strathairn",
-        "photo": "https://image.tmdb.org/t/p/w185/w5YM2cGefPnkoyIXCi2UrCQW53r.jpg"
-      }
-    ],
-    "genre": "Comedia, Drama, Familia",
-    "rating": "6.9",
-    "telegramLink": "https://t.me/c/2474087426/5994",
-    "fileMessageId": "https://t.me/c/2474087426/5995",
-    "fileName": "El INOLVIDABLE SIMON BIRCH (1998) hd.mp4",
-    "fileSize": "1,67 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Aunque Simon Birch es el niño más pequeño de la ciudad, en lo profundo de su corazón sabe que ha nacido para hacer algo grande. Su vida es una constante búsqueda para descubrir su destino; sin embargo, parece que sólo sabe meterse en líos. Mientras tanto, Joe, su mejor amigo, trata de encontrar a su padre, a pesar de que su madre siempre lo ha mantenido en secreto. (FILMAFFINITY)",
-    "cover": "https://image.tmdb.org/t/p/w500/wVOuj0cfaBn7CLpVQimksjdyfSQ.jpg",
-    "trailerKey": "AGU8cOHxSxo",
-    "ageRatingSpain": "",
-    "tmdbId": 22796,
     "sagaId": null,
     "sagaName": null
   },
@@ -58701,50 +57909,6 @@
     "sagaName": null
   },
   {
-    "id": 6088,
-    "title": "Solo ante el peligro",
-    "year": "1952",
-    "duration": "84 minutos",
-    "director": "Fred Zinnemann",
-    "actors": [
-      {
-        "name": "Gary Cooper",
-        "photo": "https://image.tmdb.org/t/p/w185/9qVldt5g8g3lQBu81nd05Hg2MNP.jpg"
-      },
-      {
-        "name": "Thomas Mitchell",
-        "photo": "https://image.tmdb.org/t/p/w185/uOhcftGVj7tPrCKBYHYtYPlQKUP.jpg"
-      },
-      {
-        "name": "Lloyd Bridges",
-        "photo": "https://image.tmdb.org/t/p/w185/lO4HWxYvneC0dMFckK2WrKPZa9o.jpg"
-      },
-      {
-        "name": "Katy Jurado",
-        "photo": "https://image.tmdb.org/t/p/w185/zm9x2v0CvL3qCSLPgkE7TcuDkg2.jpg"
-      },
-      {
-        "name": "Grace Kelly",
-        "photo": "https://image.tmdb.org/t/p/w185/gnz3NGJrUERwklqfuPWXxcOPs0Q.jpg"
-      }
-    ],
-    "genre": "Western",
-    "rating": "7.7",
-    "telegramLink": "https://t.me/c/2474087426/6088",
-    "fileMessageId": "https://t.me/c/2474087426/6089",
-    "fileName": "Solo ante el peligro (1952) (SPA_.mp4",
-    "fileSize": "1,44 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Will Kane, el sheriff del pequeño pueblo de Hadleyville, acaba de contraer matrimonio con Amy. Los recién casados proyectan trasladarse a la ciudad y abrir un pequeño negocio; pero, de repente, empieza a correr por el pueblo la noticia de que Frank Miller, un criminal que Kane había atrapado y llevado ante la justicia, ha salido de la cárcel y llegará al pueblo en el tren del mediodía para vengarse de Kane. El tiempo va pasando lentamente, pero nadie en el pueblo está dispuesto a ayudar al sheriff.",
-    "cover": "https://image.tmdb.org/t/p/w500/9wGUWTtUfCvW5qVv8kHkPZBikKd.jpg",
-    "trailerKey": "vFRm6xPDLFc",
-    "ageRatingSpain": "",
-    "tmdbId": 288,
-    "sagaId": 1807342,
-    "sagaName": "High Noon Collection"
-  },
-  {
     "id": 6094,
     "title": "Romper el círculo",
     "year": "2024",
@@ -58829,50 +57993,6 @@
     "trailerKey": "We3EQLWmmk4",
     "ageRatingSpain": "12",
     "tmdbId": 19959,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 6130,
-    "title": "¡Tú la llevas!",
-    "year": "2018",
-    "duration": "100 minutos",
-    "director": "Jeff Tomsic",
-    "actors": [
-      {
-        "name": "Ed Helms",
-        "photo": "https://image.tmdb.org/t/p/w185/gPZ8tZaNQGAc3KZRIPp9rgGbEnN.jpg"
-      },
-      {
-        "name": "Jon Hamm",
-        "photo": "https://image.tmdb.org/t/p/w185/mrXE5fZbEDPc7BEE5G21J6qrwzi.jpg"
-      },
-      {
-        "name": "Jeremy Renner",
-        "photo": "https://image.tmdb.org/t/p/w185/yB84D1neTYXfWBaV0QOE9RF2VCu.jpg"
-      },
-      {
-        "name": "Jake Johnson",
-        "photo": "https://image.tmdb.org/t/p/w185/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
-      },
-      {
-        "name": "Hannibal Buress",
-        "photo": "https://image.tmdb.org/t/p/w185/mcw3Orbg4vbALXTVG4hriZjH1sj.jpg"
-      }
-    ],
-    "genre": "Comedia, Acción",
-    "rating": "6.7",
-    "telegramLink": "https://t.me/c/2474087426/6130",
-    "fileMessageId": "https://t.me/c/2474087426/6131",
-    "fileName": "Tú la llevas (2018) [BluRau Rip][AC3 5.1 Castellano].mp4",
-    "fileSize": "1,57 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Un mes al año, cinco amigos de lo más competitivos ponen en marcha el juego del tag, al que han estado jugando desde el instituto, sin límite alguno, arriesgando en ellos sus relaciones y trabajos para lograr derrotar al resto. Este año, el juego coincide con la boda del único jugador invicto, que finalmente puede ser presa fácil. Pero él sabe que vendrán… y está preparado.",
-    "cover": "https://image.tmdb.org/t/p/w500/3Cbn5vBwrC0UEZZGYuVu0kmf23h.jpg",
-    "trailerKey": "pw1X1U-NUTY",
-    "ageRatingSpain": "16",
-    "tmdbId": 455980,
     "sagaId": null,
     "sagaName": null
   },
@@ -60809,50 +59929,6 @@
     "trailerKey": "_yTZ8E3vbsE",
     "ageRatingSpain": "7",
     "tmdbId": 8204,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 6336,
-    "title": "La impaciencia del corazón",
-    "year": "2022",
-    "duration": "116 minutos",
-    "director": "Bille August",
-    "actors": [
-      {
-        "name": "Esben Smed",
-        "photo": "https://image.tmdb.org/t/p/w185/qqEvYkomcDyAxMy4psx9OpUeKxq.jpg"
-      },
-      {
-        "name": "Clara Rosager",
-        "photo": "https://image.tmdb.org/t/p/w185/aHV34ftsFREjRNaQtG23mqJP2Ae.jpg"
-      },
-      {
-        "name": "Lars Mikkelsen",
-        "photo": "https://image.tmdb.org/t/p/w185/xw3bJxjf8yT8TS8zigEGWQYSaXH.jpg"
-      },
-      {
-        "name": "Rosalinde Mynster",
-        "photo": "https://image.tmdb.org/t/p/w185/1K8pNBSFCDuY2HI2fTE0xAWsXoT.jpg"
-      },
-      {
-        "name": "David Dencik",
-        "photo": "https://image.tmdb.org/t/p/w185/q5wLADc6yYd3owxSEG8VKbf7YWV.jpg"
-      }
-    ],
-    "genre": "Drama, Romance",
-    "rating": "6.5",
-    "telegramLink": "https://t.me/c/2474087426/6336",
-    "fileMessageId": "https://t.me/c/2474087426/6337",
-    "fileName": "kyss3t.2022.hdrip.1080p.castellano.mp4",
-    "fileSize": "1,87 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "La historia sigue a Anton, cuya máxima prioridad es completar su formación como oficial de caballería. Durante el entrenamiento, ordena a su pelotón que ayude a Baron y conoce a la hija de Baron, Edith, que ha tenido un accidente.",
-    "cover": "https://image.tmdb.org/t/p/w500/2bbfyBh5zUXXQ1MTHqeggRfJbG7.jpg",
-    "trailerKey": "J4lh6o81UOM",
-    "ageRatingSpain": "",
-    "tmdbId": 1030009,
     "sagaId": null,
     "sagaName": null
   },
@@ -63013,50 +62089,6 @@
     "sagaName": null
   },
   {
-    "id": 6561,
-    "title": "Un paseo para recordar",
-    "year": "2002",
-    "duration": "100 minutos",
-    "director": "Adam Shankman",
-    "actors": [
-      {
-        "name": "Mandy Moore",
-        "photo": "https://image.tmdb.org/t/p/w185/2n0rqUGojRNEHrmtPeCEptHREEY.jpg"
-      },
-      {
-        "name": "Shane West",
-        "photo": "https://image.tmdb.org/t/p/w185/ojneb5n8o7THBxUdaJZb58MkGZ6.jpg"
-      },
-      {
-        "name": "Peter Coyote",
-        "photo": "https://image.tmdb.org/t/p/w185/AglpxXP9wBM567UMGL9DAMbid1V.jpg"
-      },
-      {
-        "name": "Daryl Hannah",
-        "photo": "https://image.tmdb.org/t/p/w185/5FllFmoiaru7tjXJ6Orc11OpQcw.jpg"
-      },
-      {
-        "name": "Lauren German",
-        "photo": "https://image.tmdb.org/t/p/w185/if1TbO8dSfPiDCMfy52nH7A2D7.jpg"
-      }
-    ],
-    "genre": "Drama, Romance",
-    "rating": "7.7",
-    "telegramLink": "https://t.me/c/2474087426/6561",
-    "fileMessageId": "https://t.me/c/2474087426/6562",
-    "fileName": "UN PASEO PARA RECORDAR (2002) HD.mp4",
-    "fileSize": "1,53 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Jamie era la última persona de la que se enamoraría Landon. Demasiado seria y conservadora para su gusto. Hija de un pastor de la iglesia baptista, Jamie no tenía miedo de manifestar que la fe era lo más importante en su vida, aunque ello le costara las críticas de sus compañeros. Landon y su pandilla mandaban en la escuela, pero su reinado terminaría en cuanto salieran del instituto y tuvieran que afrontar las responsabilidades de la vida.",
-    "cover": "https://image.tmdb.org/t/p/w500/ud1yId0IvFKBseGf4KXwmjShwsN.jpg",
-    "trailerKey": "JxPI047J7Wc",
-    "ageRatingSpain": "7",
-    "tmdbId": 10229,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 6564,
     "title": "Invierno, primavera, verano, otoño",
     "year": "2024",
@@ -64773,94 +63805,6 @@
     "sagaName": null
   },
   {
-    "id": 6858,
-    "title": "¿Bailamos?",
-    "year": "2004",
-    "duration": "106 minutos",
-    "director": "Peter Chelsom",
-    "actors": [
-      {
-        "name": "Richard Gere",
-        "photo": "https://image.tmdb.org/t/p/w185/i7wcBNmFldh2E4QInCvmv7CPSIR.jpg"
-      },
-      {
-        "name": "Jennifer Lopez",
-        "photo": "https://image.tmdb.org/t/p/w185/iDiicDZ6CMib20QSCQYB55iynEk.jpg"
-      },
-      {
-        "name": "Susan Sarandon",
-        "photo": "https://image.tmdb.org/t/p/w185/jR6l2EfvvGA8qCzZ7MB5FT9ZLkq.jpg"
-      },
-      {
-        "name": "Stanley Tucci",
-        "photo": "https://image.tmdb.org/t/p/w185/q4TanMDI5Rgsvw4SfyNbPBh4URr.jpg"
-      },
-      {
-        "name": "Lisa Ann Walter",
-        "photo": "https://image.tmdb.org/t/p/w185/3xeMzT5zOC0UM9DgHne3oGZmf1R.jpg"
-      }
-    ],
-    "genre": "Drama, Romance, Comedia",
-    "rating": "6.4",
-    "telegramLink": "https://t.me/c/2474087426/6858",
-    "fileMessageId": "https://t.me/c/2474087426/6859",
-    "fileName": "@cesser16 ¿Bailamos- (2004) 1080p.mp4",
-    "fileSize": "1,88 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "John Clark es un adicto al trabajo que siente estar atrapado en una aburrida existencia de emociones. Pero una noche, toda su vida cambia cuando la visión de una hermosa instructora de baile lo inspira a romper su rutina e inscribirse a clases de baile de salón. Ahora, deberá escoger sus pasos con cuidado, y mover muy bien sus pies, para poder mantener su nueva y emocionante pasión oculta de su familia y sus amigos.",
-    "cover": "https://image.tmdb.org/t/p/w500/p5n6pHAmx051Qe6qKJKEOtJXWLz.jpg",
-    "trailerKey": "UGtS3CL-zpo",
-    "ageRatingSpain": "APTA",
-    "tmdbId": 4380,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 6861,
-    "title": "Benediction",
-    "year": "2021",
-    "duration": "137 minutos",
-    "director": "Terence Davies",
-    "actors": [
-      {
-        "name": "Jack Lowden",
-        "photo": "https://image.tmdb.org/t/p/w185/3wSE6uHLkslE9xvRiMbnphuI0VK.jpg"
-      },
-      {
-        "name": "Peter Capaldi",
-        "photo": "https://image.tmdb.org/t/p/w185/r5bEXZBOSA89SZvv4jjqa4iSgst.jpg"
-      },
-      {
-        "name": "Simon Russell Beale",
-        "photo": "https://image.tmdb.org/t/p/w185/uw0ngaqgT8qXwJqVr353cx1mEdB.jpg"
-      },
-      {
-        "name": "Jeremy Irvine",
-        "photo": "https://image.tmdb.org/t/p/w185/wnyLs0r9j1IB4zK2QBkgg2TyAzZ.jpg"
-      },
-      {
-        "name": "Calam Lynch",
-        "photo": "https://image.tmdb.org/t/p/w185/6Zkz6DF6tW96LYx0DDqxEPIc31P.jpg"
-      }
-    ],
-    "genre": "Drama, Historia, Bélica",
-    "rating": "6.1",
-    "telegramLink": "https://t.me/c/2474087426/6861",
-    "fileMessageId": "https://t.me/c/2474087426/6862",
-    "fileName": "Benediction HDRip -  Telegram  - @estrenoscine1.mp4",
-    "fileSize": "1,76 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Siegfried Sassoon fue un hombre complejo que sobrevivió a los terrores de combatir en la I Guerra Mundial y fue condecorado por su valentía, pero a su regreso se convirtió en un firme crítico de la continuación de la guerra por parte de su gobierno. Su poesía se inspiró en sus experiencias en el frente occidental y terminó siendo uno de los principales poetas de guerra de la época. Idolatrado por aristócratas y estrellas del mundo literario y escénico londinense, mantuvo relaciones con varios hombres mientras intentaba aceptar su homosexualidad. Al mismo tiempo, roto por el terror de la guerra, hizo de su viaje vital una búsqueda de la salvación, tratando de hallarla en la conformidad del matrimonio y la religión.",
-    "cover": "https://image.tmdb.org/t/p/w500/bpKEWPhQcG4sRUkuAsTuCnmGdPx.jpg",
-    "trailerKey": "l-F354VwTeE",
-    "ageRatingSpain": "",
-    "tmdbId": 399178,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 6870,
     "title": "¡Átame!",
     "year": "1990",
@@ -66133,50 +65077,6 @@
     "trailerKey": "dQxXne4vmjc",
     "ageRatingSpain": "12",
     "tmdbId": 1319969,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 7047,
-    "title": "Love Me Love Me",
-    "year": "2026",
-    "duration": "99 minutos",
-    "director": "Roger Kumble",
-    "actors": [
-      {
-        "name": "Pepe Barroso",
-        "photo": "https://image.tmdb.org/t/p/w185/1aclLzISTojUZ9CrKsRcI1eIJls.jpg"
-      },
-      {
-        "name": "Mia Jenkins",
-        "photo": "https://image.tmdb.org/t/p/w185/alrv5alzg7p76MnmGETKcGGJY03.jpg"
-      },
-      {
-        "name": "Luca Melucci",
-        "photo": "https://image.tmdb.org/t/p/w185/2lo03n0c384PKsUVrN3L7bYQUuy.jpg"
-      },
-      {
-        "name": "Andrea Guo",
-        "photo": "https://image.tmdb.org/t/p/w185/xFmzjzxzuMvRAEYs9DQPzUQBx3l.jpg"
-      },
-      {
-        "name": "Michelangelo Vizzini",
-        "photo": "https://image.tmdb.org/t/p/w185/oLXMchaEaabWcFl2yAp63WCPlqa.jpg"
-      }
-    ],
-    "genre": "Romance, Drama",
-    "rating": "6.1",
-    "telegramLink": "https://t.me/c/2474087426/7047",
-    "fileMessageId": "https://t.me/c/2474087426/7048",
-    "fileName": "Love Me, Love Me (2026).mp4",
-    "fileSize": "1,88 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Tras la muerte de su hermano, June se muda a Milán para empezar de nuevo. Allí encuentra refugio en Will, el alumno perfecto de su instituto internacional. Pero James, el problemático mejor amigo de Will, que oculta una peligrosa vida en peleas clandestinas de MMA, convierte la rivalidad en una atracción irresistible que obliga a June a elegir entre una vida segura y un amor que lo cambia todo.",
-    "cover": "https://image.tmdb.org/t/p/w500/jfwHKRHRE2X4NTexdzblaioHH51.jpg",
-    "trailerKey": "IQoh4U5GOfo",
-    "ageRatingSpain": "16",
-    "tmdbId": 1317672,
     "sagaId": null,
     "sagaName": null
   },
@@ -67897,50 +66797,6 @@
     "sagaName": "Malas madres - Colección"
   },
   {
-    "id": 7215,
-    "title": "Frozen: El reino del hielo",
-    "year": "2013",
-    "duration": "102 minutos",
-    "director": "Chris Buck",
-    "actors": [
-      {
-        "name": "Kristen Bell",
-        "photo": "https://image.tmdb.org/t/p/w185/rP74dJXl7EjinGM0shQtUOlH5s2.jpg"
-      },
-      {
-        "name": "Idina Menzel",
-        "photo": "https://image.tmdb.org/t/p/w185/eGsyJmAZNV5tUU4RYy2DIRlFVpW.jpg"
-      },
-      {
-        "name": "Jonathan Groff",
-        "photo": "https://image.tmdb.org/t/p/w185/3kmnYKAzSc3Lp7iK5pcj97Hx9Cm.jpg"
-      },
-      {
-        "name": "Josh Gad",
-        "photo": "https://image.tmdb.org/t/p/w185/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
-      },
-      {
-        "name": "Santino Fontana",
-        "photo": "https://image.tmdb.org/t/p/w185/3EtNGPVBN5bBamV817n43kFd4MB.jpg"
-      }
-    ],
-    "genre": "Animación, Familia, Aventura, Fantasía",
-    "rating": "7.2",
-    "telegramLink": "https://t.me/c/2474087426/7215",
-    "fileMessageId": "https://t.me/c/2474087426/7216",
-    "fileName": "Frozen. El reino del hielo (2013).mp4",
-    "fileSize": "1,81 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Cuando una profecía condena a un reino a un invierno eterno, Anna, una joven optimista se une a un temerario montañero llamado Kristoff y a su compinche el reno Sven. Juntos emprenden un viaje épico en busca de Elsa, hermana de Anna y reina de Las Nieves para poner fin al gélido hechizo.",
-    "cover": "https://image.tmdb.org/t/p/w500/sGNuWC4BwqOB4l0tkbKwLy70tXC.jpg",
-    "trailerKey": "XW6sBY4zMy0",
-    "ageRatingSpain": "APTA",
-    "tmdbId": 109445,
-    "sagaId": 386382,
-    "sagaName": "Frozen - Colección"
-  },
-  {
     "id": 7218,
     "title": "Frozen 2",
     "year": "2019",
@@ -68557,47 +67413,6 @@
     "sagaName": null
   },
   {
-    "id": 7305,
-    "title": "El corredor del laberinto III. La cura mortal",
-    "year": "2018",
-    "duration": "142 minutos",
-    "director": "Wes Ball",
-    "actors": [
-      {
-        "name": "Dylan O'Brien",
-        "photo": "https://image.tmdb.org/t/p/w185/xN3GdvIlqsR838gDoblhPH0numP.jpg"
-      },
-      {
-        "name": "Kaya Scodelario",
-        "photo": "https://image.tmdb.org/t/p/w185/qmtXUabwXw0RvyK6R0la6CmvGxr.jpg"
-      },
-      {
-        "name": "Thomas Brodie-Sangster",
-        "photo": "https://image.tmdb.org/t/p/w185/tapXeOg3wnezcjm2ENox0lL2b25.jpg"
-      },
-      {
-        "name": "Ki Hong Lee",
-        "photo": "https://image.tmdb.org/t/p/w185/Ws4cNaHHX4tNddh7mw4zIBZyPb.jpg"
-      },
-      {
-        "name": "Dexter Darden",
-        "photo": "https://image.tmdb.org/t/p/w185/4Io5JOdl17GtCaXt0ZBv0p6IEEk.jpg"
-      }
-    ],
-    "genre": "Ciencia ficción, Acción, Aventura, Suspense",
-    "rating": "7.1",
-    "telegramLink": "https://t.me/c/2474087426/7305",
-    "fileMessageId": "https://t.me/c/2474087426/7306",
-    "fileName": "video_7306.mp4",
-    "fileSize": "1,83 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Thomas lidera a su grupo en una última misión. Deberán entrar en la legendaria Last City, un laberinto controlado por WCKD que puede llegar a ser el laberinto más mortífero de todos. Cualquier persona que lo supere obtendrá las respuestas a las preguntas y los protagonistas quieren saber lo que realmente sucede.",
-    "cover": "https://image.tmdb.org/t/p/w500/kuZOnvzplxPVh71t827F19zY5Ab.jpg",
-    "trailerKey": "ZqlvJSNGfYA",
-    "ageRatingSpain": "12"
-  },
-  {
     "id": 7317,
     "title": "Honey Don't!",
     "year": "2025",
@@ -69034,50 +67849,6 @@
     "trailerKey": "oY5381Oc-kc",
     "ageRatingSpain": "12",
     "tmdbId": 776503,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 7380,
-    "title": "Para entrar a vivir",
-    "year": "2022",
-    "duration": "75 minutos",
-    "director": "Pablo Aragüés",
-    "actors": [
-      {
-        "name": "Bárbara Goenaga",
-        "photo": "https://image.tmdb.org/t/p/w185/cgBlu4aTHiyznJW2g49AF605xk.jpg"
-      },
-      {
-        "name": "Gorka Otxoa",
-        "photo": "https://image.tmdb.org/t/p/w185/lGCe83ymAXMA9sxN5aXlaVvxERC.jpg"
-      },
-      {
-        "name": "Luisa Gavasa",
-        "photo": "https://image.tmdb.org/t/p/w185/wpw0QjiM1JhTVA7YlgBXOhQ30q6.jpg"
-      },
-      {
-        "name": "Kira Miró",
-        "photo": "https://image.tmdb.org/t/p/w185/5hMVeXmpcSKlmEfV1A4Ls44yXqo.jpg"
-      },
-      {
-        "name": "Jorge Usón",
-        "photo": "https://image.tmdb.org/t/p/w185/zXXmIRRFvQbXk5qMPOjGtw21Ion.jpg"
-      }
-    ],
-    "genre": "Comedia, Fantasía, Suspense",
-    "rating": "5.0",
-    "telegramLink": "https://t.me/c/2474087426/7380",
-    "fileMessageId": "https://t.me/c/2474087426/7381",
-    "fileName": "Para entrar a vivir (2022).@CineNcasaa.mp4",
-    "fileSize": "1,36 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Ana y Maxi encuentra la casa de sus sueños. Es tan ideal que hasta les concede todo lo que desean. Pero si dejan de pedir pueden acabar como los anteriores inquilinos.",
-    "cover": "https://image.tmdb.org/t/p/w500/nBuAgLG8AhX9CQI9hbxurfUbJ72.jpg",
-    "trailerKey": "yQvc9zs2E70",
-    "ageRatingSpain": "",
-    "tmdbId": 1017829,
     "sagaId": null,
     "sagaName": null
   },
@@ -73746,50 +72517,6 @@
     "sagaName": null
   },
   {
-    "id": 7921,
-    "title": "Magnolias de acero",
-    "year": "1989",
-    "duration": "117 minutos",
-    "director": "Herbert Ross",
-    "actors": [
-      {
-        "name": "Sally Field",
-        "photo": "https://image.tmdb.org/t/p/w185/iMeq1j9Xwvaf6PbTJ0FQz69fpuA.jpg"
-      },
-      {
-        "name": "Dolly Parton",
-        "photo": "https://image.tmdb.org/t/p/w185/4fnvjhfjqJl2Qx8Rcl1NUd76NIn.jpg"
-      },
-      {
-        "name": "Shirley MacLaine",
-        "photo": "https://image.tmdb.org/t/p/w185/vU4QsP3GRj03S8Z92vrZfkdb7rO.jpg"
-      },
-      {
-        "name": "Daryl Hannah",
-        "photo": "https://image.tmdb.org/t/p/w185/5FllFmoiaru7tjXJ6Orc11OpQcw.jpg"
-      },
-      {
-        "name": "Olympia Dukakis",
-        "photo": "https://image.tmdb.org/t/p/w185/pwoIzB9QSjKkWORQ7SpetnxFizf.jpg"
-      }
-    ],
-    "genre": "Drama, Comedia",
-    "rating": "7.2",
-    "telegramLink": "https://t.me/c/2474087426/7921",
-    "fileMessageId": "https://t.me/c/2474087426/7922",
-    "fileName": "1989-magnolias-de-acero-hd-herbert-ross.mp4",
-    "fileSize": "1,60 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Comedia de carácter coral que refleja la vida cotidiana, no exenta de dramatismo, de un grupo de amigas de diversas edades de una pequeña ciudad sureña. La protagonista, Shelby Eatenton (Julia roberts), es una joven diabética de salud muy precaria que acaba de casarse y a la que los médicos han aconsejado no tener hijos.",
-    "cover": "https://image.tmdb.org/t/p/w500/6TKbq2xyCiAmwZboOrGQ6m4Kdul.jpg",
-    "trailerKey": "d8nojAKKijA",
-    "ageRatingSpain": "",
-    "tmdbId": 10860,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 7924,
     "title": "Sin código de conducta",
     "year": "1999",
@@ -76562,50 +75289,6 @@
     "sagaName": null
   },
   {
-    "id": 8179,
-    "title": "Figuras ocultas",
-    "year": "2016",
-    "duration": "127 minutos",
-    "director": "Theodore Melfi",
-    "actors": [
-      {
-        "name": "Taraji P. Henson",
-        "photo": "https://image.tmdb.org/t/p/w185/jUU2X9mDwJaAniEmJOfvImBS9qb.jpg"
-      },
-      {
-        "name": "Octavia Spencer",
-        "photo": "https://image.tmdb.org/t/p/w185/zDGydyM1fmvNWzQlTAns9IZjNxT.jpg"
-      },
-      {
-        "name": "Janelle Monáe",
-        "photo": "https://image.tmdb.org/t/p/w185/eTYG6eBH1LzLWcdQJaH72Wzxemm.jpg"
-      },
-      {
-        "name": "Kevin Costner",
-        "photo": "https://image.tmdb.org/t/p/w185/608blZipRDZkDpzp8VItB64qMaT.jpg"
-      },
-      {
-        "name": "Kirsten Dunst",
-        "photo": "https://image.tmdb.org/t/p/w185/yhLKGjuiMMdbGnFrR8AREkCZcVF.jpg"
-      }
-    ],
-    "genre": "Drama, Historia",
-    "rating": "8.1",
-    "telegramLink": "https://t.me/c/2474087426/8179",
-    "fileMessageId": "https://t.me/c/2474087426/8180",
-    "fileName": "Figuras Ocultas (2016).mp4",
-    "fileSize": "1,75 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Narra la historia nunca contada de tres brillantes mujeres científicas afroamericanas que trabajaron en la NASA a comienzos de los años sesenta (en plena carrera espacial, y asimismo en mitad de la lucha por los derechos civiles de los negros estadounidenses) en el ambicioso proyecto de poner en órbita al astronauta John Glenn.",
-    "cover": "https://image.tmdb.org/t/p/w500/yiufjE3kfM9e0qIlEdGEmkUcXky.jpg",
-    "trailerKey": "PVcA9NGEwpI",
-    "ageRatingSpain": "APTA",
-    "tmdbId": 381284,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 8185,
     "title": "Gattaca",
     "year": "1997",
@@ -79198,50 +77881,6 @@
     "trailerKey": "gdY-6oZqkVc",
     "ageRatingSpain": "TP",
     "tmdbId": 36914,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 8463,
-    "title": "Como locos... a por el oro",
-    "year": "2008",
-    "duration": "113 minutos",
-    "director": "Andy Tennant",
-    "actors": [
-      {
-        "name": "Matthew McConaughey",
-        "photo": "https://image.tmdb.org/t/p/w185/lCySuYjhXix3FzQdS4oceDDrXKI.jpg"
-      },
-      {
-        "name": "Kate Hudson",
-        "photo": "https://image.tmdb.org/t/p/w185/s79lH1QzEg2fkXULKBxRmU9aNr8.jpg"
-      },
-      {
-        "name": "Donald Sutherland",
-        "photo": "https://image.tmdb.org/t/p/w185/t9rN5Vni7GYmqqNi9nANCZbmewx.jpg"
-      },
-      {
-        "name": "Alexis Dziena",
-        "photo": "https://image.tmdb.org/t/p/w185/vKZ6blAnr7EXVk5rvmKJsK2jhzS.jpg"
-      },
-      {
-        "name": "Ewen Bremner",
-        "photo": "https://image.tmdb.org/t/p/w185/u80rtfJRqCg4qKcdEPmYv8IkCvu.jpg"
-      }
-    ],
-    "genre": "Aventura, Romance, Comedia",
-    "rating": "5.8",
-    "telegramLink": "https://t.me/c/2474087426/8463",
-    "fileMessageId": "https://t.me/c/2474087426/8464",
-    "fileName": "Como locos a por el oro.mp4",
-    "fileSize": "1,59 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Matthew McConaughey y Kate Hudson son un matrimonio que se dedica a la búsqueda de tesoros, pero que pasan por una crisis matrimonial, al borde la ruptura. Sólo encontrar una gran fortuna parece ser la única manera de salvar su relación.",
-    "cover": "https://image.tmdb.org/t/p/w500/iKy79aZx8DC5XvqGn2xzXVJPGOb.jpg",
-    "trailerKey": "LNckeLY3Kkw",
-    "ageRatingSpain": "7",
-    "tmdbId": 8676,
     "sagaId": null,
     "sagaName": null
   },
@@ -87110,50 +85749,6 @@
     "trailerKey": "keGT9BrPXv8",
     "ageRatingSpain": "",
     "tmdbId": 134153,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 9093,
-    "title": "Muerto al llegar",
-    "year": "1988",
-    "duration": "96 minutos",
-    "director": "Annabel Jankel",
-    "actors": [
-      {
-        "name": "Dennis Quaid",
-        "photo": "https://image.tmdb.org/t/p/w185/lMaDAJHzsKH7U3dln2B3kY3rOhE.jpg"
-      },
-      {
-        "name": "Meg Ryan",
-        "photo": "https://image.tmdb.org/t/p/w185/pxfTSfJ4yJWq52uomSWKzigngOa.jpg"
-      },
-      {
-        "name": "Charlotte Rampling",
-        "photo": "https://image.tmdb.org/t/p/w185/Htvl9mN6mlf2a18RAFzNXF3RiG.jpg"
-      },
-      {
-        "name": "Daniel Stern",
-        "photo": "https://image.tmdb.org/t/p/w185/939oerf8bJPrqT2a0N0oGuM1bjn.jpg"
-      },
-      {
-        "name": "Jane Kaczmarek",
-        "photo": "https://image.tmdb.org/t/p/w185/feFWEstrs4gHDIYNMACdvMGdNb9.jpg"
-      }
-    ],
-    "genre": "Misterio, Suspense",
-    "rating": "6.3",
-    "telegramLink": "https://t.me/c/2474087426/9093",
-    "fileMessageId": "https://t.me/c/2474087426/9094",
-    "fileName": "MUERTO AL LLEGAR (1988) hd720.mp4",
-    "fileSize": "1,46 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Dexter Cornell llega moribundo a una comisaría para denunciar su propio asesinato. En su declaración recuerda todo lo sucedido a partir del suicidio de uno de los alumnos de su clase de literatura, y describe todos sus intentos para averiguar la verdad y encontrar al asesino.",
-    "cover": "https://image.tmdb.org/t/p/w500/arPyTJWTFf2o6z5eYbwA8OwcCLm.jpg",
-    "trailerKey": "G5rtVBgOJVI",
-    "ageRatingSpain": "",
-    "tmdbId": 9748,
     "sagaId": null,
     "sagaName": null
   },
@@ -95254,50 +93849,6 @@
     "sagaName": null
   },
   {
-    "id": 9696,
-    "title": "La propuesta",
-    "year": "2005",
-    "duration": "104 minutos",
-    "director": "John Hillcoat",
-    "actors": [
-      {
-        "name": "Guy Pearce",
-        "photo": "https://image.tmdb.org/t/p/w185/vTqk6Nh3WgqPubkS23eOlMAwmwa.jpg"
-      },
-      {
-        "name": "Ray Winstone",
-        "photo": "https://image.tmdb.org/t/p/w185/eSRgAC98u5hQroeZzDeRf60XE21.jpg"
-      },
-      {
-        "name": "Danny Huston",
-        "photo": "https://image.tmdb.org/t/p/w185/mNz9t7MNANopavbLgcsZMMQBJ0u.jpg"
-      },
-      {
-        "name": "Emily Watson",
-        "photo": "https://image.tmdb.org/t/p/w185/bd0qiJXHoLNpkCqABsh67AKRtjC.jpg"
-      },
-      {
-        "name": "David Wenham",
-        "photo": "https://image.tmdb.org/t/p/w185/F7CWSqUE75HtrcdqIQ7UMZ9aTX.jpg"
-      }
-    ],
-    "genre": "Western, Drama",
-    "rating": "7.0",
-    "telegramLink": "https://t.me/c/2474087426/9696",
-    "fileMessageId": "https://t.me/c/2474087426/9697",
-    "fileName": "video_9697.mp4",
-    "fileSize": "1,75 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Australia, finales del siglo XIX. El capitán Stanley (Winstone) ha capturado a dos jóvenes de la banda de los hermanos Burns. El trato que Stanley le ofrece al hermano mediano coloca a éste frente a un dramático dilema moral: si decide salvar a su hermano menor de morir en la horca, entonces morirá su hermano mayor.",
-    "cover": "https://image.tmdb.org/t/p/w500/bbSHSJuO5XjrIKMh6QXXLTg3Yzr.jpg",
-    "trailerKey": "BL9l9W49SRY",
-    "ageRatingSpain": "",
-    "tmdbId": 16608,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 9702,
     "title": "Amor en cuatro letras",
     "year": "2025",
@@ -96042,50 +94593,6 @@
     "trailerKey": "iOX-ucZzFxc",
     "ageRatingSpain": "16",
     "tmdbId": 76640,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 9771,
-    "title": "Espías desde el cielo",
-    "year": "2015",
-    "duration": "102 minutos",
-    "director": "Gavin Hood",
-    "actors": [
-      {
-        "name": "Helen Mirren",
-        "photo": "https://image.tmdb.org/t/p/w185/1reKRrsdsHXJaRVHVyOEg4oPTcZ.jpg"
-      },
-      {
-        "name": "Aaron Paul",
-        "photo": "https://image.tmdb.org/t/p/w185/8Ac9uuoYwZoYVAIJfRLzzLsGGJn.jpg"
-      },
-      {
-        "name": "Alan Rickman",
-        "photo": "https://image.tmdb.org/t/p/w185/1EearzPgXkmYFKvECfWNrctIFT9.jpg"
-      },
-      {
-        "name": "Barkhad Abdi",
-        "photo": "https://image.tmdb.org/t/p/w185/utfeg8GnGyW3aVNcRfhII9RCXB6.jpg"
-      },
-      {
-        "name": "Jeremy Northam",
-        "photo": "https://image.tmdb.org/t/p/w185/lnvV2sEAl1oUkUuUEr51UjxIuRr.jpg"
-      }
-    ],
-    "genre": "Drama, Suspense, Bélica",
-    "rating": "7.0",
-    "telegramLink": "https://t.me/c/2474087426/9771",
-    "fileMessageId": "https://t.me/c/2474087426/9772",
-    "fileName": "Espias desde el cielo (2015).mp4",
-    "fileSize": "1,76 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "La coronel Katherine Powell, una oficial de la inteligencia militar británica, lidera una operación secreta para capturar a un grupo de terroristas en Nairobi, Kenia. Cuando se da cuenta que los terroristas están en una misión suicida, ella debe cambiar sus planes de 'capturar' por 'matar'. El piloto estadounidense de drones Steve Watts recibe la orden de destruir el refugio donde se hallan los terroristas, pero una niña de nueve años ingresa en la zona donde podría ser herida.",
-    "cover": "https://image.tmdb.org/t/p/w500/9NGQs6IB5DyD3lssfLX0B6YZ7yf.jpg",
-    "trailerKey": "HQI2dXJ8zGk",
-    "ageRatingSpain": "12",
-    "tmdbId": 333352,
     "sagaId": null,
     "sagaName": null
   },
@@ -104052,50 +102559,6 @@
     "tmdbId": 466272,
     "sagaId": 1458846,
     "sagaName": "Once Upon a Time... in Hollywood Collection"
-  },
-  {
-    "id": 10531,
-    "title": "No mires arriba",
-    "year": "2021",
-    "duration": "138 minutos",
-    "director": "Adam McKay",
-    "actors": [
-      {
-        "name": "Leonardo DiCaprio",
-        "photo": "https://image.tmdb.org/t/p/w185/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
-      },
-      {
-        "name": "Jennifer Lawrence",
-        "photo": "https://image.tmdb.org/t/p/w185/6WTY6HjXMGxnHilJRVC3eLnu43F.jpg"
-      },
-      {
-        "name": "Meryl Streep",
-        "photo": "https://image.tmdb.org/t/p/w185/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
-      },
-      {
-        "name": "Cate Blanchett",
-        "photo": "https://image.tmdb.org/t/p/w185/vUuEHiAR0eD3XEJhg2DWIjymUAA.jpg"
-      },
-      {
-        "name": "Rob Morgan",
-        "photo": "https://image.tmdb.org/t/p/w185/ps6wR3JZnk6MY9tbtOLORgadqs6.jpg"
-      }
-    ],
-    "genre": "Comedia, Ciencia ficción, Drama",
-    "rating": "7.1",
-    "telegramLink": "https://t.me/c/2474087426/10531",
-    "fileMessageId": "https://t.me/c/2474087426/10532",
-    "fileName": "No mires arriba @CineNcasa.mp4",
-    "fileSize": "1,92 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Dos astrónomos emprenden una gira mediática para avisar a la humanidad de un cometa que va a impactar con la Tierra. ¿Cuál es la respuesta de un mundo apático? «¡Bah!».",
-    "cover": "https://image.tmdb.org/t/p/w500/78olDfo1tQmI1OtyBPovWb98wLD.jpg",
-    "trailerKey": "EFXU7zXB0l8",
-    "ageRatingSpain": "12",
-    "tmdbId": 646380,
-    "sagaId": null,
-    "sagaName": null
   },
   {
     "id": 10534,
@@ -118179,50 +116642,6 @@
     "sagaName": "El rey león (Reinicio) - Colección"
   },
   {
-    "id": 11685,
-    "title": "Leo",
-    "year": "2023",
-    "duration": "102 minutos",
-    "director": "David Wachtenheim",
-    "actors": [
-      {
-        "name": "Adam Sandler",
-        "photo": "https://image.tmdb.org/t/p/w185/iTMnXrPfC1rmom6a9q4hy6YSJWG.jpg"
-      },
-      {
-        "name": "Bill Burr",
-        "photo": "https://image.tmdb.org/t/p/w185/4U95TX23X97OK9csaKVwzqAjFUV.jpg"
-      },
-      {
-        "name": "Cecily Strong",
-        "photo": "https://image.tmdb.org/t/p/w185/g1WbsojbgQAB72UfUJnNWPaB4b5.jpg"
-      },
-      {
-        "name": "Jason Alexander",
-        "photo": "https://image.tmdb.org/t/p/w185/qRezZ2yhM2bmBERt7jVcxo8RVSA.jpg"
-      },
-      {
-        "name": "Rob Schneider",
-        "photo": "https://image.tmdb.org/t/p/w185/nGHHon86e0rxVV1GVMRuKheqf6L.jpg"
-      }
-    ],
-    "genre": "Animación, Comedia, Familia",
-    "rating": "7.3",
-    "telegramLink": "https://t.me/c/2474087426/11685",
-    "fileMessageId": "https://t.me/c/2474087426/11686",
-    "fileName": "Leo (2023).mp4",
-    "fileSize": "1,81 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Leo (Sandler) es un lagarto de 74 años que lleva atrapado en el mismo aula de Florida durante décadas con su compañera de terrario, una tortuga (Bill Burr). Cuando se entera de que solo le queda un año de vida, Leo planea escapar para experimentar la vida en el exterior, pero entonces comienzan sus problemas.",
-    "cover": "https://image.tmdb.org/t/p/w500/bx3nuzVSyDSrSj0HqE2SFvZEeKT.jpg",
-    "trailerKey": "OGxhJOLD4Q0",
-    "ageRatingSpain": "A",
-    "tmdbId": 1075794,
-    "sagaId": 1235977,
-    "sagaName": "Leo Collection"
-  },
-  {
     "id": 11688,
     "title": "Viaje al paraíso",
     "year": "2022",
@@ -125879,50 +124298,6 @@
     "sagaName": null
   },
   {
-    "id": 12287,
-    "title": "Náufragos",
-    "year": "1944",
-    "duration": "96 minutos",
-    "director": "Alfred Hitchcock",
-    "actors": [
-      {
-        "name": "Tallulah Bankhead",
-        "photo": "https://image.tmdb.org/t/p/w185/kYInXXu8oydHuXYabba0Y12MHga.jpg"
-      },
-      {
-        "name": "William Bendix",
-        "photo": "https://image.tmdb.org/t/p/w185/bccGtP3R1aTHFwfc6oDMSdQkxiy.jpg"
-      },
-      {
-        "name": "Walter Slezak",
-        "photo": "https://image.tmdb.org/t/p/w185/ilVLhrlP21zvzfQ02vc5Lnj1O64.jpg"
-      },
-      {
-        "name": "Mary Anderson",
-        "photo": "https://image.tmdb.org/t/p/w185/mvChgqXwiQ65YPGjVnqZFRR8Ap7.jpg"
-      },
-      {
-        "name": "John Hodiak",
-        "photo": "https://image.tmdb.org/t/p/w185/mID9LQsHzbb3u9tMOs7DeTEsNjj.jpg"
-      }
-    ],
-    "genre": "Bélica, Drama",
-    "rating": "7.4",
-    "telegramLink": "https://t.me/c/2474087426/12287",
-    "fileMessageId": "https://t.me/c/2474087426/12288",
-    "fileName": "Naufragos (Alfred Hitchcock) 1944 Hdrip.mp4",
-    "fileSize": "1,82 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Durante la Segunda Guerra Mundial, ocho supervivientes de un barco que ha sido torpedeado comparten un bote salvavidas. También recogerán a un nazi que está a punto de ahogarse, lo que provocará diversas tensiones entre los tripulantes.",
-    "cover": "https://image.tmdb.org/t/p/w500/9oeYBuG7Ev2NwuBmJcpxpY2PR2e.jpg",
-    "trailerKey": "O_SGsmN96hk",
-    "ageRatingSpain": "",
-    "tmdbId": 13321,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 12296,
     "title": "Con la muerte en los talones",
     "year": "1959",
@@ -130627,50 +129002,6 @@
     "trailerKey": "7tn357l-d1U",
     "ageRatingSpain": "",
     "tmdbId": 11228,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 12678,
-    "title": "Como la vida misma",
-    "year": "2010",
-    "duration": "114 minutos",
-    "director": "Greg Berlanti",
-    "actors": [
-      {
-        "name": "Katherine Heigl",
-        "photo": "https://image.tmdb.org/t/p/w185/1yYJI5qtkeJMZo9JU4KMVuO2Hy9.jpg"
-      },
-      {
-        "name": "Josh Duhamel",
-        "photo": "https://image.tmdb.org/t/p/w185/5Rp9aeWdN2S623KCjwfii9MhDK1.jpg"
-      },
-      {
-        "name": "Josh Lucas",
-        "photo": "https://image.tmdb.org/t/p/w185/ueR4CH32f22DGjFxuhnW1o3YKB3.jpg"
-      },
-      {
-        "name": "Alexis Clagett",
-        "photo": null
-      },
-      {
-        "name": "Brynn Clagett",
-        "photo": null
-      }
-    ],
-    "genre": "Comedia, Romance, Drama",
-    "rating": "6.9",
-    "telegramLink": "https://t.me/c/2474087426/12678",
-    "fileMessageId": "https://t.me/c/2474087426/12679",
-    "fileName": "Como la vida misma (2010).mkv",
-    "fileSize": "3,04 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "“Como la vida misma” es una comedia romántica Holly Berenson (Katherine Heigl) es una organizadora de servicios de banquetes para fiestas y Eric Messer (Josh Duhamel) es el director de una cadena de deportes.Tras su primera cita desastrosa, lo único que tienen en común es su antipatía del uno por el otro y su amor por su ahijada, Sophie.Holly y Messer se ven forzados a dejar de lado las diferencias entre ellos mientras viven bajo el mismo techo.Sin embargo la vida los pondrá a prueba, cuando luego de un terrible accidente se convierten en lo único que Sophie tiene en su vida. Holly y Eric se ven obligados a dejar sus diferencias a un lado y sortear ambiciones y calendarios sociales para encontrar la armonía del nuevo hogar que están destinados a formar.",
-    "cover": "https://image.tmdb.org/t/p/w500/yS5rwHNWrJr6n91P9mlstlSO9ca.jpg",
-    "trailerKey": "qGdZ3K-Yl9c",
-    "ageRatingSpain": "A",
-    "tmdbId": 38408,
     "sagaId": null,
     "sagaName": null
   },
@@ -145897,50 +144228,6 @@
     "tmdbId": 28601,
     "sagaId": 180854,
     "sagaName": "Este chico es un demonio - Colección"
-  },
-  {
-    "id": 13784,
-    "title": "A ciegas",
-    "year": "2018",
-    "duration": "124 minutos",
-    "director": "Susanne Bier",
-    "actors": [
-      {
-        "name": "Sandra Bullock",
-        "photo": "https://image.tmdb.org/t/p/w185/4rfjISL3Flx16jfiusXoHbpt87X.jpg"
-      },
-      {
-        "name": "Trevante Rhodes",
-        "photo": "https://image.tmdb.org/t/p/w185/mx11nZOnT5nZbuzFi3TPVBQBZr.jpg"
-      },
-      {
-        "name": "John Malkovich",
-        "photo": "https://image.tmdb.org/t/p/w185/7GoOdGNc4ra1L0F5nJTkmIB37iu.jpg"
-      },
-      {
-        "name": "Sarah Paulson",
-        "photo": "https://image.tmdb.org/t/p/w185/tJnhBV516yrekR3hTDUw15UMbxS.jpg"
-      },
-      {
-        "name": "Jacki Weaver",
-        "photo": "https://image.tmdb.org/t/p/w185/zalCqZnNQMKseFmwQwOlLrl3w2P.jpg"
-      }
-    ],
-    "genre": "Terror, Suspense, Drama",
-    "rating": "6.8",
-    "telegramLink": "https://t.me/c/2474087426/13784",
-    "fileMessageId": "https://t.me/c/2474087426/13785",
-    "fileName": "Bird Box - A ciegas.mp4",
-    "fileSize": "1,98 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Thriller posapocalíptico en el que una mujer y sus dos hijos, estos con los ojos vendados, navegan río abajo tras una sangrienta invasión alienígena de la Tierra intentando evitar a las criaturas extraterrestres. Cuando algo misterioso diezma la población mundial, solo se sabe una cosa: si lo ves, te suicidas. Malorie deberá huir junto a sus dos hijos por un caudaloso y traicionero río, rumbo al único sitio que parece ofrecer refugio. Pero para sobrevivir, deberán completar el peligroso viaje de dos días con los ojos vendados.",
-    "cover": "https://image.tmdb.org/t/p/w500/rntHx0Wet69rb5aUIVrcr4MbqAj.jpg",
-    "trailerKey": "4vFsD_1BFLs",
-    "ageRatingSpain": "16",
-    "tmdbId": 405774,
-    "sagaId": 731067,
-    "sagaName": "Bird Box - Colección"
   },
   {
     "id": 13787,
@@ -171291,50 +169578,6 @@
     "sagaName": "Coco Collection"
   },
   {
-    "id": 15720,
-    "title": "Reality Bites (Bocados de realidad)",
-    "year": "1994",
-    "duration": "95 minutos",
-    "director": "Ben Stiller",
-    "actors": [
-      {
-        "name": "Winona Ryder",
-        "photo": "https://image.tmdb.org/t/p/w185/8RVrlgtua8b53wmK7oZAAkm0N5O.jpg"
-      },
-      {
-        "name": "Ethan Hawke",
-        "photo": "https://image.tmdb.org/t/p/w185/2LoTr6x0TEM7L5em4kSx1VmGDgG.jpg"
-      },
-      {
-        "name": "Janeane Garofalo",
-        "photo": "https://image.tmdb.org/t/p/w185/cdNooT0otUf5QVHDPm9bkGN7gNu.jpg"
-      },
-      {
-        "name": "Steve Zahn",
-        "photo": "https://image.tmdb.org/t/p/w185/rwrPdKGwXnByxUVMxMf8Y7oswi3.jpg"
-      },
-      {
-        "name": "Ben Stiller",
-        "photo": "https://image.tmdb.org/t/p/w185/scgpxhI05JpdNXXfmpK6z0rPOWN.jpg"
-      }
-    ],
-    "genre": "Drama, Romance, Comedia",
-    "rating": "6.5",
-    "telegramLink": "https://t.me/c/2474087426/15720",
-    "fileMessageId": "https://t.me/c/2474087426/15721",
-    "fileName": "Reality_Bites_Bocados_de_realidad_1994_BDRip_m1080p_x265_AC3_Castellano.mkv",
-    "fileSize": "1,77 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Lelaina Pierce (Winona Ryder), ayudante de producción en un programa matinal de televisión, sueña con ser directora de cine. Mientras llega su gran oportunidad rueda un vídeo de sus amigos en los que estos hablan de su realidad cotidiana, sus ambiciones y su falta de expectativas. Entre tanto, debe elegir entre dos amores, un yuppie y su leal amigo Troy. Drama generacional de joven y conocido reparto que se promocionó como la película de la \"generación X\".",
-    "cover": "https://image.tmdb.org/t/p/w500/gtwPRUOtg0UsNJGjXDa1C7tSLW3.jpg",
-    "trailerKey": "xDYGo0UgIVM",
-    "ageRatingSpain": "",
-    "tmdbId": 2788,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 15723,
     "title": "Una cuestión de tiempo",
     "year": "2013",
@@ -194069,50 +192312,6 @@
     "sagaName": null
   },
   {
-    "id": 17400,
-    "title": "Tienes un e-mail",
-    "year": "1998",
-    "duration": "130 minutos",
-    "director": "Nora Ephron",
-    "actors": [
-      {
-        "name": "Meg Ryan",
-        "photo": "https://image.tmdb.org/t/p/w185/pxfTSfJ4yJWq52uomSWKzigngOa.jpg"
-      },
-      {
-        "name": "Tom Hanks",
-        "photo": "https://image.tmdb.org/t/p/w185/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
-      },
-      {
-        "name": "Greg Kinnear",
-        "photo": "https://image.tmdb.org/t/p/w185/iJezGc9XjY0DFPs00SypkuKImFK.jpg"
-      },
-      {
-        "name": "Parker Posey",
-        "photo": "https://image.tmdb.org/t/p/w185/yoFt75JfGUqQ6EV8qN6fckQuElk.jpg"
-      },
-      {
-        "name": "Heather Burns",
-        "photo": "https://image.tmdb.org/t/p/w185/bfxBZFw7YbkWIywC2FDk96IwXOG.jpg"
-      }
-    ],
-    "genre": "Comedia, Romance",
-    "rating": "6.7",
-    "telegramLink": "https://t.me/c/2474087426/17400",
-    "fileMessageId": "https://t.me/c/2474087426/17401",
-    "fileName": "Tienes.un.email.1998.[BDRip.1080p.h264.AC3].mkv",
-    "fileSize": "1,90 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Kathleen Kelly es la propietaria de una librería infantil, un verdadero tesoro cultural de uno de los barrios más esclusivos de Nueva York, y pasa largas noches aburridas junto a su novio Frank , un escritor frustrado que escribe columnas en el periódico. Lo único que apasiona a Kathleen es intercambiar mensajes de correo electrónico con un hombre del que sólo conoce su seudónimo.",
-    "cover": "https://image.tmdb.org/t/p/w500/u0aWANS3eBRVxr2QWfdSYur4Q9y.jpg",
-    "trailerKey": "AKlhYZ-HqKs",
-    "ageRatingSpain": "APTA",
-    "tmdbId": 9489,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 17403,
     "title": "Corazones solitarios",
     "year": "2006",
@@ -206710,51 +204909,6 @@
     "plot": "Una joven anoréxica (Lily Collins) empieza un tratamiento poco convencional en un centro donde crea lazos con otros internos que también sufren trastornos alimentarios.",
     "cover": "https://image.tmdb.org/t/p/w500/tImAdFTG6EYjZFamOYVUc9rRKpB.jpg",
     "trailerKey": "705yRfs6Dbs",
-    "sagaId": null,
-    "sagaName": null,
-    "sagaPoster": null,
-    "ageRatingSpain": ""
-  },
-  {
-    "id": 18018,
-    "title": "Sin compromiso",
-    "year": "2011",
-    "duration": "104 minutos",
-    "director": "Ivan Reitman",
-    "actors": [
-      {
-        "name": "Natalie Portman",
-        "photo": "https://image.tmdb.org/t/p/w185/edPU5HxncLWa1YkgRPNkSd68ONG.jpg"
-      },
-      {
-        "name": "Ashton Kutcher",
-        "photo": "https://image.tmdb.org/t/p/w185/qJlM29jTncF9GpmE0PPVwbp5iPB.jpg"
-      },
-      {
-        "name": "Kevin Kline",
-        "photo": "https://image.tmdb.org/t/p/w185/ArH5dACd9AmWNNMnI6bGEkiFYIM.jpg"
-      },
-      {
-        "name": "Cary Elwes",
-        "photo": "https://image.tmdb.org/t/p/w185/9UszBdQJ9PmyBydIeIBxlStozhW.jpg"
-      },
-      {
-        "name": "Greta Gerwig",
-        "photo": "https://image.tmdb.org/t/p/w185/dxKAhpkz4XNwmRzMG5QOpXjPZ1N.jpg"
-      }
-    ],
-    "genre": "Comedia, Romance",
-    "rating": "6.3",
-    "telegramLink": "https://t.me/c/2474087426/18018",
-    "fileMessageId": "https://t.me/c/2474087426/18019",
-    "fileName": "Sin compromiso (2011)[AC3 5.1].mkv",
-    "fileSize": "2,74 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "tmdbId": 41630,
-    "plot": "Emma (Natalie Portman) y Adam (Ashton Kutcher) son, desde hace mucho tiempo, dos buenos amigos, pero casi arruinan su relación por pasar una noche juntos. Deciden, entonces, preservar su amistad por encima de todo, aunque tengan relaciones íntimas. Muy pronto descubrirán que es muy difícil mantener una relación estrictamente física sin contraer compromiso alguno y al margen de los sentimientos",
-    "cover": "https://image.tmdb.org/t/p/w500/qiVhS4qO9couZ8lkCKAYWOlbTz1.jpg",
-    "trailerKey": "4GMp9ALX91c",
     "sagaId": null,
     "sagaName": null,
     "sagaPoster": null,
@@ -225635,5 +223789,2791 @@
     "sagaName": null,
     "sagaPoster": null,
     "ageRatingSpain": ""
+  },
+  {
+    "id": 18865,
+    "title": "Hombres, mujeres y niños",
+    "year": "2014",
+    "duration": "116 minutos",
+    "director": "Jason Reitman",
+    "actors": [
+      {
+        "name": "Adam Sandler",
+        "photo": "https://image.tmdb.org/t/p/w185/iTMnXrPfC1rmom6a9q4hy6YSJWG.jpg"
+      },
+      {
+        "name": "Jennifer Garner",
+        "photo": "https://image.tmdb.org/t/p/w185/eiX083VOa0RCGSgwENZgVi5MgDi.jpg"
+      },
+      {
+        "name": "Rosemarie DeWitt",
+        "photo": "https://image.tmdb.org/t/p/w185/44sxIdGtYN24R14OmnZbCpcd8J8.jpg"
+      },
+      {
+        "name": "Judy Greer",
+        "photo": "https://image.tmdb.org/t/p/w185/pTLjIjh83R424RGxIfq4U0yx947.jpg"
+      },
+      {
+        "name": "Dean Norris",
+        "photo": "https://image.tmdb.org/t/p/w185/mKRrEbsxAX3ro700HsViFArRM7l.jpg"
+      }
+    ],
+    "genre": "Drama, Comedia",
+    "rating": "6.5",
+    "telegramLink": "https://t.me/c/2474087426/18865",
+    "fileMessageId": "https://t.me/c/2474087426/18866",
+    "fileName": "Hombres,mujeres y niños.mp4",
+    "fileSize": "1,93 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 243684,
+    "plot": "Se trata de una historia que investiga el efecto de internet sobre un grupo de estudiantes de secundaria y también sobre sus padres. Muestra cómo este invento ha cambiado la forma de relacionarse de la gente. Pornografía, blogs y redes sociales serán al mismo tiempo válvula de escape y causa de conflicto dentro de la familia.",
+    "cover": "https://image.tmdb.org/t/p/w500/g5JdaRO2MQHiDARlYNXu3NAnH3S.jpg",
+    "trailerKey": "_WCw2RgA8oY",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18867,
+    "title": "1898. Los últimos de Filipinas",
+    "year": "2016",
+    "duration": "135 minutos",
+    "director": "Salvador Calvo",
+    "actors": [
+      {
+        "name": "Luis Tosar",
+        "photo": "https://image.tmdb.org/t/p/w185/7ZTdhzUCpG9jhsKJeTJbGn36v5F.jpg"
+      },
+      {
+        "name": "Javier Gutiérrez",
+        "photo": "https://image.tmdb.org/t/p/w185/18iTctoABaPVUzS6fDKR4E8PPg5.jpg"
+      },
+      {
+        "name": "Álvaro Cervantes",
+        "photo": "https://image.tmdb.org/t/p/w185/6RAiI4SXIMxLRM1RejLJzMPK7wa.jpg"
+      },
+      {
+        "name": "Karra Elejalde",
+        "photo": "https://image.tmdb.org/t/p/w185/kHODqgc2c7RaZz9Sp7cedgadvzG.jpg"
+      },
+      {
+        "name": "Carlos Hipólito",
+        "photo": "https://image.tmdb.org/t/p/w185/9DgrnvitGxgfVhpBIByxiXBDJ7M.jpg"
+      }
+    ],
+    "genre": "Bélica, Drama, Historia",
+    "rating": "6.5",
+    "telegramLink": "https://t.me/c/2474087426/18867",
+    "fileMessageId": "https://t.me/c/2474087426/18868",
+    "fileName": "1898_Los_ultimos_de_Filipinas_2016_Spanish_BDrip_m720p_x264_AC3.mkv",
+    "fileSize": "2,38 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 403357,
+    "plot": "A finales del siglo XIX, en la colonia española de Filipinas, un destacamento español fue sitiado en el pueblo de Baler, en la isla filipina de Luzón, por insurrectos filipinos revolucionarios, durante 337 días. En diciembre de 1898, con la firma del Tratado de París entre España y Estados Unidos, se ponía fin formalmente a la guerra entre ambos países y España cedía la soberanía sobre Filipinas a Estados Unidos. Debido a esto, los sitiados en Baler son conocidos como \"los últimos de Filipinas\".",
+    "cover": "https://image.tmdb.org/t/p/w500/f0j68TWyH44vPGP9RoHiZegv4LO.jpg",
+    "trailerKey": "UrPizm6tbak",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "12"
+  },
+  {
+    "id": 18869,
+    "title": "La legión del águila",
+    "year": "2011",
+    "duration": "114 minutos",
+    "director": "Kevin Macdonald",
+    "actors": [
+      {
+        "name": "Channing Tatum",
+        "photo": "https://image.tmdb.org/t/p/w185/4TpgnS6l8YUXSne9Av9nda6mjxY.jpg"
+      },
+      {
+        "name": "Mark Strong",
+        "photo": "https://image.tmdb.org/t/p/w185/3cNmatYsoifytg7TfQhI1EHow3v.jpg"
+      },
+      {
+        "name": "Jamie Bell",
+        "photo": "https://image.tmdb.org/t/p/w185/xAfNYOJYOy5ee9PHbBF8Y6xzZ9I.jpg"
+      },
+      {
+        "name": "Donald Sutherland",
+        "photo": "https://image.tmdb.org/t/p/w185/t9rN5Vni7GYmqqNi9nANCZbmewx.jpg"
+      },
+      {
+        "name": "Denis O'Hare",
+        "photo": "https://image.tmdb.org/t/p/w185/zMim5sdMnyd2GFfPd9Jh59Vcog3.jpg"
+      }
+    ],
+    "genre": "Aventura, Drama",
+    "rating": "6.2",
+    "telegramLink": "https://t.me/c/2474087426/18869",
+    "fileMessageId": "https://t.me/c/2474087426/18870",
+    "fileName": "La Legión del Águila (2011, The Eagle) (Spa.Eng.SpaFor).mkv",
+    "fileSize": "3,68 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 49494,
+    "plot": "Siglo II d.C. Adaptación de una novela juvenil de Rosemary Sutcliff (1954). Un legionario romano (Channing Tatum) y su esclavo celta Esca (Jamie Bell) emprenden la búsqueda de la Legión Novena, que desapareció veinte años antes en alguna parte del norte de Escocia y a cuyo frente se encontraba un general que resulta ser el padre del legionario en cuestión.",
+    "cover": "https://image.tmdb.org/t/p/w500/2YiuJ1XEaVC1PCXwgvOXs64vrPC.jpg",
+    "trailerKey": "SItBFjaLArU",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18871,
+    "title": "La impaciencia del corazón",
+    "year": "2022",
+    "duration": "116 minutos",
+    "director": "Bille August",
+    "actors": [
+      {
+        "name": "Esben Smed",
+        "photo": "https://image.tmdb.org/t/p/w185/qqEvYkomcDyAxMy4psx9OpUeKxq.jpg"
+      },
+      {
+        "name": "Clara Rosager",
+        "photo": "https://image.tmdb.org/t/p/w185/aHV34ftsFREjRNaQtG23mqJP2Ae.jpg"
+      },
+      {
+        "name": "Lars Mikkelsen",
+        "photo": "https://image.tmdb.org/t/p/w185/xw3bJxjf8yT8TS8zigEGWQYSaXH.jpg"
+      },
+      {
+        "name": "Rosalinde Mynster",
+        "photo": "https://image.tmdb.org/t/p/w185/1K8pNBSFCDuY2HI2fTE0xAWsXoT.jpg"
+      },
+      {
+        "name": "David Dencik",
+        "photo": "https://image.tmdb.org/t/p/w185/q5wLADc6yYd3owxSEG8VKbf7YWV.jpg"
+      }
+    ],
+    "genre": "Drama, Romance",
+    "rating": "6.4",
+    "telegramLink": "https://t.me/c/2474087426/18871",
+    "fileMessageId": "https://t.me/c/2474087426/18872",
+    "fileName": "La impaciencia del corazón (2022).mkv",
+    "fileSize": "2,89 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 1030009,
+    "plot": "La historia sigue a Anton, cuya máxima prioridad es completar su formación como oficial de caballería. Durante el entrenamiento, ordena a su pelotón que ayude a Baron y conoce a la hija de Baron, Edith, que ha tenido un accidente.",
+    "cover": "https://image.tmdb.org/t/p/w500/2bbfyBh5zUXXQ1MTHqeggRfJbG7.jpg",
+    "trailerKey": "J4lh6o81UOM",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18873,
+    "title": "Leo",
+    "year": "2023",
+    "duration": "102 minutos",
+    "director": "David Wachtenheim",
+    "actors": [
+      {
+        "name": "Adam Sandler",
+        "photo": "https://image.tmdb.org/t/p/w185/iTMnXrPfC1rmom6a9q4hy6YSJWG.jpg"
+      },
+      {
+        "name": "Bill Burr",
+        "photo": "https://image.tmdb.org/t/p/w185/4U95TX23X97OK9csaKVwzqAjFUV.jpg"
+      },
+      {
+        "name": "Cecily Strong",
+        "photo": "https://image.tmdb.org/t/p/w185/g1WbsojbgQAB72UfUJnNWPaB4b5.jpg"
+      },
+      {
+        "name": "Jason Alexander",
+        "photo": "https://image.tmdb.org/t/p/w185/qRezZ2yhM2bmBERt7jVcxo8RVSA.jpg"
+      },
+      {
+        "name": "Rob Schneider",
+        "photo": "https://image.tmdb.org/t/p/w185/nGHHon86e0rxVV1GVMRuKheqf6L.jpg"
+      }
+    ],
+    "genre": "Animación, Comedia, Familia",
+    "rating": "7.3",
+    "telegramLink": "https://t.me/c/2474087426/18873",
+    "fileMessageId": "https://t.me/c/2474087426/18874",
+    "fileName": "Leo_2023_Spanish_English_Subs_WEB_DL_1080p_x264_EAC3_ATMOS_.mkv",
+    "fileSize": "2,53 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 1075794,
+    "plot": "Leo (Sandler) es un lagarto de 74 años que lleva atrapado en el mismo aula de Florida durante décadas con su compañera de terrario, una tortuga (Bill Burr). Cuando se entera de que solo le queda un año de vida, Leo planea escapar para experimentar la vida en el exterior, pero entonces comienzan sus problemas.",
+    "cover": "https://image.tmdb.org/t/p/w500/bx3nuzVSyDSrSj0HqE2SFvZEeKT.jpg",
+    "trailerKey": "OGxhJOLD4Q0",
+    "sagaId": 1235977,
+    "sagaName": "Leo Collection",
+    "sagaPoster": "https://image.tmdb.org/t/p/w500/m3A3nvOddwkenc6Laxs4WS1UTo1.jpg",
+    "ageRatingSpain": "A"
+  },
+  {
+    "id": 18875,
+    "title": "Frozen: El reino del hielo",
+    "year": "2013",
+    "duration": "102 minutos",
+    "director": "Chris Buck",
+    "actors": [
+      {
+        "name": "Kristen Bell",
+        "photo": "https://image.tmdb.org/t/p/w185/rP74dJXl7EjinGM0shQtUOlH5s2.jpg"
+      },
+      {
+        "name": "Idina Menzel",
+        "photo": "https://image.tmdb.org/t/p/w185/eGsyJmAZNV5tUU4RYy2DIRlFVpW.jpg"
+      },
+      {
+        "name": "Jonathan Groff",
+        "photo": "https://image.tmdb.org/t/p/w185/3kmnYKAzSc3Lp7iK5pcj97Hx9Cm.jpg"
+      },
+      {
+        "name": "Josh Gad",
+        "photo": "https://image.tmdb.org/t/p/w185/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
+      },
+      {
+        "name": "Santino Fontana",
+        "photo": "https://image.tmdb.org/t/p/w185/3EtNGPVBN5bBamV817n43kFd4MB.jpg"
+      }
+    ],
+    "genre": "Animación, Familia, Aventura, Fantasía",
+    "rating": "7.2",
+    "telegramLink": "https://t.me/c/2474087426/18875",
+    "fileMessageId": "https://t.me/c/2474087426/18876",
+    "fileName": "Frozen- El reino del hielo-(2013).mkv",
+    "fileSize": "3,49 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 109445,
+    "plot": "Cuando una profecía condena a un reino a un invierno eterno, Anna, una joven optimista se une a un temerario montañero llamado Kristoff y a su compinche el reno Sven. Juntos emprenden un viaje épico en busca de Elsa, hermana de Anna y reina de Las Nieves para poner fin al gélido hechizo.",
+    "cover": "https://image.tmdb.org/t/p/w500/sGNuWC4BwqOB4l0tkbKwLy70tXC.jpg",
+    "trailerKey": "QTvcYow0Z5U",
+    "sagaId": 386382,
+    "sagaName": "Frozen - Colección",
+    "sagaPoster": "https://image.tmdb.org/t/p/w500/uU80Pu8BhEHzZ5Z1ZLjzFe4KnE3.jpg",
+    "ageRatingSpain": "APTA"
+  },
+  {
+    "id": 18877,
+    "title": "Colegas de copas",
+    "year": "2013",
+    "duration": "90 minutos",
+    "director": "Joe Swanberg",
+    "actors": [
+      {
+        "name": "Olivia Wilde",
+        "photo": "https://image.tmdb.org/t/p/w185/jYopRE6nhYGqpb64fVUKrbJVMy1.jpg"
+      },
+      {
+        "name": "Jake Johnson",
+        "photo": "https://image.tmdb.org/t/p/w185/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
+      },
+      {
+        "name": "Anna Kendrick",
+        "photo": "https://image.tmdb.org/t/p/w185/i2HIJQcBsUQ3o9HwEeDwou45D60.jpg"
+      },
+      {
+        "name": "Ron Livingston",
+        "photo": "https://image.tmdb.org/t/p/w185/pr5CjWnkaf5WKTIYh8wtNufjmyb.jpg"
+      },
+      {
+        "name": "Ti West",
+        "photo": "https://image.tmdb.org/t/p/w185/deib6etOMNLn1lhHEENYsRdcVGk.jpg"
+      }
+    ],
+    "genre": "Romance, Drama, Comedia",
+    "rating": "6.0",
+    "telegramLink": "https://t.me/c/2474087426/18877",
+    "fileMessageId": "https://t.me/c/2474087426/18878",
+    "fileName": "Colegas de copas (2013)(m720p)[es AC3 5.1, es AC3 5.1].mkv",
+    "fileSize": "2,19 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 172533,
+    "plot": "Lucas y Kate son dos geeks de la cerveza en una cervecería de Chicago. Inseparables en el trabajo, los dos lo comparten todo, desde bromas infantiles a una afición por el esnobismo alcohólico, hasta una atracción apenas enmascarada por su ocasional coqueteo. Ambos están comprometidos en otras relaciones- Jake vive con su novia, Jill, y Kate con su novio, Chris.",
+    "cover": "https://image.tmdb.org/t/p/w500/jlFu0PmXkSjEvGNLQNPFQnM95ve.jpg",
+    "trailerKey": "5lAOfjUNjEs",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18879,
+    "title": "Pixels",
+    "year": "2015",
+    "duration": "105 minutos",
+    "director": "Chris Columbus",
+    "actors": [
+      {
+        "name": "Adam Sandler",
+        "photo": "https://image.tmdb.org/t/p/w185/iTMnXrPfC1rmom6a9q4hy6YSJWG.jpg"
+      },
+      {
+        "name": "Kevin James",
+        "photo": "https://image.tmdb.org/t/p/w185/dqyUARUWykoMT3eRDgy7vmQY5PG.jpg"
+      },
+      {
+        "name": "Michelle Monaghan",
+        "photo": "https://image.tmdb.org/t/p/w185/z5j4HVHEYf1RR9eiz1QkcxaSExZ.jpg"
+      },
+      {
+        "name": "Peter Dinklage",
+        "photo": "https://image.tmdb.org/t/p/w185/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
+      },
+      {
+        "name": "Josh Gad",
+        "photo": "https://image.tmdb.org/t/p/w185/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
+      }
+    ],
+    "genre": "Acción, Comedia, Ciencia ficción",
+    "rating": "5.8",
+    "telegramLink": "https://t.me/c/2474087426/18879",
+    "fileMessageId": "https://t.me/c/2474087426/18880",
+    "fileName": "pixels.2015.1080p.x264.ac3.mkv",
+    "fileSize": "3,91 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 257344,
+    "plot": "Pixels cuenta como unos extraterrestres malinterpretan las imágenes de las máquinas recreativas como una declaración de guerra y deciden atacar la tierra, empleando dichos juegos como modelos para el asalto. El presidente de EEUU, Will Cooper (Kevin James), recurre entonces a su gran amigo de la infancia y campeón de las maquinitas de los años 80, Sam Brenner (Adam Sandler), quien actualmente trabaja como instalador de sistemas de home cinema, para encabezar un equipo de expertos jugadores de su época (Dinklage y Gad) cuya misión será derrotar a los extraterrestres y salvar al planeta. Monaghan interpreta al experto en armas del equipo.",
+    "cover": "https://image.tmdb.org/t/p/w500/d45faoiDeZsrdIdYpLy34vtYf3S.jpg",
+    "trailerKey": "Lo9IWjUnMeo",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "7"
+  },
+  {
+    "id": 18881,
+    "title": "Sonic 2: La película",
+    "year": "2022",
+    "duration": "123 minutos",
+    "director": "Jeff Fowler",
+    "actors": [
+      {
+        "name": "Ben Schwartz",
+        "photo": "https://image.tmdb.org/t/p/w185/hWEQe66jXUAGVhbU5dy8s0IrrAQ.jpg"
+      },
+      {
+        "name": "James Marsden",
+        "photo": "https://image.tmdb.org/t/p/w185/lf7OnfKZnMgNh9b98764tqSocGK.jpg"
+      },
+      {
+        "name": "Tika Sumpter",
+        "photo": "https://image.tmdb.org/t/p/w185/1zTXufyuQFPXVthryH7KVoZAfb7.jpg"
+      },
+      {
+        "name": "Colleen O'Shaughnessey",
+        "photo": "https://image.tmdb.org/t/p/w185/y3Kl5tCX1XD6uyL9wefTRbEXTwj.jpg"
+      },
+      {
+        "name": "Idris Elba",
+        "photo": "https://image.tmdb.org/t/p/w185/be1bVF7qGX91a6c5WeRPs5pKXln.jpg"
+      }
+    ],
+    "genre": "Acción, Aventura, Familia, Comedia",
+    "rating": "7.4",
+    "telegramLink": "https://t.me/c/2474087426/18881",
+    "fileMessageId": "https://t.me/c/2474087426/18882",
+    "fileName": "Sonic 2 La película (2022) 1080p By Caronte.mp4",
+    "fileSize": "3,68 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 675353,
+    "plot": "Después de establecerse en Green Hills, Sonic se muere por demostrar que tiene madera de auténtico héroe. La prueba de fuego llega con el retorno del malvado Robotnik, en esta ocasión con un nuevo compinche, Knuckles, en busca de una esmeralda que tiene el poder de destruir civilizaciones. Sonic forma equipo con su propio compañero de fatigas, Tails, y juntos se lanzan a una aventura que les llevará por todo el mundo en busca de la preciada piedra para evitar que caiga en manos equivocadas.",
+    "cover": "https://image.tmdb.org/t/p/w500/sJiHVM0A3OXDVxl4Z6a7ihMPHfm.jpg",
+    "trailerKey": "cF5uf8a2Xds",
+    "sagaId": 720879,
+    "sagaName": "Sonic - Colección",
+    "sagaPoster": "https://image.tmdb.org/t/p/w500/fx5ap8o1RDwSoiEJho98jyussY3.jpg",
+    "ageRatingSpain": "A"
+  },
+  {
+    "id": 18883,
+    "title": "La desaparición de Sidney Hall",
+    "year": "2018",
+    "duration": "119 minutos",
+    "director": "Shawn Christensen",
+    "actors": [
+      {
+        "name": "Logan Lerman",
+        "photo": "https://image.tmdb.org/t/p/w185/ckcpgSvSWOhi8mvAfR1Cpsakg3S.jpg"
+      },
+      {
+        "name": "Elle Fanning",
+        "photo": "https://image.tmdb.org/t/p/w185/ucC5faqfEYVhoC25M6Hi3znZmab.jpg"
+      },
+      {
+        "name": "Kyle Chandler",
+        "photo": "https://image.tmdb.org/t/p/w185/66n7XNj1dyYkzCBWR3Lq8Vz4PJ1.jpg"
+      },
+      {
+        "name": "Michelle Monaghan",
+        "photo": "https://image.tmdb.org/t/p/w185/z5j4HVHEYf1RR9eiz1QkcxaSExZ.jpg"
+      },
+      {
+        "name": "Blake Jenner",
+        "photo": "https://image.tmdb.org/t/p/w185/kszxYaWRtBaaRueetSb6SJiiNBt.jpg"
+      }
+    ],
+    "genre": "Drama, Misterio, Romance",
+    "rating": "6.7",
+    "telegramLink": "https://t.me/c/2474087426/18883",
+    "fileMessageId": "https://t.me/c/2474087426/18884",
+    "fileName": "La desaparición de Sidney Hall.mkv",
+    "fileSize": "3,19 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 353066,
+    "plot": "El joven escritor Sidney Hall escribe un libro que definió a su generación y le hizo mundialmente famoso. Pero la fama amenaza con destruirle y más tarde desaparece sin dejar rastro. El declive de su carrera profesional se aprecia a medida que van pasando los años y este largometraje lo muestra a través de sus dieciocho, veinticuatro y treinta años.",
+    "cover": "https://image.tmdb.org/t/p/w500/vPBQn4FaikvTRwMXUnPrqSenbGH.jpg",
+    "trailerKey": "ldf_qZrtjyc",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18885,
+    "title": "Terror en la Antártida (Whiteout)",
+    "year": "2009",
+    "duration": "101 minutos",
+    "director": "Dominic Sena",
+    "actors": [
+      {
+        "name": "Kate Beckinsale",
+        "photo": "https://image.tmdb.org/t/p/w185/pSqr8hkkPl06Id3kfpxX0EuKKjE.jpg"
+      },
+      {
+        "name": "Gabriel Macht",
+        "photo": "https://image.tmdb.org/t/p/w185/lacMH4Ju1x9AsKXm7mDkklSsPyV.jpg"
+      },
+      {
+        "name": "Tom Skerritt",
+        "photo": "https://image.tmdb.org/t/p/w185/oWFCyBLm1lsbsbT5Nmx3SPMaqFZ.jpg"
+      },
+      {
+        "name": "Columbus Short",
+        "photo": "https://image.tmdb.org/t/p/w185/rUHCNAvu9xOmBP7i9jAABR7j5cg.jpg"
+      },
+      {
+        "name": "Shawn Doyle",
+        "photo": "https://image.tmdb.org/t/p/w185/s5Y7kLgxmXeDx0pozhmA7V91yZf.jpg"
+      }
+    ],
+    "genre": "Acción, Crimen, Misterio, Suspense",
+    "rating": "5.6",
+    "telegramLink": "https://t.me/c/2474087426/18885",
+    "fileMessageId": "https://t.me/c/2474087426/18886",
+    "fileName": "Whiteout_2009_Spanish_English_Spanishsub_Englishsub_BDrip_1080p.mkv",
+    "fileSize": "3,76 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 22787,
+    "plot": "En una base científica de la Antártida, el lugar más aislado e inhóspito del planeta, la agente Carrie Stetko (Kate Beckinsale) se ha ocupado rutinariamente durante dos años de asuntos de seguridad. Sin embargo, cuando, por fin, llega el momento de volver a su casa, un piloto descubre en medio de la nieve el cadáver de un hombre asesinado. Ahora bien, todo el personal está a punto de evacuar la base ante la llegada de una gigantesca tormenta, de modo que la agente Stetko dispone de muy poco tiempo para identificar al culpable.",
+    "cover": "https://image.tmdb.org/t/p/w500/hyIUVE1tHd9II9U11vAQSHI4zRH.jpg",
+    "trailerKey": "QpXrG1l8-GM",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18887,
+    "title": "Como la vida misma",
+    "year": "2010",
+    "duration": "114 minutos",
+    "director": "Greg Berlanti",
+    "actors": [
+      {
+        "name": "Katherine Heigl",
+        "photo": "https://image.tmdb.org/t/p/w185/1yYJI5qtkeJMZo9JU4KMVuO2Hy9.jpg"
+      },
+      {
+        "name": "Josh Duhamel",
+        "photo": "https://image.tmdb.org/t/p/w185/5Rp9aeWdN2S623KCjwfii9MhDK1.jpg"
+      },
+      {
+        "name": "Josh Lucas",
+        "photo": "https://image.tmdb.org/t/p/w185/ueR4CH32f22DGjFxuhnW1o3YKB3.jpg"
+      },
+      {
+        "name": "Alexis Clagett",
+        "photo": null
+      },
+      {
+        "name": "Brynn Clagett",
+        "photo": null
+      }
+    ],
+    "genre": "Comedia, Romance, Drama",
+    "rating": "6.9",
+    "telegramLink": "https://t.me/c/2474087426/18887",
+    "fileMessageId": "https://t.me/c/2474087426/18888",
+    "fileName": "Como_La_Vida_Misma_2010_Life_As_We_Know_It_WEBDL_Castellano.mkv",
+    "fileSize": "3,04 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 38408,
+    "plot": "“Como la vida misma” es una comedia romántica Holly Berenson (Katherine Heigl) es una organizadora de servicios de banquetes para fiestas y Eric Messer (Josh Duhamel) es el director de una cadena de deportes.Tras su primera cita desastrosa, lo único que tienen en común es su antipatía del uno por el otro y su amor por su ahijada, Sophie.Holly y Messer se ven forzados a dejar de lado las diferencias entre ellos mientras viven bajo el mismo techo.Sin embargo la vida los pondrá a prueba, cuando luego de un terrible accidente se convierten en lo único que Sophie tiene en su vida. Holly y Eric se ven obligados a dejar sus diferencias a un lado y sortear ambiciones y calendarios sociales para encontrar la armonía del nuevo hogar que están destinados a formar.",
+    "cover": "https://image.tmdb.org/t/p/w500/yS5rwHNWrJr6n91P9mlstlSO9ca.jpg",
+    "trailerKey": "qGdZ3K-Yl9c",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "A"
+  },
+  {
+    "id": 18889,
+    "title": "El retrato de Dorian Gray",
+    "year": "1945",
+    "duration": "110 minutos",
+    "director": "Albert Lewin",
+    "actors": [
+      {
+        "name": "George Sanders",
+        "photo": "https://image.tmdb.org/t/p/w185/5tzdY4lCnfbLZU8Wblp5xfjn10B.jpg"
+      },
+      {
+        "name": "Hurd Hatfield",
+        "photo": "https://image.tmdb.org/t/p/w185/qKD6VLGdw8gW5nlK4r7AHnK7gvj.jpg"
+      },
+      {
+        "name": "Donna Reed",
+        "photo": "https://image.tmdb.org/t/p/w185/gO2sb3qfGWn9beecguFErp0tlv9.jpg"
+      },
+      {
+        "name": "Angela Lansbury",
+        "photo": "https://image.tmdb.org/t/p/w185/gGAWbfMqhJnXzC8dRLeOSXOo9vO.jpg"
+      },
+      {
+        "name": "Peter Lawford",
+        "photo": "https://image.tmdb.org/t/p/w185/bRZ2A4UR2JMMQxw0VxcMBQDgVQs.jpg"
+      }
+    ],
+    "genre": "Drama, Terror, Fantasía",
+    "rating": "7.1",
+    "telegramLink": "https://t.me/c/2474087426/18889",
+    "fileMessageId": "https://t.me/c/2474087426/18890",
+    "fileName": "el.retrato.de.dorian.gray.1945.1080p.x264.ac3.mkv",
+    "fileSize": "3,70 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 16559,
+    "plot": "Dorian Gray es un joven aristócrata muy atractivo que vende su alma al Diablo a cambio de la eterna juventud. Gracias a una invocación consigue que sea el retrato que le ha hecho su amigo Basil Hallward el que sufra el proceso natural del envejecimiento.",
+    "cover": "https://image.tmdb.org/t/p/w500/f456gG1RPIuVvuHcaAWsp4M7dbx.jpg",
+    "trailerKey": "jp7xAM-ZCCg",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18891,
+    "title": "Náufragos",
+    "year": "1944",
+    "duration": "96 minutos",
+    "director": "Alfred Hitchcock",
+    "actors": [
+      {
+        "name": "Tallulah Bankhead",
+        "photo": "https://image.tmdb.org/t/p/w185/kYInXXu8oydHuXYabba0Y12MHga.jpg"
+      },
+      {
+        "name": "William Bendix",
+        "photo": "https://image.tmdb.org/t/p/w185/bccGtP3R1aTHFwfc6oDMSdQkxiy.jpg"
+      },
+      {
+        "name": "Walter Slezak",
+        "photo": "https://image.tmdb.org/t/p/w185/ilVLhrlP21zvzfQ02vc5Lnj1O64.jpg"
+      },
+      {
+        "name": "Mary Anderson",
+        "photo": "https://image.tmdb.org/t/p/w185/mvChgqXwiQ65YPGjVnqZFRR8Ap7.jpg"
+      },
+      {
+        "name": "John Hodiak",
+        "photo": "https://image.tmdb.org/t/p/w185/mID9LQsHzbb3u9tMOs7DeTEsNjj.jpg"
+      }
+    ],
+    "genre": "Bélica, Drama",
+    "rating": "7.4",
+    "telegramLink": "https://t.me/c/2474087426/18891",
+    "fileMessageId": "https://t.me/c/2474087426/18892",
+    "fileName": "naufragos.1944.1080p.x264.ac3.mkv",
+    "fileSize": "3,46 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 13321,
+    "plot": "Durante la Segunda Guerra Mundial, ocho supervivientes de un barco que ha sido torpedeado comparten un bote salvavidas. También recogerán a un nazi que está a punto de ahogarse, lo que provocará diversas tensiones entre los tripulantes.",
+    "cover": "https://image.tmdb.org/t/p/w500/9oeYBuG7Ev2NwuBmJcpxpY2PR2e.jpg",
+    "trailerKey": "O_SGsmN96hk",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18893,
+    "title": "Solo ante el peligro",
+    "year": "1952",
+    "duration": "84 minutos",
+    "director": "Fred Zinnemann",
+    "actors": [
+      {
+        "name": "Gary Cooper",
+        "photo": "https://image.tmdb.org/t/p/w185/9qVldt5g8g3lQBu81nd05Hg2MNP.jpg"
+      },
+      {
+        "name": "Thomas Mitchell",
+        "photo": "https://image.tmdb.org/t/p/w185/uOhcftGVj7tPrCKBYHYtYPlQKUP.jpg"
+      },
+      {
+        "name": "Lloyd Bridges",
+        "photo": "https://image.tmdb.org/t/p/w185/lO4HWxYvneC0dMFckK2WrKPZa9o.jpg"
+      },
+      {
+        "name": "Katy Jurado",
+        "photo": "https://image.tmdb.org/t/p/w185/zm9x2v0CvL3qCSLPgkE7TcuDkg2.jpg"
+      },
+      {
+        "name": "Grace Kelly",
+        "photo": "https://image.tmdb.org/t/p/w185/gnz3NGJrUERwklqfuPWXxcOPs0Q.jpg"
+      }
+    ],
+    "genre": "Western",
+    "rating": "7.7",
+    "telegramLink": "https://t.me/c/2474087426/18893",
+    "fileMessageId": "https://t.me/c/2474087426/18894",
+    "fileName": "Solo_Ante_El_Peligro_Spanish_English_Subs_HD_1080p_x264_AC3_by_Geot.mkv",
+    "fileSize": "3,71 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 288,
+    "plot": "Will Kane, el sheriff del pequeño pueblo de Hadleyville, acaba de contraer matrimonio con Amy. Los recién casados proyectan trasladarse a la ciudad y abrir un pequeño negocio; pero, de repente, empieza a correr por el pueblo la noticia de que Frank Miller, un criminal que Kane había atrapado y llevado ante la justicia, ha salido de la cárcel y llegará al pueblo en el tren del mediodía para vengarse de Kane. El tiempo va pasando lentamente, pero nadie en el pueblo está dispuesto a ayudar al sheriff.",
+    "cover": "https://image.tmdb.org/t/p/w500/9wGUWTtUfCvW5qVv8kHkPZBikKd.jpg",
+    "trailerKey": "vFRm6xPDLFc",
+    "sagaId": 1807342,
+    "sagaName": "High Noon Collection",
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18895,
+    "title": "Love Me Love Me",
+    "year": "2026",
+    "duration": "99 minutos",
+    "director": "Roger Kumble",
+    "actors": [
+      {
+        "name": "Pepe Barroso",
+        "photo": "https://image.tmdb.org/t/p/w185/1aclLzISTojUZ9CrKsRcI1eIJls.jpg"
+      },
+      {
+        "name": "Mia Jenkins",
+        "photo": "https://image.tmdb.org/t/p/w185/alrv5alzg7p76MnmGETKcGGJY03.jpg"
+      },
+      {
+        "name": "Luca Melucci",
+        "photo": "https://image.tmdb.org/t/p/w185/2lo03n0c384PKsUVrN3L7bYQUuy.jpg"
+      },
+      {
+        "name": "Andrea Guo",
+        "photo": "https://image.tmdb.org/t/p/w185/xFmzjzxzuMvRAEYs9DQPzUQBx3l.jpg"
+      },
+      {
+        "name": "Michelangelo Vizzini",
+        "photo": "https://image.tmdb.org/t/p/w185/oLXMchaEaabWcFl2yAp63WCPlqa.jpg"
+      }
+    ],
+    "genre": "Romance, Drama",
+    "rating": "6.1",
+    "telegramLink": "https://t.me/c/2474087426/18895",
+    "fileMessageId": "https://t.me/c/2474087426/18896",
+    "fileName": "love.me.love.me.2026.1080p.x264.eac3.mkv",
+    "fileSize": "3,53 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 1317672,
+    "plot": "Tras la muerte de su hermano, June se muda a Milán para empezar de nuevo. Allí encuentra refugio en Will, el alumno perfecto de su instituto internacional. Pero James, el problemático mejor amigo de Will, que oculta una peligrosa vida en peleas clandestinas de MMA, convierte la rivalidad en una atracción irresistible que obliga a June a elegir entre una vida segura y un amor que lo cambia todo.",
+    "cover": "https://image.tmdb.org/t/p/w500/jfwHKRHRE2X4NTexdzblaioHH51.jpg",
+    "trailerKey": "IQoh4U5GOfo",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "16"
+  },
+  {
+    "id": 18897,
+    "title": "Matar al Nani",
+    "year": "1988",
+    "duration": "112 minutos",
+    "director": "Roberto Bodegas",
+    "actors": [
+      {
+        "name": "Frédéric Deban",
+        "photo": "https://image.tmdb.org/t/p/w185/7ab2rGDeHtTB7mUE5ErA2feEfbW.jpg"
+      },
+      {
+        "name": "José Pedro Carrión",
+        "photo": "https://image.tmdb.org/t/p/w185/nWckZhviTyIB8n7bzo2qBOp3itJ.jpg"
+      },
+      {
+        "name": "Eulalia Ramon Estrach",
+        "photo": "https://image.tmdb.org/t/p/w185/erpJMOmTYaVQwfVwZM4yu6RPv9g.jpg"
+      },
+      {
+        "name": "Chema de Miguel",
+        "photo": "https://image.tmdb.org/t/p/w185/jAf66knHTMR5LZS6NO4dHj7yl4C.jpg"
+      },
+      {
+        "name": "Fermí Reixach",
+        "photo": "https://image.tmdb.org/t/p/w185/1V1K53TgdcH6WXNjPeZK77imE25.jpg"
+      }
+    ],
+    "genre": "Crimen, Drama",
+    "rating": "4.5",
+    "telegramLink": "https://t.me/c/2474087426/18897",
+    "fileMessageId": "https://t.me/c/2474087426/18898",
+    "fileName": "matar.nani.1988.1080p.x264.ac3.mkv",
+    "fileSize": "3,91 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 276677,
+    "plot": "Santiago Corella, El Nani, es un atracador de joyerías nacido en un familia marginal. Algunos altos cargos de la Policía, junto con el industrial y joyero Molero, montan una organización de estafa a las aseguradoras, para lo cual utilizan los servicios de una banda de atracadores para robar joyerías con total impunidad. Con el cambio de gobierno, el ministro del interior socialista pide mayor control policial en los atracos a joyerías y que se encuentre la mercancía robada. Es entonces cuando el Nani deja de ser útil a la organización.",
+    "cover": "https://image.tmdb.org/t/p/w500/kQQd03Joa4n1NNHcQsCWMzONqzu.jpg",
+    "trailerKey": "uHTgFqyHwiM",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "12"
+  },
+  {
+    "id": 18899,
+    "title": "¿Bailamos?",
+    "year": "2004",
+    "duration": "106 minutos",
+    "director": "Peter Chelsom",
+    "actors": [
+      {
+        "name": "Richard Gere",
+        "photo": "https://image.tmdb.org/t/p/w185/i7wcBNmFldh2E4QInCvmv7CPSIR.jpg"
+      },
+      {
+        "name": "Jennifer Lopez",
+        "photo": "https://image.tmdb.org/t/p/w185/aTUyQzZ9w6EJq5VXWX3C2ewZTAF.jpg"
+      },
+      {
+        "name": "Susan Sarandon",
+        "photo": "https://image.tmdb.org/t/p/w185/jR6l2EfvvGA8qCzZ7MB5FT9ZLkq.jpg"
+      },
+      {
+        "name": "Lisa Ann Walter",
+        "photo": "https://image.tmdb.org/t/p/w185/3xeMzT5zOC0UM9DgHne3oGZmf1R.jpg"
+      },
+      {
+        "name": "Stanley Tucci",
+        "photo": "https://image.tmdb.org/t/p/w185/q4TanMDI5Rgsvw4SfyNbPBh4URr.jpg"
+      }
+    ],
+    "genre": "Drama, Romance, Comedia",
+    "rating": "6.4",
+    "telegramLink": "https://t.me/c/2474087426/18899",
+    "fileMessageId": "https://t.me/c/2474087426/18900",
+    "fileName": "¿Bailamos (2004).mkv",
+    "fileSize": "2,55 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 4380,
+    "plot": "John Clark es un adicto al trabajo que siente estar atrapado en una aburrida existencia de emociones. Pero una noche, toda su vida cambia cuando la visión de una hermosa instructora de baile lo inspira a romper su rutina e inscribirse a clases de baile de salón. Ahora, deberá escoger sus pasos con cuidado, y mover muy bien sus pies, para poder mantener su nueva y emocionante pasión oculta de su familia y sus amigos.",
+    "cover": "https://image.tmdb.org/t/p/w500/p5n6pHAmx051Qe6qKJKEOtJXWLz.jpg",
+    "trailerKey": "UGtS3CL-zpo",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "APTA"
+  },
+  {
+    "id": 18901,
+    "title": "¡Qué ruina de función!",
+    "year": "1992",
+    "duration": "101 minutos",
+    "director": "Peter Bogdanovich",
+    "actors": [
+      {
+        "name": "Carol Burnett",
+        "photo": "https://image.tmdb.org/t/p/w185/cxIvKChBGjmjsaLLX8CGivPRhZi.jpg"
+      },
+      {
+        "name": "Michael Caine",
+        "photo": "https://image.tmdb.org/t/p/w185/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
+      },
+      {
+        "name": "Denholm Elliott",
+        "photo": "https://image.tmdb.org/t/p/w185/qqgkT4QMMUbiFztfcUVLPYRXAxD.jpg"
+      },
+      {
+        "name": "Julie Hagerty",
+        "photo": "https://image.tmdb.org/t/p/w185/bQZ0bcFNyE4a3GDNfYMmfO7eWMl.jpg"
+      },
+      {
+        "name": "Marilu Henner",
+        "photo": "https://image.tmdb.org/t/p/w185/fuuVDigwqg5D2pioextPJJ4tLWg.jpg"
+      }
+    ],
+    "genre": "Comedia",
+    "rating": "7.2",
+    "telegramLink": "https://t.me/c/2474087426/18901",
+    "fileMessageId": "https://t.me/c/2474087426/18902",
+    "fileName": "Qué ruina de función - 1992.mkv",
+    "fileSize": "3,89 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 26670,
+    "plot": "Lloyd Fellow dirige a un grupo teatral se las ve y las desea para representar una función que está peligrando a causa de los conflictos personales surgidos entre sus heterogéneos y excéntricos actores y actrices.",
+    "cover": "https://image.tmdb.org/t/p/w500/ihytTYhtkKzMEXacuYCmdQMJNd9.jpg",
+    "trailerKey": "lgeKkMTsdeg",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18903,
+    "title": "Superagente 86 de película",
+    "year": "2008",
+    "duration": "110 minutos",
+    "director": "Peter Segal",
+    "actors": [
+      {
+        "name": "Steve Carell",
+        "photo": "https://image.tmdb.org/t/p/w185/sSxw69G0znJuettMYGDCAXfSwSY.jpg"
+      },
+      {
+        "name": "Anne Hathaway",
+        "photo": "https://image.tmdb.org/t/p/w185/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
+      },
+      {
+        "name": "Dwayne Johnson",
+        "photo": "https://image.tmdb.org/t/p/w185/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
+      },
+      {
+        "name": "Alan Arkin",
+        "photo": "https://image.tmdb.org/t/p/w185/p4UB1MjbsdHEZCKCiEcvppHTTvd.jpg"
+      },
+      {
+        "name": "Terence Stamp",
+        "photo": "https://image.tmdb.org/t/p/w185/ept9urkuhPbGndVXkERw39R9oid.jpg"
+      }
+    ],
+    "genre": "Acción, Comedia, Suspense",
+    "rating": "6.2",
+    "telegramLink": "https://t.me/c/2474087426/18903",
+    "fileMessageId": "https://t.me/c/2474087426/18904",
+    "fileName": "Superagente 86 de película [2008][1080p][x265][Esp-Eng].mkv",
+    "fileSize": "3,53 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 11665,
+    "plot": "Adaptación de la serie de televisión de los años 60 \"Superagente 86\" interpretada por Don Adams y Barbara Feldon. Steve Carell interpreta al despistado y atolondrado Superagente 86 de la agencia de inteligencia gubernamental CONTROL, que lucha contra las fuerzas del mal encarnadas en KAOS, la agencia rival. Dicho agente siempre va acompañado de su compañera, la agente 99.",
+    "cover": "https://image.tmdb.org/t/p/w500/lKSOh8Sm0iFLeT5zmf2HyhBwfiF.jpg",
+    "trailerKey": "-fYuByCXniA",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "7"
+  },
+  {
+    "id": 18905,
+    "title": "El camino de vuelta",
+    "year": "2013",
+    "duration": "103 minutos",
+    "director": "Nat Faxon",
+    "actors": [
+      {
+        "name": "Liam James",
+        "photo": "https://image.tmdb.org/t/p/w185/a8qMiwUEbiohMnjwyMSOSrivUUE.jpg"
+      },
+      {
+        "name": "Steve Carell",
+        "photo": "https://image.tmdb.org/t/p/w185/sSxw69G0znJuettMYGDCAXfSwSY.jpg"
+      },
+      {
+        "name": "Toni Collette",
+        "photo": "https://image.tmdb.org/t/p/w185/lzXRh16qe4HHeBN6tMyw0DHvaMn.jpg"
+      },
+      {
+        "name": "AnnaSophia Robb",
+        "photo": "https://image.tmdb.org/t/p/w185/okjWYbypCkPWvTxdKrv0Kyh3atX.jpg"
+      },
+      {
+        "name": "Sam Rockwell",
+        "photo": "https://image.tmdb.org/t/p/w185/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
+      }
+    ],
+    "genre": "Comedia, Drama",
+    "rating": "7.1",
+    "telegramLink": "https://t.me/c/2474087426/18905",
+    "fileMessageId": "https://t.me/c/2474087426/18906",
+    "fileName": "El_camino_de_vuelta_2013_Spanish_English_Subs_HD_720p_x264_AC3_.mkv",
+    "fileSize": "2,88 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 147773,
+    "plot": "Duncan (Liam James) es un adolescente de 14 años que, en el transcurso de un verano, tratará de encontrar la fuerza que precisa para poder encontrarse a sí mismo, y de paso, enfrentarse a su padrastro (Steve Carell), que bebe, consume drogas y se va de juerga con otras mujeres, y para volver a relacionarse con su madre (Toni Collette).",
+    "cover": "https://image.tmdb.org/t/p/w500/93MDuMlhMBAKYXrEH3YN9dpjiqR.jpg",
+    "trailerKey": "6IUjRMVVstw",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18907,
+    "title": "Soñadores",
+    "year": "2003",
+    "duration": "120 minutos",
+    "director": "Bernardo Bertolucci",
+    "actors": [
+      {
+        "name": "Michael Pitt",
+        "photo": "https://image.tmdb.org/t/p/w185/mKSjyfqcXTVjFhIFw6Esjlz1Tps.jpg"
+      },
+      {
+        "name": "Eva Green",
+        "photo": "https://image.tmdb.org/t/p/w185/vwjOWfUeDk5fQr8jraKlR1Yfxxq.jpg"
+      },
+      {
+        "name": "Louis Garrel",
+        "photo": "https://image.tmdb.org/t/p/w185/iKJ1SL0im6tJVnE777HNLX2kUeG.jpg"
+      },
+      {
+        "name": "Anna Chancellor",
+        "photo": "https://image.tmdb.org/t/p/w185/gKU8hHdC45q9WpYy4SeNLEhPwtK.jpg"
+      },
+      {
+        "name": "Robin Renucci",
+        "photo": "https://image.tmdb.org/t/p/w185/l7VOCPtcpIzm52cpNbo0xsa4uTn.jpg"
+      }
+    ],
+    "genre": "Drama, Romance",
+    "rating": "7.2",
+    "telegramLink": "https://t.me/c/2474087426/18907",
+    "fileMessageId": "https://t.me/c/2474087426/18908",
+    "fileName": "Soñadores - The Dreamers (2003)1280x720.mkv",
+    "fileSize": "2,97 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 1278,
+    "plot": "París, 1968. Isabelle y su hermano Theo, solos en la ciudad mientras sus padres están de viaje, invitan a su apartamento a Matthew, un joven estudiante americano al que han conocido en un cine. Una vez en casa establecen unas reglas para conocerse mutuamente, explorando emociones y erotismo a través de una serie de juegos extremadamente arriesgados.",
+    "cover": "https://image.tmdb.org/t/p/w500/rodHx4ps0AtxqQaEvhiOKxfWt4b.jpg",
+    "trailerKey": "9DsxpEA9EUc",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "18"
+  },
+  {
+    "id": 18909,
+    "title": "Dead Man Down (La venganza del hombre muerto)",
+    "year": "2013",
+    "duration": "110 minutos",
+    "director": "Niels Arden Oplev",
+    "actors": [
+      {
+        "name": "Colin Farrell",
+        "photo": "https://image.tmdb.org/t/p/w185/5FdalJbrbZ5UCsED5rFrXpvbqJa.jpg"
+      },
+      {
+        "name": "Noomi Rapace",
+        "photo": "https://image.tmdb.org/t/p/w185/m0J6ZqEyNljqF1DXBoC9DcMStHP.jpg"
+      },
+      {
+        "name": "Terrence Howard",
+        "photo": "https://image.tmdb.org/t/p/w185/eZ6uRZOYWZAyjNmWpDKGdLL6WUC.jpg"
+      },
+      {
+        "name": "Dominic Cooper",
+        "photo": "https://image.tmdb.org/t/p/w185/wFPdARerxpaAaHucYGTSNqViWpn.jpg"
+      },
+      {
+        "name": "Isabelle Huppert",
+        "photo": "https://image.tmdb.org/t/p/w185/wGG9v1Uci3sfrbjt0bRXkLrTqjY.jpg"
+      }
+    ],
+    "genre": "Suspense, Acción, Crimen, Drama",
+    "rating": "6.2",
+    "telegramLink": "https://t.me/c/2474087426/18909",
+    "fileMessageId": "https://t.me/c/2474087426/18910",
+    "fileName": "Dead Man Down, La venganza del hombre muerto.mkv",
+    "fileSize": "3,68 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 102362,
+    "plot": "Victor es la mano derecha de Alphonse, un mafioso neoyorquino que vive bajo la amenaza de un asesino que está matando a todos los miembros de su banda. Victor conoce a Beatrice, una mujer misteriosa que vive enfrente de su edificio y por la que empieza a sentirse atraído. Pronto descubre que la mujer ha sido víctima de un crimen y busca venganza. Pero ella también descubre que Víctor pretende vengar la muerte de su mujer y de su hija. Estos dos seres heridos y obsesionados llevarán a cabo juntos un oscuro y violento plan de venganza.",
+    "cover": "https://image.tmdb.org/t/p/w500/tkCVMdYWE4QZ9mUY8DCvRDIIxqf.jpg",
+    "trailerKey": "88NfB6wKWis",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "16"
+  },
+  {
+    "id": 18911,
+    "title": "El inolvidable Simon Birch",
+    "year": "1998",
+    "duration": "109 minutos",
+    "director": "Mark Steven Johnson",
+    "actors": [
+      {
+        "name": "Ian Michael Smith",
+        "photo": "https://image.tmdb.org/t/p/w185/fmaeuaOTXmmqfkMLDq7tkzjvhKH.jpg"
+      },
+      {
+        "name": "Joseph Mazzello",
+        "photo": "https://image.tmdb.org/t/p/w185/44gsv7TlXOOKDGg5aRtqxZjM9ae.jpg"
+      },
+      {
+        "name": "Ashley Judd",
+        "photo": "https://image.tmdb.org/t/p/w185/5771ZxVIs5rQbI1SV8TOlAFcF15.jpg"
+      },
+      {
+        "name": "Oliver Platt",
+        "photo": "https://image.tmdb.org/t/p/w185/ipBzOzgWRdxxYoM5xNN1cfenFaC.jpg"
+      },
+      {
+        "name": "David Strathairn",
+        "photo": "https://image.tmdb.org/t/p/w185/w5YM2cGefPnkoyIXCi2UrCQW53r.jpg"
+      }
+    ],
+    "genre": "Comedia, Drama, Familia",
+    "rating": "6.9",
+    "telegramLink": "https://t.me/c/2474087426/18911",
+    "fileMessageId": "https://t.me/c/2474087426/18912",
+    "fileName": "El.inolvidable.Simon.Birch.(1998).WEBRip.720p.x264-AC3.mkv",
+    "fileSize": "3,62 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 22796,
+    "plot": "Aunque Simon Birch es el niño más pequeño de la ciudad, en lo profundo de su corazón sabe que ha nacido para hacer algo grande. Su vida es una constante búsqueda para descubrir su destino; sin embargo, parece que sólo sabe meterse en líos. Mientras tanto, Joe, su mejor amigo, trata de encontrar a su padre, a pesar de que su madre siempre lo ha mantenido en secreto. (FILMAFFINITY)",
+    "cover": "https://image.tmdb.org/t/p/w500/wVOuj0cfaBn7CLpVQimksjdyfSQ.jpg",
+    "trailerKey": "AGU8cOHxSxo",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18913,
+    "title": "El Señor Wakefield",
+    "year": "2017",
+    "duration": "106 minutos",
+    "director": "Robin Swicord",
+    "actors": [
+      {
+        "name": "Bryan Cranston",
+        "photo": "https://image.tmdb.org/t/p/w185/kNyTXGkiSP8W4Gs60hF7UoxZnWN.jpg"
+      },
+      {
+        "name": "Jennifer Garner",
+        "photo": "https://image.tmdb.org/t/p/w185/eiX083VOa0RCGSgwENZgVi5MgDi.jpg"
+      },
+      {
+        "name": "Jason O'Mara",
+        "photo": "https://image.tmdb.org/t/p/w185/9Cs9PD5pwUkFQPLmpp5e6wkFQoY.jpg"
+      },
+      {
+        "name": "Beverly D'Angelo",
+        "photo": "https://image.tmdb.org/t/p/w185/8fYQIA8dAaA4GOTxOFSKIvTqzi.jpg"
+      },
+      {
+        "name": "Ian Anthony Dale",
+        "photo": "https://image.tmdb.org/t/p/w185/8BefdFLbFrXy24ljYjfNTZ8LKEz.jpg"
+      }
+    ],
+    "genre": "Drama",
+    "rating": "6.1",
+    "telegramLink": "https://t.me/c/2474087426/18913",
+    "fileMessageId": "https://t.me/c/2474087426/18914",
+    "fileName": "El_Sr_Wakefield_Spanish_English_spanishsub_englishsub_HD_720p_x264.mkv",
+    "fileSize": "2,33 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 369894,
+    "plot": "Un hombre estresado y harto de su monótona vida decide abandonar a su familia para vivir en el ático de su casa durante meses sin que nadie lo sepa, considerándole tanto la policía como su familia una persona \"desparecida\".",
+    "cover": "https://image.tmdb.org/t/p/w500/iJpphHvQGGic2i1Xbpw2umLcwsx.jpg",
+    "trailerKey": "_58s4tQJO_c",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "7"
+  },
+  {
+    "id": 18915,
+    "title": "El Lobo",
+    "year": "2004",
+    "duration": "125 minutos",
+    "director": "Miguel Courtois",
+    "actors": [
+      {
+        "name": "Eduardo Noriega",
+        "photo": "https://image.tmdb.org/t/p/w185/wL2pCdw5lNsDrWRor3rxwLaSTQK.jpg"
+      },
+      {
+        "name": "Jose Coronado",
+        "photo": "https://image.tmdb.org/t/p/w185/9xo68HzH8n78Xv6gMzKK7XnjtHd.jpg"
+      },
+      {
+        "name": "Mélanie Doutey",
+        "photo": "https://image.tmdb.org/t/p/w185/xgLVvAhEOIY9Wsrcwpiw7mykmDB.jpg"
+      },
+      {
+        "name": "Silvia Abascal",
+        "photo": "https://image.tmdb.org/t/p/w185/eyCPRiZ96RN6dFa556d3b3trzK1.jpg"
+      },
+      {
+        "name": "Santiago Ramos",
+        "photo": "https://image.tmdb.org/t/p/w185/c90hbrOQRRUH08EZyE0ctvxweMU.jpg"
+      }
+    ],
+    "genre": "Suspense, Historia",
+    "rating": "6.5",
+    "telegramLink": "https://t.me/c/2474087426/18915",
+    "fileMessageId": "https://t.me/c/2474087426/18916",
+    "fileName": "El.Lobo.(2004).WEB-DL.1080p.x265.AC3.mkv",
+    "fileSize": "2,39 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 36610,
+    "plot": "Mikel Lejarza, alias \"Lobo\", fue un agente de los servicios secretos españoles que consiguió infiltrarse en ETA entre 1973 y 1975. Provocó la caída de unos 150 activistas y colaboradores, incluyendo a los miembros más destacados de los comandos especiales y a la cúpula dirigente. La \"Operación Lobo\", supuso un mazazo a la organización terrorista en un momento en el que sus sangrientos atentados se estaban convirtiendo en la excusa perfecta para que los sectores más involucionistas del franquismo intentaran bloquear la instauración de la democracia. El infiltrado era el mayor seguro policial contra ETA. Cuando ETA lo descubrió, lo condenó a muerte y empapeló el País Vasco de carteles con su fotografía bajo la leyenda \"Se busca\". \"El Lobo\" tuvo entonces que cambiar de identidad y de rostro y desaparecer sin dejar rastro.",
+    "cover": "https://image.tmdb.org/t/p/w500/grbm7ADpAzXCQLWPWITHtKP2UBa.jpg",
+    "trailerKey": null,
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "18"
+  },
+  {
+    "id": 18917,
+    "title": "Muerto al llegar",
+    "year": "1988",
+    "duration": "96 minutos",
+    "director": "Annabel Jankel",
+    "actors": [
+      {
+        "name": "Dennis Quaid",
+        "photo": "https://image.tmdb.org/t/p/w185/lMaDAJHzsKH7U3dln2B3kY3rOhE.jpg"
+      },
+      {
+        "name": "Meg Ryan",
+        "photo": "https://image.tmdb.org/t/p/w185/pxfTSfJ4yJWq52uomSWKzigngOa.jpg"
+      },
+      {
+        "name": "Charlotte Rampling",
+        "photo": "https://image.tmdb.org/t/p/w185/7fhg5FCcl0VfYERP5D0unpybqgx.jpg"
+      },
+      {
+        "name": "Daniel Stern",
+        "photo": "https://image.tmdb.org/t/p/w185/939oerf8bJPrqT2a0N0oGuM1bjn.jpg"
+      },
+      {
+        "name": "Jane Kaczmarek",
+        "photo": "https://image.tmdb.org/t/p/w185/feFWEstrs4gHDIYNMACdvMGdNb9.jpg"
+      }
+    ],
+    "genre": "Misterio, Suspense",
+    "rating": "6.3",
+    "telegramLink": "https://t.me/c/2474087426/18917",
+    "fileMessageId": "https://t.me/c/2474087426/18918",
+    "fileName": "Muerto al llegar (1988) (1080p).mp4",
+    "fileSize": "2,10 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 9748,
+    "plot": "Dexter Cornell llega moribundo a una comisaría para denunciar su propio asesinato. En su declaración recuerda todo lo sucedido a partir del suicidio de uno de los alumnos de su clase de literatura, y describe todos sus intentos para averiguar la verdad y encontrar al asesino.",
+    "cover": "https://image.tmdb.org/t/p/w500/arPyTJWTFf2o6z5eYbwA8OwcCLm.jpg",
+    "trailerKey": "G5rtVBgOJVI",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18919,
+    "title": "Magnolias de acero",
+    "year": "1989",
+    "duration": "117 minutos",
+    "director": "Herbert Ross",
+    "actors": [
+      {
+        "name": "Sally Field",
+        "photo": "https://image.tmdb.org/t/p/w185/iMeq1j9Xwvaf6PbTJ0FQz69fpuA.jpg"
+      },
+      {
+        "name": "Dolly Parton",
+        "photo": "https://image.tmdb.org/t/p/w185/4fnvjhfjqJl2Qx8Rcl1NUd76NIn.jpg"
+      },
+      {
+        "name": "Shirley MacLaine",
+        "photo": "https://image.tmdb.org/t/p/w185/vU4QsP3GRj03S8Z92vrZfkdb7rO.jpg"
+      },
+      {
+        "name": "Daryl Hannah",
+        "photo": "https://image.tmdb.org/t/p/w185/hwjKABJKTUap1F3MK8bgm5YKPlK.jpg"
+      },
+      {
+        "name": "Olympia Dukakis",
+        "photo": "https://image.tmdb.org/t/p/w185/pwoIzB9QSjKkWORQ7SpetnxFizf.jpg"
+      }
+    ],
+    "genre": "Drama, Comedia",
+    "rating": "7.2",
+    "telegramLink": "https://t.me/c/2474087426/18919",
+    "fileMessageId": "https://t.me/c/2474087426/18920",
+    "fileName": "Magnolias.De.Acero.(Spanish.English.Subs).HD.1080p.x264-AC3.mkv",
+    "fileSize": "2,85 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 10860,
+    "plot": "Comedia de carácter coral que refleja la vida cotidiana, no exenta de dramatismo, de un grupo de amigas de diversas edades de una pequeña ciudad sureña. La protagonista, Shelby Eatenton (Julia roberts), es una joven diabética de salud muy precaria que acaba de casarse y a la que los médicos han aconsejado no tener hijos.",
+    "cover": "https://image.tmdb.org/t/p/w500/6TKbq2xyCiAmwZboOrGQ6m4Kdul.jpg",
+    "trailerKey": "d8nojAKKijA",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18921,
+    "title": "Benediction",
+    "year": "2021",
+    "duration": "137 minutos",
+    "director": "Terence Davies",
+    "actors": [
+      {
+        "name": "Jack Lowden",
+        "photo": "https://image.tmdb.org/t/p/w185/mQeiB35UBxjcO1D0pc8ZHKJW5dP.jpg"
+      },
+      {
+        "name": "Peter Capaldi",
+        "photo": "https://image.tmdb.org/t/p/w185/r5bEXZBOSA89SZvv4jjqa4iSgst.jpg"
+      },
+      {
+        "name": "Simon Russell Beale",
+        "photo": "https://image.tmdb.org/t/p/w185/uw0ngaqgT8qXwJqVr353cx1mEdB.jpg"
+      },
+      {
+        "name": "Jeremy Irvine",
+        "photo": "https://image.tmdb.org/t/p/w185/wnyLs0r9j1IB4zK2QBkgg2TyAzZ.jpg"
+      },
+      {
+        "name": "Calam Lynch",
+        "photo": "https://image.tmdb.org/t/p/w185/zWp0xW5dMHNvSVYapsRxroqg14Q.jpg"
+      }
+    ],
+    "genre": "Drama, Historia, Bélica",
+    "rating": "6.1",
+    "telegramLink": "https://t.me/c/2474087426/18921",
+    "fileMessageId": "https://t.me/c/2474087426/18922",
+    "fileName": "Benediction (2021, eng-spa, sub eng-spa).mkv",
+    "fileSize": "2,75 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 399178,
+    "plot": "Siegfried Sassoon fue un hombre complejo que sobrevivió a los terrores de combatir en la I Guerra Mundial y fue condecorado por su valentía, pero a su regreso se convirtió en un firme crítico de la continuación de la guerra por parte de su gobierno. Su poesía se inspiró en sus experiencias en el frente occidental y terminó siendo uno de los principales poetas de guerra de la época. Idolatrado por aristócratas y estrellas del mundo literario y escénico londinense, mantuvo relaciones con varios hombres mientras intentaba aceptar su homosexualidad. Al mismo tiempo, roto por el terror de la guerra, hizo de su viaje vital una búsqueda de la salvación, tratando de hallarla en la conformidad del matrimonio y la religión.",
+    "cover": "https://image.tmdb.org/t/p/w500/bpKEWPhQcG4sRUkuAsTuCnmGdPx.jpg",
+    "trailerKey": "l-F354VwTeE",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18923,
+    "title": "Duelo de hermanos: La historia de Adidas y Puma",
+    "year": "2016",
+    "duration": "135 minutos",
+    "director": "Oliver Dommenget",
+    "actors": [
+      {
+        "name": "Ken Duken",
+        "photo": "https://image.tmdb.org/t/p/w185/y0W1vcjV7RWmVAIgm03erG47fHs.jpg"
+      },
+      {
+        "name": "Torben Liebrecht",
+        "photo": "https://image.tmdb.org/t/p/w185/2wOsGzDKRbKA5phd4o5zkx6lzIS.jpg"
+      },
+      {
+        "name": "Christopher Gareisen",
+        "photo": "https://image.tmdb.org/t/p/w185/xAJUFhBcb7rQuY5UT6JoautyQ0K.jpg"
+      },
+      {
+        "name": "Martin Hentschel",
+        "photo": "https://image.tmdb.org/t/p/w185/41SxP2KYhxsWfWhJce6sv0ovhUM.jpg"
+      },
+      {
+        "name": "David C. Bunners",
+        "photo": "https://image.tmdb.org/t/p/w185/oNtAC4qYkyRVynXJAU0x2yYYn0t.jpg"
+      }
+    ],
+    "genre": "Drama",
+    "rating": "7.0",
+    "telegramLink": "https://t.me/c/2474087426/18923",
+    "fileMessageId": "https://t.me/c/2474087426/18924",
+    "fileName": "Duelo de hermanos, La historia de Adidas y Puma (2016).mkv",
+    "fileSize": "2,36 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 359483,
+    "plot": "En los años 20, los hermanos Dassler se dedican a fabricar zapatillas deportivas. Tras la Segunda Guerra Mundial, la relación entre ellos se deteriora hasta el punto de convertirse en rivales.",
+    "cover": "https://image.tmdb.org/t/p/w500/6t2VO9KePtkG5ndZ8j7eNE52zWh.jpg",
+    "trailerKey": "MqLIp8kOkjY",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18925,
+    "title": "Para entrar a vivir",
+    "year": "2022",
+    "duration": "75 minutos",
+    "director": "Pablo Aragüés",
+    "actors": [
+      {
+        "name": "Bárbara Goenaga",
+        "photo": "https://image.tmdb.org/t/p/w185/cgBlu4aTHiyznJW2g49AF605xk.jpg"
+      },
+      {
+        "name": "Gorka Otxoa",
+        "photo": "https://image.tmdb.org/t/p/w185/lGCe83ymAXMA9sxN5aXlaVvxERC.jpg"
+      },
+      {
+        "name": "Luisa Gavasa",
+        "photo": "https://image.tmdb.org/t/p/w185/wpw0QjiM1JhTVA7YlgBXOhQ30q6.jpg"
+      },
+      {
+        "name": "Kira Miró",
+        "photo": "https://image.tmdb.org/t/p/w185/5hMVeXmpcSKlmEfV1A4Ls44yXqo.jpg"
+      },
+      {
+        "name": "Jorge Usón",
+        "photo": "https://image.tmdb.org/t/p/w185/zXXmIRRFvQbXk5qMPOjGtw21Ion.jpg"
+      }
+    ],
+    "genre": "Comedia, Fantasía, Suspense",
+    "rating": "5.0",
+    "telegramLink": "https://t.me/c/2474087426/18925",
+    "fileMessageId": "https://t.me/c/2474087426/18926",
+    "fileName": "Para entrar a vivir (2022).mkv",
+    "fileSize": "3,00 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 1017829,
+    "plot": "Ana y Maxi encuentra la casa de sus sueños. Es tan ideal que hasta les concede todo lo que desean. Pero si dejan de pedir pueden acabar como los anteriores inquilinos.",
+    "cover": "https://image.tmdb.org/t/p/w500/nBuAgLG8AhX9CQI9hbxurfUbJ72.jpg",
+    "trailerKey": "yQvc9zs2E70",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18927,
+    "title": "Reencarnación",
+    "year": "2004",
+    "duration": "100 minutos",
+    "director": "Jonathan Glazer",
+    "actors": [
+      {
+        "name": "Nicole Kidman",
+        "photo": "https://image.tmdb.org/t/p/w185/4KSQDodyBtTDMaREYgMdWD1LbH1.jpg"
+      },
+      {
+        "name": "Cameron Bright",
+        "photo": "https://image.tmdb.org/t/p/w185/27thyaSbqHJc66d4pqNYXvnNS7i.jpg"
+      },
+      {
+        "name": "Danny Huston",
+        "photo": "https://image.tmdb.org/t/p/w185/mNz9t7MNANopavbLgcsZMMQBJ0u.jpg"
+      },
+      {
+        "name": "Lauren Bacall",
+        "photo": "https://image.tmdb.org/t/p/w185/iCOzbSzCSUC6D9EcyXtVb2FRNu0.jpg"
+      },
+      {
+        "name": "Alison Elliott",
+        "photo": "https://image.tmdb.org/t/p/w185/vn7cFU2IcTz4C1EQXlf2w0M4Qcq.jpg"
+      }
+    ],
+    "genre": "Drama, Misterio",
+    "rating": "6.1",
+    "telegramLink": "https://t.me/c/2474087426/18927",
+    "fileMessageId": "https://t.me/c/2474087426/18928",
+    "fileName": "Reencarnación - 2004 - 1080p.WEBRip.x264.mkv",
+    "fileSize": "2,11 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 10740,
+    "plot": "Diez años después de la muerte de su marido Sean, Anna acepta casarse con Joseph. Pero un día Anna conoce a un niño que dice ser la reencarnación de Sean, y que le pide que no se case con Joseph.",
+    "cover": "https://image.tmdb.org/t/p/w500/l3jZ02LsmMWA9vV7PXtFy61t2AO.jpg",
+    "trailerKey": "EGmqOPTy720",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18929,
+    "title": "Como locos... a por el oro",
+    "year": "2008",
+    "duration": "113 minutos",
+    "director": "Andy Tennant",
+    "actors": [
+      {
+        "name": "Matthew McConaughey",
+        "photo": "https://image.tmdb.org/t/p/w185/lCySuYjhXix3FzQdS4oceDDrXKI.jpg"
+      },
+      {
+        "name": "Kate Hudson",
+        "photo": "https://image.tmdb.org/t/p/w185/s79lH1QzEg2fkXULKBxRmU9aNr8.jpg"
+      },
+      {
+        "name": "Donald Sutherland",
+        "photo": "https://image.tmdb.org/t/p/w185/t9rN5Vni7GYmqqNi9nANCZbmewx.jpg"
+      },
+      {
+        "name": "Alexis Dziena",
+        "photo": "https://image.tmdb.org/t/p/w185/vKZ6blAnr7EXVk5rvmKJsK2jhzS.jpg"
+      },
+      {
+        "name": "Ewen Bremner",
+        "photo": "https://image.tmdb.org/t/p/w185/7ZayRqxxy5JsQpiUPA0iVeRHny6.jpg"
+      }
+    ],
+    "genre": "Aventura, Romance, Comedia",
+    "rating": "5.8",
+    "telegramLink": "https://t.me/c/2474087426/18929",
+    "fileMessageId": "https://t.me/c/2474087426/18930",
+    "fileName": "Como locos... a por el oro (2008) BDRip 1080p x265.mkv",
+    "fileSize": "3,61 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 8676,
+    "plot": "Matthew McConaughey y Kate Hudson son un matrimonio que se dedica a la búsqueda de tesoros, pero que pasan por una crisis matrimonial, al borde la ruptura. Sólo encontrar una gran fortuna parece ser la única manera de salvar su relación.",
+    "cover": "https://image.tmdb.org/t/p/w500/iKy79aZx8DC5XvqGn2xzXVJPGOb.jpg",
+    "trailerKey": "LNckeLY3Kkw",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "7"
+  },
+  {
+    "id": 18931,
+    "title": "Un paseo para recordar",
+    "year": "2002",
+    "duration": "100 minutos",
+    "director": "Adam Shankman",
+    "actors": [
+      {
+        "name": "Mandy Moore",
+        "photo": "https://image.tmdb.org/t/p/w185/2n0rqUGojRNEHrmtPeCEptHREEY.jpg"
+      },
+      {
+        "name": "Shane West",
+        "photo": "https://image.tmdb.org/t/p/w185/ojneb5n8o7THBxUdaJZb58MkGZ6.jpg"
+      },
+      {
+        "name": "Peter Coyote",
+        "photo": "https://image.tmdb.org/t/p/w185/AglpxXP9wBM567UMGL9DAMbid1V.jpg"
+      },
+      {
+        "name": "Daryl Hannah",
+        "photo": "https://image.tmdb.org/t/p/w185/hwjKABJKTUap1F3MK8bgm5YKPlK.jpg"
+      },
+      {
+        "name": "Lauren German",
+        "photo": "https://image.tmdb.org/t/p/w185/if1TbO8dSfPiDCMfy52nH7A2D7.jpg"
+      }
+    ],
+    "genre": "Drama, Romance",
+    "rating": "7.7",
+    "telegramLink": "https://t.me/c/2474087426/18931",
+    "fileMessageId": "https://t.me/c/2474087426/18932",
+    "fileName": "Un_paseo_para_recordar_2002_Spanish_English_Subs_BDRip_1080p_x264.mkv",
+    "fileSize": "3,86 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 10229,
+    "plot": "Jamie era la última persona de la que se enamoraría Landon. Demasiado seria y conservadora para su gusto. Hija de un pastor de la iglesia baptista, Jamie no tenía miedo de manifestar que la fe era lo más importante en su vida, aunque ello le costara las críticas de sus compañeros. Landon y su pandilla mandaban en la escuela, pero su reinado terminaría en cuanto salieran del instituto y tuvieran que afrontar las responsabilidades de la vida.",
+    "cover": "https://image.tmdb.org/t/p/w500/ud1yId0IvFKBseGf4KXwmjShwsN.jpg",
+    "trailerKey": "JxPI047J7Wc",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "7"
+  },
+  {
+    "id": 18933,
+    "title": "La propuesta",
+    "year": "2005",
+    "duration": "104 minutos",
+    "director": "John Hillcoat",
+    "actors": [
+      {
+        "name": "Guy Pearce",
+        "photo": "https://image.tmdb.org/t/p/w185/vTqk6Nh3WgqPubkS23eOlMAwmwa.jpg"
+      },
+      {
+        "name": "Ray Winstone",
+        "photo": "https://image.tmdb.org/t/p/w185/kDShEv6zPfArgcwXliGWKR65Mmo.jpg"
+      },
+      {
+        "name": "Danny Huston",
+        "photo": "https://image.tmdb.org/t/p/w185/mNz9t7MNANopavbLgcsZMMQBJ0u.jpg"
+      },
+      {
+        "name": "Emily Watson",
+        "photo": "https://image.tmdb.org/t/p/w185/bd0qiJXHoLNpkCqABsh67AKRtjC.jpg"
+      },
+      {
+        "name": "David Wenham",
+        "photo": "https://image.tmdb.org/t/p/w185/F7CWSqUE75HtrcdqIQ7UMZ9aTX.jpg"
+      }
+    ],
+    "genre": "Western, Drama",
+    "rating": "7.0",
+    "telegramLink": "https://t.me/c/2474087426/18933",
+    "fileMessageId": "https://t.me/c/2474087426/18934",
+    "fileName": "La_propuesta_2005_Spanish_English_Subs_BDrip_1080p_HEVCx265_AC3.mkv",
+    "fileSize": "3,65 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 16608,
+    "plot": "Australia, finales del siglo XIX. El capitán Stanley (Winstone) ha capturado a dos jóvenes de la banda de los hermanos Burns. El trato que Stanley le ofrece al hermano mediano coloca a éste frente a un dramático dilema moral: si decide salvar a su hermano menor de morir en la horca, entonces morirá su hermano mayor.",
+    "cover": "https://image.tmdb.org/t/p/w500/bbSHSJuO5XjrIKMh6QXXLTg3Yzr.jpg",
+    "trailerKey": "BL9l9W49SRY",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18935,
+    "title": "El corredor del laberinto: La cura mortal",
+    "year": "2018",
+    "duration": "142 minutos",
+    "director": "Wes Ball",
+    "actors": [
+      {
+        "name": "Dylan O'Brien",
+        "photo": "https://image.tmdb.org/t/p/w185/xN3GdvIlqsR838gDoblhPH0numP.jpg"
+      },
+      {
+        "name": "Kaya Scodelario",
+        "photo": "https://image.tmdb.org/t/p/w185/qmtXUabwXw0RvyK6R0la6CmvGxr.jpg"
+      },
+      {
+        "name": "Thomas Brodie-Sangster",
+        "photo": "https://image.tmdb.org/t/p/w185/tapXeOg3wnezcjm2ENox0lL2b25.jpg"
+      },
+      {
+        "name": "Ki Hong Lee",
+        "photo": "https://image.tmdb.org/t/p/w185/Ws4cNaHHX4tNddh7mw4zIBZyPb.jpg"
+      },
+      {
+        "name": "Dexter Darden",
+        "photo": "https://image.tmdb.org/t/p/w185/4Io5JOdl17GtCaXt0ZBv0p6IEEk.jpg"
+      }
+    ],
+    "genre": "Ciencia ficción, Acción, Aventura, Suspense",
+    "rating": "7.1",
+    "telegramLink": "https://t.me/c/2474087426/18935",
+    "fileMessageId": "https://t.me/c/2474087426/18936",
+    "fileName": "El corredor del laberinto. La cura mortal (2018).mkv",
+    "fileSize": "3,81 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 336843,
+    "plot": "Thomas lidera a su grupo en una última misión. Deberán entrar en la legendaria Last City, un laberinto controlado por WCKD que puede llegar a ser el laberinto más mortífero de todos. Cualquier persona que lo supere obtendrá las respuestas a las preguntas y los protagonistas quieren saber lo que realmente sucede.",
+    "cover": "https://image.tmdb.org/t/p/w500/kuZOnvzplxPVh71t827F19zY5Ab.jpg",
+    "trailerKey": "ZqlvJSNGfYA",
+    "sagaId": 295130,
+    "sagaName": "El corredor del laberinto - Colección",
+    "sagaPoster": "https://image.tmdb.org/t/p/w500/5xBuWkpB1sS8rYXWMqtlyl3n5fy.jpg",
+    "ageRatingSpain": "12"
+  },
+  {
+    "id": 18937,
+    "title": "Noé",
+    "year": "2014",
+    "duration": "138 minutos",
+    "director": "Darren Aronofsky",
+    "actors": [
+      {
+        "name": "Russell Crowe",
+        "photo": "https://image.tmdb.org/t/p/w185/3IBZF0qCZMZ7zJYlgrH0sQzNZV.jpg"
+      },
+      {
+        "name": "Jennifer Connelly",
+        "photo": "https://image.tmdb.org/t/p/w185/bpILtSl6z5xc6YOAiPnDBlXDYMJ.jpg"
+      },
+      {
+        "name": "Ray Winstone",
+        "photo": "https://image.tmdb.org/t/p/w185/kDShEv6zPfArgcwXliGWKR65Mmo.jpg"
+      },
+      {
+        "name": "Anthony Hopkins",
+        "photo": "https://image.tmdb.org/t/p/w185/iaf7SHSkGDpnyrDh1Jolilwk2TD.jpg"
+      },
+      {
+        "name": "Emma Watson",
+        "photo": "https://image.tmdb.org/t/p/w185/mf0OANvWYSzU1d8yggrhyw8IbIz.jpg"
+      }
+    ],
+    "genre": "Drama, Aventura",
+    "rating": "5.7",
+    "telegramLink": "https://t.me/c/2474087426/18937",
+    "fileMessageId": "https://t.me/c/2474087426/18938",
+    "fileName": "Noé.(2014).(Dual).BDrip.1080p.HEVC.10.mkv",
+    "fileSize": "2,82 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 86834,
+    "plot": "Superproducción épica sobre la figura bíblica de Noé. En un mundo destruido por la perversión de los hombres, un humilde carpintero llamado Noé recibe una importante misión que será trascendental para la evolución y el desarrollo de la raza humana.  Dios, cansado del corrupto y depravado comportamiento de los seres humanos a los que él mismo dio vida, advierte a Noé de un necesario e inminente diluvio universal que depure y libere a la tierra de la acción humana.  Noé tendrá que construir un arca gigante para salvar a su familia, donde deberá reunir a una pareja de cada especie animal para preservar su conservación y crecimiento tras el apocalíptico diluvio que acabará con la humanidad y su fatídica conducta. El arca evitará que los seres que estén dentro mueran ahogados y los mantendrá con vida para una posterior reconstrucción del universo.",
+    "cover": "https://image.tmdb.org/t/p/w500/aF3wGlkxLnMSul3wCuZdLnx793N.jpg",
+    "trailerKey": "mIgRvoeopPA",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "12"
+  },
+  {
+    "id": 18939,
+    "title": "Figuras ocultas",
+    "year": "2016",
+    "duration": "127 minutos",
+    "director": "Theodore Melfi",
+    "actors": [
+      {
+        "name": "Taraji P. Henson",
+        "photo": "https://image.tmdb.org/t/p/w185/jUU2X9mDwJaAniEmJOfvImBS9qb.jpg"
+      },
+      {
+        "name": "Octavia Spencer",
+        "photo": "https://image.tmdb.org/t/p/w185/zDGydyM1fmvNWzQlTAns9IZjNxT.jpg"
+      },
+      {
+        "name": "Janelle Monáe",
+        "photo": "https://image.tmdb.org/t/p/w185/eTYG6eBH1LzLWcdQJaH72Wzxemm.jpg"
+      },
+      {
+        "name": "Kevin Costner",
+        "photo": "https://image.tmdb.org/t/p/w185/bykmxJHLfbFM3NT05RZXhx8YTzF.jpg"
+      },
+      {
+        "name": "Kirsten Dunst",
+        "photo": "https://image.tmdb.org/t/p/w185/yhLKGjuiMMdbGnFrR8AREkCZcVF.jpg"
+      }
+    ],
+    "genre": "Drama, Historia",
+    "rating": "8.1",
+    "telegramLink": "https://t.me/c/2474087426/18939",
+    "fileMessageId": "https://t.me/c/2474087426/18940",
+    "fileName": "Figuras Ocultas (2016).mkv",
+    "fileSize": "3,06 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 381284,
+    "plot": "Narra la historia nunca contada de tres brillantes mujeres científicas afroamericanas que trabajaron en la NASA a comienzos de los años sesenta (en plena carrera espacial, y asimismo en mitad de la lucha por los derechos civiles de los negros estadounidenses) en el ambicioso proyecto de poner en órbita al astronauta John Glenn.",
+    "cover": "https://image.tmdb.org/t/p/w500/yiufjE3kfM9e0qIlEdGEmkUcXky.jpg",
+    "trailerKey": "PVcA9NGEwpI",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "APTA"
+  },
+  {
+    "id": 18941,
+    "title": "¡Tú la llevas!",
+    "year": "2018",
+    "duration": "100 minutos",
+    "director": "Jeff Tomsic",
+    "actors": [
+      {
+        "name": "Ed Helms",
+        "photo": "https://image.tmdb.org/t/p/w185/gPZ8tZaNQGAc3KZRIPp9rgGbEnN.jpg"
+      },
+      {
+        "name": "Jon Hamm",
+        "photo": "https://image.tmdb.org/t/p/w185/mrXE5fZbEDPc7BEE5G21J6qrwzi.jpg"
+      },
+      {
+        "name": "Jeremy Renner",
+        "photo": "https://image.tmdb.org/t/p/w185/yB84D1neTYXfWBaV0QOE9RF2VCu.jpg"
+      },
+      {
+        "name": "Jake Johnson",
+        "photo": "https://image.tmdb.org/t/p/w185/3UNfW2qZgRkW81neNVfQvaRC92K.jpg"
+      },
+      {
+        "name": "Hannibal Buress",
+        "photo": "https://image.tmdb.org/t/p/w185/mcw3Orbg4vbALXTVG4hriZjH1sj.jpg"
+      }
+    ],
+    "genre": "Comedia, Acción",
+    "rating": "6.7",
+    "telegramLink": "https://t.me/c/2474087426/18941",
+    "fileMessageId": "https://t.me/c/2474087426/18942",
+    "fileName": "Tu La Llevas (2018).mkv",
+    "fileSize": "2,27 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 455980,
+    "plot": "Un mes al año, cinco amigos de lo más competitivos ponen en marcha el juego del tag, al que han estado jugando desde el instituto, sin límite alguno, arriesgando en ellos sus relaciones y trabajos para lograr derrotar al resto. Este año, el juego coincide con la boda del único jugador invicto, que finalmente puede ser presa fácil. Pero él sabe que vendrán… y está preparado.",
+    "cover": "https://image.tmdb.org/t/p/w500/3Cbn5vBwrC0UEZZGYuVu0kmf23h.jpg",
+    "trailerKey": "pw1X1U-NUTY",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "16"
+  },
+  {
+    "id": 18945,
+    "title": "Vuelta al insti",
+    "year": "2022",
+    "duration": "113 minutos",
+    "director": "Alex Hardcastle",
+    "actors": [
+      {
+        "name": "Rebel Wilson",
+        "photo": "https://image.tmdb.org/t/p/w185/lmL96lyrhcdZRGTbH0Rl6RONFcX.jpg"
+      },
+      {
+        "name": "Sam Richardson",
+        "photo": "https://image.tmdb.org/t/p/w185/hUN7IIbegvL7aSqQI5KRWoqqJLm.jpg"
+      },
+      {
+        "name": "Zoë Chao",
+        "photo": "https://image.tmdb.org/t/p/w185/lHz6ST2vJZcMy3fPlcnl8EqAjO6.jpg"
+      },
+      {
+        "name": "Mary Holland",
+        "photo": "https://image.tmdb.org/t/p/w185/iwEK2fIrU1q7aijjD8FI9hCUMEL.jpg"
+      },
+      {
+        "name": "Justin Hartley",
+        "photo": "https://image.tmdb.org/t/p/w185/oo7vqWz30pA1tY6quUOnS6O0AgB.jpg"
+      }
+    ],
+    "genre": "Comedia",
+    "rating": "5.9",
+    "telegramLink": "https://t.me/c/2474087426/18945",
+    "fileMessageId": "https://t.me/c/2474087426/18946",
+    "fileName": "De vuelta al insti (2006) 1080p EAC3.mkv",
+    "fileSize": "3,04 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 800937,
+    "plot": "Una mujer de treinta y siete años se despierta de un coma de veinte años y regresa a la escuela secundaria donde una vez fue una popular animadora.",
+    "cover": "https://image.tmdb.org/t/p/w500/hGlpctlRkYqcfFxbNqmz8flQfRy.jpg",
+    "trailerKey": "HCtDkpe89aY",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18948,
+    "title": "Novio de alquiler",
+    "year": "1997",
+    "duration": "95 minutos",
+    "director": "Glenn Gordon Caron",
+    "actors": [
+      {
+        "name": "Jennifer Aniston",
+        "photo": "https://image.tmdb.org/t/p/w185/PBSCmHDFdCMBhjx0EbXpTw4Z94.jpg"
+      },
+      {
+        "name": "Jay Mohr",
+        "photo": "https://image.tmdb.org/t/p/w185/wDDvg2DbLx669dcwiphRpk9h2PZ.jpg"
+      },
+      {
+        "name": "Kevin Bacon",
+        "photo": "https://image.tmdb.org/t/p/w185/rjX2Oz3tCZMfSwOoIAyEhdtXnTE.jpg"
+      },
+      {
+        "name": "Olympia Dukakis",
+        "photo": "https://image.tmdb.org/t/p/w185/pwoIzB9QSjKkWORQ7SpetnxFizf.jpg"
+      },
+      {
+        "name": "Illeana Douglas",
+        "photo": "https://image.tmdb.org/t/p/w185/78apBb2tg9e3L60e0Z9Sssroq7z.jpg"
+      }
+    ],
+    "genre": "Romance, Comedia, Drama",
+    "rating": "5.9",
+    "telegramLink": "https://t.me/c/2474087426/18948",
+    "fileMessageId": "https://t.me/c/2474087426/18949",
+    "fileName": "Novio_de_alquiler_1997_Spanish_English_Subs_WEBRip_1080p_x264_AC3.mkv",
+    "fileSize": "3,60 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 9413,
+    "plot": "Kate intenta mejorar su posición en la agencia de publicidad donde trabaja, pero no lo consigue ya que no tiene la suficiente estabilidad, pues no tiene novio ni nada que la ate a la compañía. Por ello se inventa una historia sobre su compromiso con Nick, un tipo al que conoció en la boda de unos amigos. Todo parece ir bien para Kate, incluso consigue llamar la atención de un colega por el que se sentía atraída, pero todo se complica cuando tiene que presentar a su novio al jefe.",
+    "cover": "https://image.tmdb.org/t/p/w500/aYxJ310E3qLzGaFI7vKS2F6sjUF.jpg",
+    "trailerKey": "yAzzi9CJOZU",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18950,
+    "title": "A ciegas",
+    "year": "2018",
+    "duration": "124 minutos",
+    "director": "Susanne Bier",
+    "actors": [
+      {
+        "name": "Sandra Bullock",
+        "photo": "https://image.tmdb.org/t/p/w185/kBzlRpZoINxm8LornlnPsKvBcHt.jpg"
+      },
+      {
+        "name": "Trevante Rhodes",
+        "photo": "https://image.tmdb.org/t/p/w185/mx11nZOnT5nZbuzFi3TPVBQBZr.jpg"
+      },
+      {
+        "name": "John Malkovich",
+        "photo": "https://image.tmdb.org/t/p/w185/7GoOdGNc4ra1L0F5nJTkmIB37iu.jpg"
+      },
+      {
+        "name": "Sarah Paulson",
+        "photo": "https://image.tmdb.org/t/p/w185/tJnhBV516yrekR3hTDUw15UMbxS.jpg"
+      },
+      {
+        "name": "Jacki Weaver",
+        "photo": "https://image.tmdb.org/t/p/w185/zalCqZnNQMKseFmwQwOlLrl3w2P.jpg"
+      }
+    ],
+    "genre": "Terror, Suspense, Drama",
+    "rating": "6.8",
+    "telegramLink": "https://t.me/c/2474087426/18950",
+    "fileMessageId": "https://t.me/c/2474087426/18951",
+    "fileName": "A.Ciegas.(Spanish.English.Subs).HD.1080p.x264-AC3.by.Geot.mkv",
+    "fileSize": "2,43 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 405774,
+    "plot": "Thriller posapocalíptico en el que una mujer y sus dos hijos, estos con los ojos vendados, navegan río abajo tras una sangrienta invasión alienígena de la Tierra intentando evitar a las criaturas extraterrestres. Cuando algo misterioso diezma la población mundial, solo se sabe una cosa: si lo ves, te suicidas. Malorie deberá huir junto a sus dos hijos por un caudaloso y traicionero río, rumbo al único sitio que parece ofrecer refugio. Pero para sobrevivir, deberán completar el peligroso viaje de dos días con los ojos vendados.",
+    "cover": "https://image.tmdb.org/t/p/w500/rntHx0Wet69rb5aUIVrcr4MbqAj.jpg",
+    "trailerKey": "4vFsD_1BFLs",
+    "sagaId": 731067,
+    "sagaName": "Bird Box - Colección",
+    "sagaPoster": "https://image.tmdb.org/t/p/w500/xQdSZe4Az7A6YwsRNAsGDmCFmtR.jpg",
+    "ageRatingSpain": "16"
+  },
+  {
+    "id": 18952,
+    "title": "Tienes un e-mail",
+    "year": "1998",
+    "duration": "130 minutos",
+    "director": "Nora Ephron",
+    "actors": [
+      {
+        "name": "Meg Ryan",
+        "photo": "https://image.tmdb.org/t/p/w185/pxfTSfJ4yJWq52uomSWKzigngOa.jpg"
+      },
+      {
+        "name": "Tom Hanks",
+        "photo": "https://image.tmdb.org/t/p/w185/oFvZoKI6lvU03n4YoNGAll9rkas.jpg"
+      },
+      {
+        "name": "Greg Kinnear",
+        "photo": "https://image.tmdb.org/t/p/w185/iJezGc9XjY0DFPs00SypkuKImFK.jpg"
+      },
+      {
+        "name": "Parker Posey",
+        "photo": "https://image.tmdb.org/t/p/w185/eWZbjpBmdW4nb2Fo3ekqABGqpzm.jpg"
+      },
+      {
+        "name": "Heather Burns",
+        "photo": "https://image.tmdb.org/t/p/w185/bfxBZFw7YbkWIywC2FDk96IwXOG.jpg"
+      }
+    ],
+    "genre": "Comedia, Romance",
+    "rating": "6.7",
+    "telegramLink": "https://t.me/c/2474087426/18952",
+    "fileMessageId": "https://t.me/c/2474087426/18953",
+    "fileName": "Tienes un email.mkv",
+    "fileSize": "3,15 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 9489,
+    "plot": "Kathleen Kelly es la propietaria de una librería infantil, un verdadero tesoro cultural de uno de los barrios más esclusivos de Nueva York, y pasa largas noches aburridas junto a su novio Frank , un escritor frustrado que escribe columnas en el periódico. Lo único que apasiona a Kathleen es intercambiar mensajes de correo electrónico con un hombre del que sólo conoce su seudónimo.",
+    "cover": "https://image.tmdb.org/t/p/w500/qPINfKCNpFIosvxyrl1d1SIcV3C.jpg",
+    "trailerKey": "AKlhYZ-HqKs",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "APTA"
+  },
+  {
+    "id": 18954,
+    "title": "Reality Bites (Bocados de realidad)",
+    "year": "1994",
+    "duration": "95 minutos",
+    "director": "Ben Stiller",
+    "actors": [
+      {
+        "name": "Winona Ryder",
+        "photo": "https://image.tmdb.org/t/p/w185/8RVrlgtua8b53wmK7oZAAkm0N5O.jpg"
+      },
+      {
+        "name": "Ethan Hawke",
+        "photo": "https://image.tmdb.org/t/p/w185/oojD9jSshvUT4t6AUySsBxoekHk.jpg"
+      },
+      {
+        "name": "Janeane Garofalo",
+        "photo": "https://image.tmdb.org/t/p/w185/cdNooT0otUf5QVHDPm9bkGN7gNu.jpg"
+      },
+      {
+        "name": "Steve Zahn",
+        "photo": "https://image.tmdb.org/t/p/w185/rwrPdKGwXnByxUVMxMf8Y7oswi3.jpg"
+      },
+      {
+        "name": "Ben Stiller",
+        "photo": "https://image.tmdb.org/t/p/w185/scgpxhI05JpdNXXfmpK6z0rPOWN.jpg"
+      }
+    ],
+    "genre": "Drama, Romance, Comedia",
+    "rating": "6.5",
+    "telegramLink": "https://t.me/c/2474087426/18954",
+    "fileMessageId": "https://t.me/c/2474087426/18955",
+    "fileName": "Bocados.de.realidad.(1994).(Dual).BDrip.1080p.HEVC.10b-AC3.mkv",
+    "fileSize": "2,39 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 2788,
+    "plot": "Lelaina Pierce (Winona Ryder), ayudante de producción en un programa matinal de televisión, sueña con ser directora de cine. Mientras llega su gran oportunidad rueda un vídeo de sus amigos en los que estos hablan de su realidad cotidiana, sus ambiciones y su falta de expectativas. Entre tanto, debe elegir entre dos amores, un yuppie y su leal amigo Troy. Drama generacional de joven y conocido reparto que se promocionó como la película de la \"generación X\".",
+    "cover": "https://image.tmdb.org/t/p/w500/gtwPRUOtg0UsNJGjXDa1C7tSLW3.jpg",
+    "trailerKey": "xDYGo0UgIVM",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18956,
+    "title": "The Interview",
+    "year": "2014",
+    "duration": "112 minutos",
+    "director": "Seth Rogen",
+    "actors": [
+      {
+        "name": "James Franco",
+        "photo": "https://image.tmdb.org/t/p/w185/bjmAntHGiibLZixH8nTNVBzaFQn.jpg"
+      },
+      {
+        "name": "Seth Rogen",
+        "photo": "https://image.tmdb.org/t/p/w185/nYl9bvQzaPQLzlf0wf75clLN6Hi.jpg"
+      },
+      {
+        "name": "Lizzy Caplan",
+        "photo": "https://image.tmdb.org/t/p/w185/cHs9pPpjcEMpWrGmrAYAn0QOE78.jpg"
+      },
+      {
+        "name": "Randall Park",
+        "photo": "https://image.tmdb.org/t/p/w185/u1QpbjVIKegk79DJG9HFmg9Ljv4.jpg"
+      },
+      {
+        "name": "Diana Bang",
+        "photo": "https://image.tmdb.org/t/p/w185/8DTmzeUY4R1x8tYj1e1rvHZbB4y.jpg"
+      }
+    ],
+    "genre": "Acción, Comedia",
+    "rating": "6.2",
+    "telegramLink": "https://t.me/c/2474087426/18956",
+    "fileMessageId": "https://t.me/c/2474087426/18957",
+    "fileName": "La entrevista (2014).mp4",
+    "fileSize": "2,78 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 228967,
+    "plot": "Dave Skylark, presentador de un conocido programa de entrevistas, y su productor, Aaron Rapoport, consiguen una entrevista exclusiva con Kim Jong-Un, dictador de Corea del Norte. Ante tal oportunidad, la CIA les pide un \"favorcillo\": asesinar a Kim. Pero lo cierto es que Dave y Aaron no son las personas más cualificadas para realizar un magnicidio.",
+    "cover": "https://image.tmdb.org/t/p/w500/kHM4MI4pLIhpxLXnbP874yGJbUq.jpg",
+    "trailerKey": "b21WLRGU8gI",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18958,
+    "title": "No mires arriba",
+    "year": "2021",
+    "duration": "138 minutos",
+    "director": "Adam McKay",
+    "actors": [
+      {
+        "name": "Leonardo DiCaprio",
+        "photo": "https://image.tmdb.org/t/p/w185/wo2hJpn04vbtmh0B9utCFdsQhxM.jpg"
+      },
+      {
+        "name": "Jennifer Lawrence",
+        "photo": "https://image.tmdb.org/t/p/w185/6WTY6HjXMGxnHilJRVC3eLnu43F.jpg"
+      },
+      {
+        "name": "Meryl Streep",
+        "photo": "https://image.tmdb.org/t/p/w185/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg"
+      },
+      {
+        "name": "Cate Blanchett",
+        "photo": "https://image.tmdb.org/t/p/w185/1Rd567YFdGfkJjSlhNPR8joYkaX.jpg"
+      },
+      {
+        "name": "Rob Morgan",
+        "photo": "https://image.tmdb.org/t/p/w185/ps6wR3JZnk6MY9tbtOLORgadqs6.jpg"
+      }
+    ],
+    "genre": "Comedia, Ciencia ficción, Drama",
+    "rating": "7.0",
+    "telegramLink": "https://t.me/c/2474087426/18958",
+    "fileMessageId": "https://t.me/c/2474087426/18959",
+    "fileName": "No_Mires_Arriba_2021_Spanish_English_Subs_Web_Dl_1080P_X264_Ac3.mkv",
+    "fileSize": "2,34 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 646380,
+    "plot": "Dos astrónomos emprenden una gira mediática para avisar a la humanidad de un cometa que va a impactar con la Tierra. ¿Cuál es la respuesta de un mundo apático? «¡Bah!».",
+    "cover": "https://image.tmdb.org/t/p/w500/78olDfo1tQmI1OtyBPovWb98wLD.jpg",
+    "trailerKey": "kWkUg22UbVg",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "12"
+  },
+  {
+    "id": 18960,
+    "title": "Blade Runner 2049",
+    "year": "2017",
+    "duration": "164 minutos",
+    "director": "Denis Villeneuve",
+    "actors": [
+      {
+        "name": "Ryan Gosling",
+        "photo": "https://image.tmdb.org/t/p/w185/9VNFtyuhEe1yx2uG5ZIjF4EFbLS.jpg"
+      },
+      {
+        "name": "Harrison Ford",
+        "photo": "https://image.tmdb.org/t/p/w185/pjBMJVPpcZK23Vt1nzr1zEBTWrP.jpg"
+      },
+      {
+        "name": "Ana de Armas",
+        "photo": "https://image.tmdb.org/t/p/w185/ngHnBOofQzCO3AvMyuW3UMRWg1B.jpg"
+      },
+      {
+        "name": "Dave Bautista",
+        "photo": "https://image.tmdb.org/t/p/w185/snk6JiXOOoRjPtHU5VMoy6qbd32.jpg"
+      },
+      {
+        "name": "Robin Wright",
+        "photo": "https://image.tmdb.org/t/p/w185/d3rIv0y2p0jMsQ7ViR7O1606NZa.jpg"
+      }
+    ],
+    "genre": "Ciencia ficción, Drama",
+    "rating": "7.6",
+    "telegramLink": "https://t.me/c/2474087426/18960",
+    "fileMessageId": "https://t.me/c/2474087426/18961",
+    "fileName": "Blade Runner 2049 (2017).mp4",
+    "fileSize": "3,46 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 335984,
+    "plot": "Han pasado 30 años desde los acontecimientos ocurridos en Blade Runner (1982). El oficial K, un blade runner caza-replicantes del Departamento de Policía de Los Ángeles, descubre un secreto que ha estado enterrado durante mucho tiempo y que tiene el potencial de llevar a la sociedad al caos. Su investigación le conducirá a la búsqueda del legendario Rick Deckard, un antiguo blade runner en paradero desconocido, que lleva desaparecido 30 años.",
+    "cover": "https://image.tmdb.org/t/p/w500/cOt8SQwrxpoTv9Bc3kyce3etkZX.jpg",
+    "trailerKey": "zRy9zzc1FLo",
+    "sagaId": 422837,
+    "sagaName": "Blade Runner - Colección",
+    "sagaPoster": "https://image.tmdb.org/t/p/w500/52G5Zwa07sq9Hu7ZcNZ9SNYJYar.jpg",
+    "ageRatingSpain": "12"
+  },
+  {
+    "id": 18962,
+    "title": "American Pie",
+    "year": "1999",
+    "duration": "95 minutos",
+    "director": "Paul Weitz",
+    "actors": [
+      {
+        "name": "Jason Biggs",
+        "photo": "https://image.tmdb.org/t/p/w185/3nRgOQylYbNuDiddtNoh8uWTz5P.jpg"
+      },
+      {
+        "name": "Chris Klein",
+        "photo": "https://image.tmdb.org/t/p/w185/56kCtPVfvjm5IRPa2GyaQHTPIOy.jpg"
+      },
+      {
+        "name": "Thomas Ian Nicholas",
+        "photo": "https://image.tmdb.org/t/p/w185/hQo2P9vwjJW6A1b327nl71a2JEW.jpg"
+      },
+      {
+        "name": "Alyson Hannigan",
+        "photo": "https://image.tmdb.org/t/p/w185/bO16z8rAzZWdjCga8dcbJ2AFAh2.jpg"
+      },
+      {
+        "name": "Shannon Elizabeth",
+        "photo": "https://image.tmdb.org/t/p/w185/1H99EVPLMQx3C0DKrVCiFKPpDB5.jpg"
+      }
+    ],
+    "genre": "Comedia, Romance",
+    "rating": "6.7",
+    "telegramLink": "https://t.me/c/2474087426/18962",
+    "fileMessageId": "https://t.me/c/2474087426/18963",
+    "fileName": "american.pie.1999.1080p.x264.ac3.mkv",
+    "fileSize": "3,64 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 2105,
+    "plot": "Una legión de jóvenes inexpertos están intentando apuntarse un tanto con el sexo opuesto. Jim es como cualquier otro chico de su edad, un joven sano y vigoroso que también resulta ser virgen, el principal motivo de su galopante desesperación. Desde que sus padres le sorprendieron viendo películas pornográficas, las cosas han ido a peor. En casa, su bienintencionado padre extiende un celo mortificador en todo lo referente a la educación sexual de su hijo; en el colegio, las cosas no van mucho mejor: sus experiencias con una belleza perteneciente a un programa de intercambio tienen toda la pinta de fracasar. Así que su último recurso se llama Michelle, una integrante de la banda de música que resulta ser todo un prodigio.",
+    "cover": "https://image.tmdb.org/t/p/w500/sMG6u3qypPpru6GNV05WC3DdtfB.jpg",
+    "trailerKey": "_ULIV2sRSvk",
+    "sagaId": 2806,
+    "sagaName": "American Pie - Colección",
+    "sagaPoster": "https://image.tmdb.org/t/p/w500/qaAOP492juk4z5dRJ8qsvOapNG2.jpg",
+    "ageRatingSpain": "18"
+  },
+  {
+    "id": 18964,
+    "title": "Munich",
+    "year": "2005",
+    "duration": "164 minutos",
+    "director": "Steven Spielberg",
+    "actors": [
+      {
+        "name": "Eric Bana",
+        "photo": "https://image.tmdb.org/t/p/w185/l9yoDgw3YFC2gMD1HTo5djGOwSY.jpg"
+      },
+      {
+        "name": "Daniel Craig",
+        "photo": "https://image.tmdb.org/t/p/w185/iFerDZUmC5Fu26i4qI8xnUVEHc7.jpg"
+      },
+      {
+        "name": "Ciarán Hinds",
+        "photo": "https://image.tmdb.org/t/p/w185/lyaKf0FipuiYWsVEQ5Nt0v5KwYx.jpg"
+      },
+      {
+        "name": "Mathieu Kassovitz",
+        "photo": "https://image.tmdb.org/t/p/w185/3FRBEdKKlxhvPWPt0jzgmSjeHwn.jpg"
+      },
+      {
+        "name": "Hanns Zischler",
+        "photo": "https://image.tmdb.org/t/p/w185/5O4Dum1OuKI4RMB24xjACkL22iA.jpg"
+      }
+    ],
+    "genre": "Drama, Historia, Suspense",
+    "rating": "7.1",
+    "telegramLink": "https://t.me/c/2474087426/18964",
+    "fileMessageId": "https://t.me/c/2474087426/18965",
+    "fileName": "Munich - [2005.Spanish.English.Subs).HD.1080p.HEVC.10b-AAC..mkv",
+    "fileSize": "2,85 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 612,
+    "plot": "Basada en hechos reales. Tras el asesinato de varios atletas israelíes por el grupo terrorista \"Septiembre negro\" en los Juegos Olímpicos de Múnich de 1972, un agente especial del Mossad tuvo que ejecutar una misión altamente secreta: asesinar a los responsables.",
+    "cover": "https://image.tmdb.org/t/p/w500/6YTX9q7Rpjxwn8FxWaxAyHDbsmN.jpg",
+    "trailerKey": "OuT_uh0CAf8",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "18"
+  },
+  {
+    "id": 18966,
+    "title": "Clayface",
+    "year": "2026",
+    "duration": "109 minutos",
+    "director": "James Watkins",
+    "actors": [
+      {
+        "name": "Tom Rhys Harries",
+        "photo": "https://image.tmdb.org/t/p/w185/rSmdo0YnGHUL5sua6jg3YlWWGL4.jpg"
+      },
+      {
+        "name": "Naomi Ackie",
+        "photo": "https://image.tmdb.org/t/p/w185/dijwuTAEZUzQtoJfK49S4X80fQw.jpg"
+      },
+      {
+        "name": "Eddie Marsan",
+        "photo": "https://image.tmdb.org/t/p/w185/9atfOgIxhfOKvv2be8HEp6SzOct.jpg"
+      },
+      {
+        "name": "Max Minghella",
+        "photo": "https://image.tmdb.org/t/p/w185/AhVDxsOOoAnwwVBL7ZY8W0mGsYJ.jpg"
+      },
+      {
+        "name": "David Dencik",
+        "photo": "https://image.tmdb.org/t/p/w185/q5wLADc6yYd3owxSEG8VKbf7YWV.jpg"
+      }
+    ],
+    "genre": "Terror, Suspense, Ciencia ficción",
+    "rating": "7.6",
+    "telegramLink": "https://t.me/c/2474087426/18966",
+    "fileMessageId": "https://t.me/c/2474087426/18967",
+    "fileName": "Clayface (2026).mp4",
+    "fileSize": "3,79 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 1400940,
+    "plot": "El meteórico ascenso de Matt Hagen, desde chico de la calle en Gotham hasta promesa de Hollywood, se ve trágicamente truncado cuando las acciones de un jefe del crimen local lo dejan horriblemente desfigurado. Abandonado por su equipo y sin nada que perder, Matt busca un tratamiento celular vanguardista que, milagrosamente, le devuelve su aspecto anterior… pero que también afecta inesperadamente a su percepción de la realidad, sumiéndolo en una espiral destructiva de venganza que lo consume por completo.",
+    "cover": "https://image.tmdb.org/t/p/w500/6ihSDJlBNcvoTWzSA0jonZyOXTs.jpg",
+    "trailerKey": "WGOv9Pzh9cE",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "16"
+  },
+  {
+    "id": 18968,
+    "title": "Polizón",
+    "year": "2021",
+    "duration": "116 minutos",
+    "director": "Joe Penna",
+    "actors": [
+      {
+        "name": "Anna Kendrick",
+        "photo": "https://image.tmdb.org/t/p/w185/i2HIJQcBsUQ3o9HwEeDwou45D60.jpg"
+      },
+      {
+        "name": "Toni Collette",
+        "photo": "https://image.tmdb.org/t/p/w185/lzXRh16qe4HHeBN6tMyw0DHvaMn.jpg"
+      },
+      {
+        "name": "Daniel Dae Kim",
+        "photo": "https://image.tmdb.org/t/p/w185/AtKRWsC4UhEjzorWlL2eguzZ9XM.jpg"
+      },
+      {
+        "name": "Shamier Anderson",
+        "photo": "https://image.tmdb.org/t/p/w185/3AGcyBFeSmzXdz6npak3Znx7TTn.jpg"
+      }
+    ],
+    "genre": "Ciencia ficción, Drama, Suspense",
+    "rating": "6.0",
+    "telegramLink": "https://t.me/c/2474087426/18968",
+    "fileMessageId": "https://t.me/c/2474087426/18969",
+    "fileName": "POLIZÓN.@CineNcasa.mp4",
+    "fileSize": "1,77 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 559581,
+    "plot": "La tripulación de una nave espacial que se dirige a Marte descubre inesperadamente la presencia de un polizón a bordo que provoca accidentalmente daños graves en los sistemas de soporte vital de la nave. Sin combustible para regresar a la Tierra y sin medios suficientes para sobrevivir mucho tiempo a la deriva, los tripulantes deciden \"acabar\" con la presencia del intruso a cualquier precio. Sólo una investigadora médica (Kendrick) que viaja con ellos se opone a una decisión que traerá consecuencias funestas para sus tripulantes.",
+    "cover": "https://image.tmdb.org/t/p/w500/5wEKcx7g3YRocecq18MwZd4dTyd.jpg",
+    "trailerKey": "k4lBpjhwJsA",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18970,
+    "title": "Mansfield Park",
+    "year": "1999",
+    "duration": "112 minutos",
+    "director": "Patricia Rozema",
+    "actors": [
+      {
+        "name": "Frances O'Connor",
+        "photo": "https://image.tmdb.org/t/p/w185/tWGMS7DciV43tlxA6UEc2UqxrhL.jpg"
+      },
+      {
+        "name": "Jonny Lee Miller",
+        "photo": "https://image.tmdb.org/t/p/w185/otCQdDtnrMvZ5tPC62zLx0SaXeR.jpg"
+      },
+      {
+        "name": "Alessandro Nivola",
+        "photo": "https://image.tmdb.org/t/p/w185/53wfpjSwPTMwhfuOSdgGgojMI8m.jpg"
+      },
+      {
+        "name": "Hannah Taylor-Gordon",
+        "photo": "https://image.tmdb.org/t/p/w185/AsVLHTkPPX6hKpZwFPcvN18QO7U.jpg"
+      },
+      {
+        "name": "Lindsay Duncan",
+        "photo": "https://image.tmdb.org/t/p/w185/sgyf4vOUs5KlRmp4Uuw7UXKjU2b.jpg"
+      }
+    ],
+    "genre": "Romance, Drama",
+    "rating": "6.7",
+    "telegramLink": "https://t.me/c/2474087426/18970",
+    "fileMessageId": "https://t.me/c/2474087426/18971",
+    "fileName": "Mansfield Park (2000).mp4",
+    "fileSize": "3,80 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 10399,
+    "plot": "A los diez años, Fanny se va a vivir a Mansfield Park con sus tíos ricos aunque nunca es tratada como una más de la familia. La historia narra el retrato de una heroína de fuerte carácter que se enfrenta a las estrictas normas de su época para no comprometer sus ideales o sus propios sentimientos. Adaptación de una novela de Jane Austen.",
+    "cover": "https://image.tmdb.org/t/p/w500/4l6KP9BSU1QgSgj9cjpeS3Bfhsr.jpg",
+    "trailerKey": "7t15rm0iwSQ",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18972,
+    "title": "The Monkey",
+    "year": "2025",
+    "duration": "97 minutos",
+    "director": "Osgood Perkins",
+    "actors": [
+      {
+        "name": "Theo James",
+        "photo": "https://image.tmdb.org/t/p/w185/g4yeW1EgIpyht0fy1stv7EXUmPC.jpg"
+      },
+      {
+        "name": "Tatiana Maslany",
+        "photo": "https://image.tmdb.org/t/p/w185/x8lBkm9CBJbIlLpqjEwkQydZ2or.jpg"
+      },
+      {
+        "name": "Christian Convery",
+        "photo": "https://image.tmdb.org/t/p/w185/tOR2tSrvHPVDltE4jBDEva3GNqY.jpg"
+      },
+      {
+        "name": "Colin O'Brien",
+        "photo": "https://image.tmdb.org/t/p/w185/qF38oBiO1b7nEua71FY2XfIayZl.jpg"
+      },
+      {
+        "name": "Adam Scott",
+        "photo": "https://image.tmdb.org/t/p/w185/b82C29R6fGiPoqIglQ4lzS6q2YX.jpg"
+      }
+    ],
+    "genre": "Terror, Comedia",
+    "rating": "6.0",
+    "telegramLink": "https://t.me/c/2474087426/18972",
+    "fileMessageId": "https://t.me/c/2474087426/18973",
+    "fileName": "The Monkey (2025).mp4",
+    "fileSize": "3,37 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 1124620,
+    "plot": "Cuando dos hermanos gemelos encuentran un misterioso mono de cuerda, una serie de muertes atroces separan a su familia. Veinticinco años después, el mono comienza una nueva matanza que obliga a los hermanos a enfrentarse al juguete maldito.",
+    "cover": "https://image.tmdb.org/t/p/w500/eEhZyX9s15RRjDZ358GNNQRBMWs.jpg",
+    "trailerKey": "EOEZi80MtWw",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "16"
+  },
+  {
+    "id": 18974,
+    "title": "Sin compromiso",
+    "year": "2011",
+    "duration": "104 minutos",
+    "director": "Ivan Reitman",
+    "actors": [
+      {
+        "name": "Natalie Portman",
+        "photo": "https://image.tmdb.org/t/p/w185/edPU5HxncLWa1YkgRPNkSd68ONG.jpg"
+      },
+      {
+        "name": "Ashton Kutcher",
+        "photo": "https://image.tmdb.org/t/p/w185/qJlM29jTncF9GpmE0PPVwbp5iPB.jpg"
+      },
+      {
+        "name": "Kevin Kline",
+        "photo": "https://image.tmdb.org/t/p/w185/ArH5dACd9AmWNNMnI6bGEkiFYIM.jpg"
+      },
+      {
+        "name": "Cary Elwes",
+        "photo": "https://image.tmdb.org/t/p/w185/9UszBdQJ9PmyBydIeIBxlStozhW.jpg"
+      },
+      {
+        "name": "Greta Gerwig",
+        "photo": "https://image.tmdb.org/t/p/w185/dxKAhpkz4XNwmRzMG5QOpXjPZ1N.jpg"
+      }
+    ],
+    "genre": "Comedia, Romance",
+    "rating": "6.3",
+    "telegramLink": "https://t.me/c/2474087426/18974",
+    "fileMessageId": "https://t.me/c/2474087426/18975",
+    "fileName": "Sin compromiso (2011).mp4",
+    "fileSize": "3,80 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 41630,
+    "plot": "Emma (Natalie Portman) y Adam (Ashton Kutcher) son, desde hace mucho tiempo, dos buenos amigos, pero casi arruinan su relación por pasar una noche juntos. Deciden, entonces, preservar su amistad por encima de todo, aunque tengan relaciones íntimas. Muy pronto descubrirán que es muy difícil mantener una relación estrictamente física sin contraer compromiso alguno y al margen de los sentimientos",
+    "cover": "https://image.tmdb.org/t/p/w500/qiVhS4qO9couZ8lkCKAYWOlbTz1.jpg",
+    "trailerKey": "4GMp9ALX91c",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18976,
+    "title": "Guerreros",
+    "year": "2002",
+    "duration": "96 minutos",
+    "director": "Daniel Calparsoro",
+    "actors": [
+      {
+        "name": "Eloy Azorín",
+        "photo": "https://image.tmdb.org/t/p/w185/xSBOlzQC3NwchCDRuWvPrS1pASB.jpg"
+      },
+      {
+        "name": "Eduardo Noriega",
+        "photo": "https://image.tmdb.org/t/p/w185/wL2pCdw5lNsDrWRor3rxwLaSTQK.jpg"
+      },
+      {
+        "name": "Rubén Ochandiano",
+        "photo": "https://image.tmdb.org/t/p/w185/mTNriPJ3tf9zf3hXNAWdVKZklVN.jpg"
+      },
+      {
+        "name": "Carla Pérez",
+        "photo": "https://image.tmdb.org/t/p/w185/nYiGLGhiEW5vNzrmcjx7p0rDIhf.jpg"
+      },
+      {
+        "name": "Jordi Vilches",
+        "photo": "https://image.tmdb.org/t/p/w185/7m7nP4gcSxR5DIOrvzjFMpSRQ3R.jpg"
+      }
+    ],
+    "genre": "Drama, Bélica",
+    "rating": "5.1",
+    "telegramLink": "https://t.me/c/2474087426/18976",
+    "fileMessageId": "https://t.me/c/2474087426/18977",
+    "fileName": "Guerreros (2002).mp4",
+    "fileSize": "2,43 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 89482,
+    "plot": "Kosovo, invierno de 1999. Las fuerzas de la KFOR desempeñan su tarea humanitaria al tiempo que tratan de mantener una difícil neutralidad entre los albanokosovares y los serbios. Un pelotón de ingenieros del Ejército español se ve involuntariamente envuelto en la espiral de violencia que provocan los dos bandos.",
+    "cover": "https://image.tmdb.org/t/p/w500/kQW4BMqtC399j5OCZ3f9rVxiDUW.jpg",
+    "trailerKey": "bbkUvggIZ-w",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18978,
+    "title": "Sobrepasando el límite",
+    "year": "2007",
+    "duration": "92 minutos",
+    "director": "Henry Bean",
+    "actors": [
+      {
+        "name": "Tim Robbins",
+        "photo": "https://image.tmdb.org/t/p/w185/3FfJMIVwXgsIXbAT8ECBSZJAncR.jpg"
+      },
+      {
+        "name": "Bridget Moynahan",
+        "photo": "https://image.tmdb.org/t/p/w185/7WuwRCcwtBmJZ64pNsLbwhQCEA4.jpg"
+      },
+      {
+        "name": "William Hurt",
+        "photo": "https://image.tmdb.org/t/p/w185/j3mjmuHLBW4XQSw53C8Sh0Lh3ZQ.jpg"
+      },
+      {
+        "name": "Margarita Levieva",
+        "photo": "https://image.tmdb.org/t/p/w185/7rSf7C5oKuvjgEBfe2GVv064Le.jpg"
+      },
+      {
+        "name": "Gabrielle Brennan",
+        "photo": "https://image.tmdb.org/t/p/w185/w94OzoG4Va7q7uLmpQiiKlUGNM3.jpg"
+      }
+    ],
+    "genre": "Comedia, Drama, Suspense",
+    "rating": "5.8",
+    "telegramLink": "https://t.me/c/2474087426/18978",
+    "fileMessageId": "https://t.me/c/2474087426/18979",
+    "fileName": "Sobrepasando el límite (2007).mp4",
+    "fileSize": "3,18 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 15661,
+    "plot": "David Owen (Tim Robbins), un empresario de mediana edad a quien el infernal ruido de Nueva York está volviendo loco, emprende una especie de cruzada para destruir los artefactos que le hacen la vida imposible. Poco a poco empieza a tener seguidores, con cuyo apoyo se enfrentará tanto al vecino que deja encendida la alarma de su coche como al mismísimo alcalde de la ciudad.",
+    "cover": "https://image.tmdb.org/t/p/w500/gQJIimohAmY7oYXwMaxH1LVTzIq.jpg",
+    "trailerKey": "87pHHFMtVE4",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18980,
+    "title": "La huella",
+    "year": "2007",
+    "duration": "88 minutos",
+    "director": "Kenneth Branagh",
+    "actors": [
+      {
+        "name": "Michael Caine",
+        "photo": "https://image.tmdb.org/t/p/w185/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg"
+      },
+      {
+        "name": "Jude Law",
+        "photo": "https://image.tmdb.org/t/p/w185/6UadpSbfC39WMChAcdnNunzwDxv.jpg"
+      },
+      {
+        "name": "Harold Pinter",
+        "photo": "https://image.tmdb.org/t/p/w185/w0ItHr1DFWT01i07354nFZ3cX04.jpg"
+      },
+      {
+        "name": "Carmel O'Sullivan",
+        "photo": "https://image.tmdb.org/t/p/w185/1PNZKkaXYWdD0rnozIBxv8KuzpM.jpg"
+      },
+      {
+        "name": "Kenneth Branagh",
+        "photo": "https://image.tmdb.org/t/p/w185/AbCqqFxNi5w3nDUFdQt0DGMFh5H.jpg"
+      }
+    ],
+    "genre": "Drama, Misterio, Suspense",
+    "rating": "6.3",
+    "telegramLink": "https://t.me/c/2474087426/18980",
+    "fileMessageId": "https://t.me/c/2474087426/18981",
+    "fileName": "La huella (2007).mp4",
+    "fileSize": "2,99 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 4520,
+    "plot": "Nueva versión de la película de Joseph L. Mankiewicz de 1972, interpretada entonces por Lawrence Olivier y Michael Caine.En esta revisión Jude Law interpreta el papel que interpretara hace 35 años Michael Caine, y el propio Michael Caine le da la réplica en el que hiciera Lawrence Oliver.Un hombre de avanzada edad, amante de los juegos, pone a prueba el ingenio del joven amante de su mujer en lo que se convertirá en una desafiante y sorprendente competición.",
+    "cover": "https://image.tmdb.org/t/p/w500/onTRR76lvifz8mLmhzDgns932Ws.jpg",
+    "trailerKey": "x1uminNbJbQ",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 18982,
+    "title": "Recuérdame",
+    "year": "2010",
+    "duration": "113 minutos",
+    "director": "Allen Coulter",
+    "actors": [
+      {
+        "name": "Robert Pattinson",
+        "photo": "https://image.tmdb.org/t/p/w185/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
+      },
+      {
+        "name": "Emilie de Ravin",
+        "photo": "https://image.tmdb.org/t/p/w185/T4pyhFEPC8zSgUz9p3uQT2J5zX.jpg"
+      },
+      {
+        "name": "Pierce Brosnan",
+        "photo": "https://image.tmdb.org/t/p/w185/dzXVwwJLPwiZeXOnf7YxorqVEEM.jpg"
+      },
+      {
+        "name": "Lena Olin",
+        "photo": "https://image.tmdb.org/t/p/w185/tUg7cH4qLqs5WdOIH0WMQby9kWH.jpg"
+      },
+      {
+        "name": "Chris Cooper",
+        "photo": "https://image.tmdb.org/t/p/w185/sJKghcu9wRDIvKM0cI7kqNXYRfS.jpg"
+      }
+    ],
+    "genre": "Drama, Romance",
+    "rating": "7.1",
+    "telegramLink": "https://t.me/c/2474087426/18982",
+    "fileMessageId": "https://t.me/c/2474087426/18983",
+    "fileName": "Recuérdame (2010).mp4",
+    "fileSize": "3,81 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 23169,
+    "plot": "Tyler Roth (Robert Pattinson) es un joven afectado por el suicidio de su hermano, situación que desencadenará el divorcio de sus padres (Pierce Brosnan y Lena Olin), incapaces de superar la traumática pérdida. Totalmente solo, y con una familia rota, conoce a una chica (Emile De Ravin) que hará que su vida vuelva a tener sentido.",
+    "cover": "https://image.tmdb.org/t/p/w500/ayxWYQOi5WxWF0bNTnxpnEEde5Y.jpg",
+    "trailerKey": "iFFas72-dTY",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "7"
+  },
+  {
+    "id": 18996,
+    "title": "Un buen chico",
+    "year": "2026",
+    "duration": "110 minutos",
+    "director": "Jan Komasa",
+    "actors": [
+      {
+        "name": "Anson Boon",
+        "photo": "https://image.tmdb.org/t/p/w185/e1Fffuy99j5TSi0Qbyt1N6adlOI.jpg"
+      },
+      {
+        "name": "Stephen Graham",
+        "photo": "https://image.tmdb.org/t/p/w185/yguEO9zFvuccq87kOJpFLsmUgvs.jpg"
+      },
+      {
+        "name": "Andrea Riseborough",
+        "photo": "https://image.tmdb.org/t/p/w185/9f975GWIWksWQrSgKaaBQlxBKoh.jpg"
+      },
+      {
+        "name": "Kit Rakusen",
+        "photo": "https://image.tmdb.org/t/p/w185/lyoMOjwECPXFOBFbM8GuXvfhdJE.jpg"
+      },
+      {
+        "name": "Monika Frajczyk",
+        "photo": "https://image.tmdb.org/t/p/w185/ikJJ14ZDoMUHBbhxU67wghpfITU.jpg"
+      }
+    ],
+    "genre": "Drama, Misterio, Terror",
+    "rating": "7.2",
+    "telegramLink": "https://t.me/c/2474087426/18996",
+    "fileMessageId": "https://t.me/c/2474087426/18997",
+    "fileName": "Un buen chico (2025).mp4",
+    "fileSize": "2,10 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 1381027,
+    "plot": "Un delincuente de 19 años, Tommy, es secuestrado y obligado a un proceso de rehabilitación por una pareja disfuncional, Chris y Kathryn, que intentan convertirlo en un «buen chico». Tommy debe encontrar la forma de escapar.",
+    "cover": "https://image.tmdb.org/t/p/w500/gVlWxg034R84VBgtDvlzONyt96J.jpg",
+    "trailerKey": "qWkPjI-Brkc",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "16"
+  },
+  {
+    "id": 18998,
+    "title": "Mother Mary",
+    "year": "2026",
+    "duration": "112 minutos",
+    "director": "David Lowery",
+    "actors": [
+      {
+        "name": "Anne Hathaway",
+        "photo": "https://image.tmdb.org/t/p/w185/s6tflSD20MGz04ZR2R1lZvhmC4Y.jpg"
+      },
+      {
+        "name": "Michaela Coel",
+        "photo": "https://image.tmdb.org/t/p/w185/rbN1F0R8DMUh6IYwl0owyD8LukN.jpg"
+      },
+      {
+        "name": "Hunter Schafer",
+        "photo": "https://image.tmdb.org/t/p/w185/AilBKow2NuvPBQbvGRx69RxKUBi.jpg"
+      },
+      {
+        "name": "FKA twigs",
+        "photo": "https://image.tmdb.org/t/p/w185/8bUUu7jPEY1aQgAtJXM2NyYpfgN.jpg"
+      },
+      {
+        "name": "Sian Clifford",
+        "photo": "https://image.tmdb.org/t/p/w185/rIqcwewXdkrDTMTwX56QPa7MNTC.jpg"
+      }
+    ],
+    "genre": "Música, Suspense, Drama, Terror",
+    "rating": "5.7",
+    "telegramLink": "https://t.me/c/2474087426/18998",
+    "fileMessageId": "https://t.me/c/2474087426/18999",
+    "fileName": "Mother Mary (2026).mp4",
+    "fileSize": "3,88 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 1102883,
+    "plot": "La intensa relación entre la cantante de pop Mary y Sam, una antigua amiga suya, diseñadora de moda, que se vuelven a reunir tras la necesidad de la primera de un vestido para su nueva gira de conciertos.",
+    "cover": "https://image.tmdb.org/t/p/w500/d4CWItPJIjdnnRsao1DPBO3u5AD.jpg",
+    "trailerKey": "zw6OCs5nF-I",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 19000,
+    "title": "La galerista",
+    "year": "2026",
+    "duration": "94 minutos",
+    "director": "閻羽茜",
+    "actors": [
+      {
+        "name": "Natalie Portman",
+        "photo": "https://image.tmdb.org/t/p/w185/edPU5HxncLWa1YkgRPNkSd68ONG.jpg"
+      },
+      {
+        "name": "Jenna Ortega",
+        "photo": "https://image.tmdb.org/t/p/w185/lftmmrZSSHfWpPxBUEc20On8GH0.jpg"
+      },
+      {
+        "name": "Catherine Zeta-Jones",
+        "photo": "https://image.tmdb.org/t/p/w185/2fAo0jWy8zPl9jgR4DH5nLyL8Xa.jpg"
+      },
+      {
+        "name": "Da'Vine Joy Randolph",
+        "photo": "https://image.tmdb.org/t/p/w185/7RuYeGxTwFRt2q8fkT8nuEz1nIC.jpg"
+      },
+      {
+        "name": "Zach Galifianakis",
+        "photo": "https://image.tmdb.org/t/p/w185/qsDfoUlRnXHUiqZeBPWHzmgmKGX.jpg"
+      }
+    ],
+    "genre": "Comedia, Drama",
+    "rating": "6.3",
+    "telegramLink": "https://t.me/c/2474087426/19000",
+    "fileMessageId": "https://t.me/c/2474087426/19001",
+    "fileName": "The gallerist (2026).mp4",
+    "fileSize": "3,90 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 1379537,
+    "plot": "Una galerista desesperada por triunfar hace pasar un cadáver por arte y convierte su exposición en una arriesgada apuesta por la fama.",
+    "cover": "https://image.tmdb.org/t/p/w500/lcN6FRm3AXaUEj4FDiZ9z1HTd7p.jpg",
+    "trailerKey": "2ZW9QDB_PHA",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 19002,
+    "title": "Secuestro",
+    "year": "2016",
+    "duration": "105 minutos",
+    "director": "Mar Targarona",
+    "actors": [
+      {
+        "name": "Blanca Portillo",
+        "photo": "https://image.tmdb.org/t/p/w185/v4qOmywLSpM9vrlyKJYX6OYNehE.jpg"
+      },
+      {
+        "name": "Jose Coronado",
+        "photo": "https://image.tmdb.org/t/p/w185/9xo68HzH8n78Xv6gMzKK7XnjtHd.jpg"
+      },
+      {
+        "name": "Antonio Dechent",
+        "photo": "https://image.tmdb.org/t/p/w185/xyxQzrjy48BvOychob4JHEKnAJb.jpg"
+      },
+      {
+        "name": "Macarena Gómez",
+        "photo": "https://image.tmdb.org/t/p/w185/2IDVZhGw13p6YdnZ8s2E8nGbMWQ.jpg"
+      },
+      {
+        "name": "Vicente Romero",
+        "photo": "https://image.tmdb.org/t/p/w185/pU6kpbJPJ2bZqKF005qtD5xug2n.jpg"
+      }
+    ],
+    "genre": "Misterio, Suspense",
+    "rating": "6.4",
+    "telegramLink": "https://t.me/c/2474087426/19002",
+    "fileMessageId": "https://t.me/c/2474087426/19003",
+    "fileName": "Secuestro.(2016).(Spanish.Subs).BDRip.1080p.x264-AC3 (1).mkv",
+    "fileSize": "3,76 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 403509,
+    "plot": "La vida de la prestigiosa abogada Patricia de Lucas se vuelve un infierno tras la desaparición de su hijo Víctor, al que no encuentra un día a la salida del colegio. Horas más tarde el pequeño aparece, pero magullado y sudoroso, después de haber logrado escapar mientras intentaban secuestrarlo. La policía se moviliza y logra dar con el responsable… al menos en apariencia. Pero como las pruebas no son suficientes, el presunto secuestrador queda en libertad. Es entonces cuando Patricia decide tomarse la justicia por su cuenta.",
+    "cover": "https://image.tmdb.org/t/p/w500/iT4UuE0iJDjkOBVcKftEv7VXblh.jpg",
+    "trailerKey": "7_pTtio3CUA",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "12"
   }
 ]
