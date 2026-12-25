@@ -22255,50 +22255,6 @@
     "sagaName": null
   },
   {
-    "id": 1873,
-    "title": "Unicorn Wars",
-    "year": "2022",
-    "duration": "82 minutos",
-    "director": "Alberto Vázquez",
-    "actors": [
-      {
-        "name": "Jon Goiri",
-        "photo": null
-      },
-      {
-        "name": "Jaione Insausti",
-        "photo": null
-      },
-      {
-        "name": "Ramón Barea",
-        "photo": "https://image.tmdb.org/t/p/w185/7KJMpbljybgVMhHuNosECDrzact.jpg"
-      },
-      {
-        "name": "Txema Regalado",
-        "photo": null
-      },
-      {
-        "name": "Manu Heras",
-        "photo": null
-      }
-    ],
-    "genre": "Acción, Animación, Fantasía, Terror, Bélica",
-    "rating": "7.7",
-    "telegramLink": "https://t.me/c/2474087426/1873",
-    "fileMessageId": "https://t.me/c/2474087426/1874",
-    "fileName": "un1c0rn.w4rs.2022.hdrip.1080p.castellano.mp4",
-    "fileSize": "1,87 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "El ejército osito adoctrina a jóvenes reclutas para la guerra que libran contra los unicornios y amenaza la seguridad del pueblo osito. Los hermanos Azulín y Gordi, junto a un inexperto grupo de reclutas, serán enviados a una peligrosa misión para salvar el Bosque Mágico. ¿Estarán los ositos preparados para ello?",
-    "cover": "https://image.tmdb.org/t/p/w500/joOEYpfltqoqkaiQio24TUTntGM.jpg",
-    "trailerKey": "tMBH3V7i4HU",
-    "ageRatingSpain": "",
-    "tmdbId": 587092,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 1892,
     "title": "Ready Player One",
     "year": "2018",
@@ -44757,50 +44713,6 @@
     "sagaName": "Tú perdonas... - Colección"
   },
   {
-    "id": 4698,
-    "title": "Banana Joe",
-    "year": "1982",
-    "duration": "96 minutos",
-    "director": "Steno",
-    "actors": [
-      {
-        "name": "Bud Spencer",
-        "photo": "https://image.tmdb.org/t/p/w185/cVbBoKxRDFOdDKwdpRmxVazDWlE.jpg"
-      },
-      {
-        "name": "Marina Langner",
-        "photo": "https://image.tmdb.org/t/p/w185/xPQfvtS3mX8l7IFkayq5umh81Ax.jpg"
-      },
-      {
-        "name": "Mario Scarpetta",
-        "photo": "https://image.tmdb.org/t/p/w185/eJ3Z44g4O9UEf0lmukofQEw7jLr.jpg"
-      },
-      {
-        "name": "Gianfranco Barra",
-        "photo": "https://image.tmdb.org/t/p/w185/a6Bms9jyF8drPdhP8vEh3YjCtgi.jpg"
-      },
-      {
-        "name": "Enzo Garinei",
-        "photo": "https://image.tmdb.org/t/p/w185/q3FbIE6fP6cAlT6OgMFknSyZfIe.jpg"
-      }
-    ],
-    "genre": "Acción, Comedia",
-    "rating": "6.7",
-    "telegramLink": "https://t.me/c/2474087426/4698",
-    "fileMessageId": "https://t.me/c/2474087426/4699",
-    "fileName": "Banana Joe (1982).mp4",
-    "fileSize": "1,68 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Banana Joe, un hombre que vive en una isla paradisíaca sin ningún tipo de actividad comercial, llega con su barco a un puerto, donde le dicen que para utilizar el barco necesita un permiso especial. Joe va a la ciudad para formalizar el permiso y allí descubre los avances de la vida moderna. Cuando regresa a la isla, se encuentra con algunos inversores de la peor calaña con los que acaba enfrentándose.",
-    "cover": "https://image.tmdb.org/t/p/w500/shYVnI5s8kbtpDcDMrAA7sHJQu0.jpg",
-    "trailerKey": "pE3gD4ihsWA",
-    "ageRatingSpain": "A",
-    "tmdbId": 11340,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 4701,
     "title": "En el Oeste se puede hacer... amigo",
     "year": "1972",
@@ -55045,50 +54957,6 @@
     "trailerKey": "YFc1oZv4vL4",
     "ageRatingSpain": "",
     "tmdbId": 10236,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 5952,
-    "title": "50 primeras citas",
-    "year": "2004",
-    "duration": "99 minutos",
-    "director": "Peter Segal",
-    "actors": [
-      {
-        "name": "Adam Sandler",
-        "photo": "https://image.tmdb.org/t/p/w185/iTMnXrPfC1rmom6a9q4hy6YSJWG.jpg"
-      },
-      {
-        "name": "Drew Barrymore",
-        "photo": "https://image.tmdb.org/t/p/w185/8qvMFslwrC3w1OwJYqE3mHPvffr.jpg"
-      },
-      {
-        "name": "Rob Schneider",
-        "photo": "https://image.tmdb.org/t/p/w185/nGHHon86e0rxVV1GVMRuKheqf6L.jpg"
-      },
-      {
-        "name": "Sean Astin",
-        "photo": "https://image.tmdb.org/t/p/w185/As3ctGUtBYmG4zj4Ifyrcqd71HP.jpg"
-      },
-      {
-        "name": "Lusia Strus",
-        "photo": "https://image.tmdb.org/t/p/w185/egCUIOKltvYpJEB7rdeLIyBDv57.jpg"
-      }
-    ],
-    "genre": "Comedia, Romance",
-    "rating": "6.9",
-    "telegramLink": "https://t.me/c/2474087426/5952",
-    "fileMessageId": "https://t.me/c/2474087426/5953",
-    "fileName": "50 Primeras Citas 2004.mp4",
-    "fileSize": "2,68 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Henry Roth (Adam Sandler) es un veterinario marino que vive en Hawái y sale con muchas mujeres. Un día conoce a Lucy Whitmore (Drew Barrymore), una artista que tiene amnesia y no recuerda nada al día siguiente. Henry se enamora de ella y trata de hacer que se enamore de él cada día, inventando nuevas formas de llamar su atención. Pero tendrá que enfrentarse a varios obstáculos, como el ex novio de Lucy, el padre de ella y el olvido de la chica.",
-    "cover": "https://image.tmdb.org/t/p/w500/iuBSUp33aTqXXRokt4v2wZrsqcj.jpg",
-    "trailerKey": "17KJk3ErIx0",
-    "ageRatingSpain": "7",
-    "tmdbId": 1824,
     "sagaId": null,
     "sagaName": null
   },
@@ -110569,50 +110437,6 @@
     "sagaName": "La cruz de hierro - Colección"
   },
   {
-    "id": 11539,
-    "title": "Good Morning, Vietnam",
-    "year": "1987",
-    "duration": "121 minutos",
-    "director": "Barry Levinson",
-    "actors": [
-      {
-        "name": "Robin Williams",
-        "photo": "https://image.tmdb.org/t/p/w185/iYdeP6K0qz44Wg2Nw9LPJGMBkQ5.jpg"
-      },
-      {
-        "name": "Forest Whitaker",
-        "photo": "https://image.tmdb.org/t/p/w185/4w7l5JUwnwFNBy7J93ZwYN1nihm.jpg"
-      },
-      {
-        "name": "Tom T. Tran",
-        "photo": "https://image.tmdb.org/t/p/w185/xSAv4pTPmP8FKG0nP2qQXVBJPAU.jpg"
-      },
-      {
-        "name": "จินตหรา สุขพัฒน์",
-        "photo": "https://image.tmdb.org/t/p/w185/kY6nSy9R2n0VhIdTNkKbhjS1uMI.jpg"
-      },
-      {
-        "name": "Bruno Kirby",
-        "photo": "https://image.tmdb.org/t/p/w185/rCYOMk34rqf28KusLKi002RNbFg.jpg"
-      }
-    ],
-    "genre": "Comedia, Drama, Bélica",
-    "rating": "7.3",
-    "telegramLink": "https://t.me/c/2474087426/11539",
-    "fileMessageId": "https://t.me/c/2474087426/11540",
-    "fileName": "Good Morning, Vietnam (1987).mp4",
-    "fileSize": "2,04 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Vietnam. 1965. Un pinchadiscos de la radio, Adrian Cronauer, es enviado a Saigón para trabajar en la emisora del ejército norteamericano. En contraste con sus aburridos antecesores, Cronauer es pura dinamita, sus comentarios irreverentes, sus tacos e improperios y sus críticas al vicepresidente, le hacen ganarse el aprecio de las tropas. Sin embargo su superior el teniente Hauk no es de la misma opinión.",
-    "cover": "https://image.tmdb.org/t/p/w500/gsh0fhNQZ6O1ZYsDIt3THtBxoeP.jpg",
-    "trailerKey": "JnBXv3W0arQ",
-    "ageRatingSpain": "APTA",
-    "tmdbId": 801,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
     "id": 11542,
     "title": "Su distinguida señoría",
     "year": "1992",
@@ -122270,50 +122094,6 @@
     "trailerKey": "sn-m50RUf_Q",
     "ageRatingSpain": "A",
     "tmdbId": 509,
-    "sagaId": null,
-    "sagaName": null
-  },
-  {
-    "id": 12498,
-    "title": "Twin Peaks. El fuego camina conmigo",
-    "year": "1992",
-    "duration": "129 minutos",
-    "director": "David Lynch",
-    "actors": [
-      {
-        "name": "Sheryl Lee",
-        "photo": "https://image.tmdb.org/t/p/w185/kqAg6YjwTM1l7Ijffl6W3LCreSF.jpg"
-      },
-      {
-        "name": "Ray Wise",
-        "photo": "https://image.tmdb.org/t/p/w185/60313U01R1j9eueDBXiIh9o55RQ.jpg"
-      },
-      {
-        "name": "Mädchen Amick",
-        "photo": "https://image.tmdb.org/t/p/w185/Af47IaCUF9BYzmGBycZiKjqIwYf.jpg"
-      },
-      {
-        "name": "Dana Ashbrook",
-        "photo": "https://image.tmdb.org/t/p/w185/sAR3KoRwOxV9sztnEuTi5nLrTlz.jpg"
-      },
-      {
-        "name": "Phoebe Augustine",
-        "photo": "https://image.tmdb.org/t/p/w185/dXyaG4uweBjtFs0gK9Rz5gJTLTq.jpg"
-      }
-    ],
-    "genre": "Drama, Misterio, Terror",
-    "rating": "7.4",
-    "telegramLink": "https://t.me/c/2474087426/12498",
-    "fileMessageId": "https://t.me/c/2474087426/12499",
-    "fileName": "Twin Peaks Fuego camina conmigo.mp4",
-    "fileSize": "2,86 Gb",
-    "isFavorite": false,
-    "tmdb_synced": true,
-    "plot": "Narra los últimos siete días de vida de Laura Palmer, por el día estudia pero por la noche es poseida por un espíritu cruel y pérfido que la sumerge en las drogas y el sexo.",
-    "cover": "https://image.tmdb.org/t/p/w500/4ae4pFtODwowHcierrmgjyzVejh.jpg",
-    "trailerKey": "wtM53AvjgYA",
-    "ageRatingSpain": "18",
-    "tmdbId": 1923,
     "sagaId": null,
     "sagaName": null
   },
@@ -234890,5 +234670,770 @@
     "sagaName": null,
     "sagaPoster": null,
     "ageRatingSpain": ""
+  },
+  {
+    "id": 19662,
+    "title": "Inmune",
+    "year": "2020",
+    "duration": "90 minutos",
+    "director": "Adam Mason",
+    "actors": [
+      {
+        "name": "KJ Apa",
+        "photo": "https://image.tmdb.org/t/p/w185/idpwm8ZdFnndjeQ3mKleF20hvRo.jpg"
+      },
+      {
+        "name": "Sofia Carson",
+        "photo": "https://image.tmdb.org/t/p/w185/aQudxuIAd2UEGQD1YWsdrHH11Kc.jpg"
+      },
+      {
+        "name": "Craig Robinson",
+        "photo": "https://image.tmdb.org/t/p/w185/mTyTrOWUSOBJMOlDpnd4OYx7FlJ.jpg"
+      },
+      {
+        "name": "Bradley Whitford",
+        "photo": "https://image.tmdb.org/t/p/w185/oeDv2qZWTxELLaNtOIoeG72leNY.jpg"
+      },
+      {
+        "name": "Peter Stormare",
+        "photo": "https://image.tmdb.org/t/p/w185/1rtpuUqBV29jDc1huUhtjGDbEwn.jpg"
+      }
+    ],
+    "genre": "Ciencia ficción, Suspense",
+    "rating": "6.1",
+    "telegramLink": "https://t.me/c/2474087426/19662",
+    "fileMessageId": "https://t.me/c/2474087426/19663",
+    "fileName": "Inmune [2020][1080p][x265][Esp-Eng].mkv",
+    "fileSize": "3,59 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 721625,
+    "plot": "Durante un encierro por pandemia, Nico, un joven con una inmunidad poco común, debe superar la ley marcial, los vigilantes asesinos y una poderosa familia para reunirse con su amada, Sara.",
+    "cover": "https://image.tmdb.org/t/p/w500/9pKj3Awn5SThyHRkpprwHpRbe9Q.jpg",
+    "trailerKey": "GezUrVBjQ78",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "16"
+  },
+  {
+    "id": 19664,
+    "title": "El amante ideal",
+    "year": "1994",
+    "duration": "103 minutos",
+    "director": "Nicholas Kazan",
+    "actors": [
+      {
+        "name": "James Spader",
+        "photo": "https://image.tmdb.org/t/p/w185/3gurW3OgDOD4hcqDfgcqUnoNg34.jpg"
+      },
+      {
+        "name": "Mädchen Amick",
+        "photo": "https://image.tmdb.org/t/p/w185/Af47IaCUF9BYzmGBycZiKjqIwYf.jpg"
+      },
+      {
+        "name": "Fredric Lehne",
+        "photo": "https://image.tmdb.org/t/p/w185/qjtfC2QWLukoNVnDjp8QZF6E6Xz.jpg"
+      },
+      {
+        "name": "Bess Armstrong",
+        "photo": "https://image.tmdb.org/t/p/w185/5utEuayQe9FmpKXxRUXsS6aK4v5.jpg"
+      },
+      {
+        "name": "Larry Miller",
+        "photo": "https://image.tmdb.org/t/p/w185/ajnXlXG20LJwAwxne8G94ucVj0v.jpg"
+      }
+    ],
+    "genre": "Drama, Misterio, Suspense",
+    "rating": "6.8",
+    "telegramLink": "https://t.me/c/2474087426/19664",
+    "fileMessageId": "https://t.me/c/2474087426/19665",
+    "fileName": "EL AMANTE IDEAL 1993.Castellano..mkv",
+    "fileSize": "2,23 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 18190,
+    "plot": "Ray es un joven arquitecto de éxito que acaba de divorciarse de su mujer. Durante una fiesta conoce a Lena. Dos años después se casan, pero Ray comienza a darse cuenta que algunas cosas que ella le ha contado no son verdad... por lo que decide investigar por su cuenta.",
+    "cover": "https://image.tmdb.org/t/p/w500/epl5pprGt04gAJI8lzbKy83XkbE.jpg",
+    "trailerKey": "5qjVam4n3N0",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 19666,
+    "title": "Tentación en Manhattan",
+    "year": "2011",
+    "duration": "89 minutos",
+    "director": "Douglas McGrath",
+    "actors": [
+      {
+        "name": "Sarah Jessica Parker",
+        "photo": "https://image.tmdb.org/t/p/w185/tEhHY7Uyn8VktwLhawBRuR0tdaJ.jpg"
+      },
+      {
+        "name": "Pierce Brosnan",
+        "photo": "https://image.tmdb.org/t/p/w185/dzXVwwJLPwiZeXOnf7YxorqVEEM.jpg"
+      },
+      {
+        "name": "Greg Kinnear",
+        "photo": "https://image.tmdb.org/t/p/w185/iJezGc9XjY0DFPs00SypkuKImFK.jpg"
+      },
+      {
+        "name": "Christina Hendricks",
+        "photo": "https://image.tmdb.org/t/p/w185/nwSh3NXQtUT3joHbCVwLvOoBxJG.jpg"
+      },
+      {
+        "name": "Kelsey Grammer",
+        "photo": "https://image.tmdb.org/t/p/w185/qn38jJHEqRBsj50Gqo2uM38fgJx.jpg"
+      }
+    ],
+    "genre": "Romance, Comedia",
+    "rating": "5.2",
+    "telegramLink": "https://t.me/c/2474087426/19666",
+    "fileMessageId": "https://t.me/c/2474087426/19667",
+    "fileName": "tentacion.en.manhattan.2011.1080p.x264.mkv",
+    "fileSize": "2,29 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 70868,
+    "plot": "Durante el día, Kate Reddy (Sarah Jessica Parker) se deja la piel en una firma bostoniana de gestión financiera. Al caer la noche, vuelve a casa para reencontrarse con su marido Richard (Greg Kinnear), un arquitecto que acaba de perder su trabajo, y sus dos hijos pequeños. Este precario equilibrio entre trabajo y familia es el mismo que mantiene a diario la mordaz Allison (Christina Hendricks), la mejor amiga y compañera de trabajo de Kate, y que trata de evitar a toda costa la joven Momo (Olivia Munn), la competente ayudante de Kate con fobia a los niños. Cuando Kate recibe un importante encargo que la obliga a realizar frecuentes viajes a Nueva York, Richard consigue a su vez el trabajo de sus sueños, situación que debilita el delgado hilo que mantiene unida a la pareja. Para complicar todavía más las cosas, el nuevo y encantador colega de Kate, Jack Abelhammer (Pierce Brosnan), acabará resultando una inesperada tentación para ella...",
+    "cover": "https://image.tmdb.org/t/p/w500/d6K6c0GQbt8gqWPcvib3hWuEPxK.jpg",
+    "trailerKey": "jTZrdM5gZSg",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 19668,
+    "title": "Carta blanca",
+    "year": "2011",
+    "duration": "105 minutos",
+    "director": "Bobby Farrelly",
+    "actors": [
+      {
+        "name": "Owen Wilson",
+        "photo": "https://image.tmdb.org/t/p/w185/lFxHIlcywMlYpe6wkW39sfBrqag.jpg"
+      },
+      {
+        "name": "Jason Sudeikis",
+        "photo": "https://image.tmdb.org/t/p/w185/uuacnP9DOHMsmj8FhBi0cWWDgrn.jpg"
+      },
+      {
+        "name": "Jenna Fischer",
+        "photo": "https://image.tmdb.org/t/p/w185/qaWWHqpRg8PmM7vChUCv6k6C2Bg.jpg"
+      },
+      {
+        "name": "Christina Applegate",
+        "photo": "https://image.tmdb.org/t/p/w185/ncWS3iguCMCQ53ewacGpMGA6MHv.jpg"
+      },
+      {
+        "name": "Nicky Whelan",
+        "photo": "https://image.tmdb.org/t/p/w185/eHoAP5fj7p5FKfZPadO5Emtrfy0.jpg"
+      }
+    ],
+    "genre": "Comedia, Romance",
+    "rating": "5.8",
+    "telegramLink": "https://t.me/c/2474087426/19668",
+    "fileMessageId": "https://t.me/c/2474087426/19669",
+    "fileName": "carta.blanca.2011.720p.x264.mkv",
+    "fileSize": "2,13 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 48988,
+    "plot": "Dos amigos lamentan que el matrimonio les haya arruinado toda posibilidad de diversión, especialmente en lo que al sexo se refiere; sus esposas deciden entonces concederles un fin de semana libre, un paréntesis de libertad, en el que podrán desmadrarse todo lo que quieran, sin remordimientos ni explicaciones",
+    "cover": "https://image.tmdb.org/t/p/w500/pgeAE9a5Vucq9ZLAhWHK9WEez3e.jpg",
+    "trailerKey": "5m3sgE67SR0",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "12"
+  },
+  {
+    "id": 19670,
+    "title": "Un toque de infidelidad",
+    "year": "1989",
+    "duration": "109 minutos",
+    "director": "Joel Schumacher",
+    "actors": [
+      {
+        "name": "Ted Danson",
+        "photo": "https://image.tmdb.org/t/p/w185/2QUEYVhrKbOkRKeFEUnc5sJby6a.jpg"
+      },
+      {
+        "name": "Isabella Rossellini",
+        "photo": "https://image.tmdb.org/t/p/w185/z0zojT6nwDxi35HMcXlVpBfuBAU.jpg"
+      },
+      {
+        "name": "Sean Young",
+        "photo": "https://image.tmdb.org/t/p/w185/yfJADYt6xYPpg1g7Z7TTW0bcL2s.jpg"
+      },
+      {
+        "name": "William L. Petersen",
+        "photo": "https://image.tmdb.org/t/p/w185/vZjtSIsE85l08B4E5WlJX02lmUY.jpg"
+      },
+      {
+        "name": "Lloyd Bridges",
+        "photo": "https://image.tmdb.org/t/p/w185/lO4HWxYvneC0dMFckK2WrKPZa9o.jpg"
+      }
+    ],
+    "genre": "Comedia, Romance",
+    "rating": "6.0",
+    "telegramLink": "https://t.me/c/2474087426/19670",
+    "fileMessageId": "https://t.me/c/2474087426/19671",
+    "fileName": "un.toque.de.infidelidad.1989.1080p.x264.mkv",
+    "fileSize": "2,69 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 31674,
+    "plot": "Larry y Maria son primos lejanos. Cada uno, por separado, está casado y tiene hijos pero sus vidas están vacías. Para castigar a sus cónyuges se hacen pasar por amantes, pero nada de esto es cierto. Con el tiempo, surge entre ellos una amistad más especial que poco a poco se tornará en amor.",
+    "cover": "https://image.tmdb.org/t/p/w500/pNVMXShk6bMUGPq4ZaipmFGThHp.jpg",
+    "trailerKey": "XV2__mru5g0",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 19672,
+    "title": "G.I. Joe II. La venganza",
+    "year": "2013",
+    "duration": "110 minutos",
+    "director": "Jon M. Chu",
+    "actors": [
+      {
+        "name": "Dwayne Johnson",
+        "photo": "https://image.tmdb.org/t/p/w185/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg"
+      },
+      {
+        "name": "Bruce Willis",
+        "photo": "https://image.tmdb.org/t/p/w185/w3aXr1e7gQCn8MSp1vW4sXHn99P.jpg"
+      },
+      {
+        "name": "Jonathan Pryce",
+        "photo": "https://image.tmdb.org/t/p/w185/3nQ01F9WPNPzzLblY7XyaihT9JT.jpg"
+      },
+      {
+        "name": "Adrianne Palicki",
+        "photo": "https://image.tmdb.org/t/p/w185/sh9s2GpNuaNdg7oNz9QN3L2jqs6.jpg"
+      },
+      {
+        "name": "Ray Park",
+        "photo": "https://image.tmdb.org/t/p/w185/1BxwBrCTfTw9u9RGwEl6qWbPnZL.jpg"
+      }
+    ],
+    "genre": "Acción, Ciencia ficción, Aventura, Suspense",
+    "rating": "5.7",
+    "telegramLink": "https://t.me/c/2474087426/19672",
+    "fileMessageId": "https://t.me/c/2474087426/19673",
+    "fileName": "G.I. Joe La venganza (2013).mkv",
+    "fileSize": "2,47 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 72559,
+    "plot": "En esta ocasión, los G.I Joes no solo tendrán que luchar contra su enemigo mortal, Cobra, sino que además se verán obligados a lidiar con las amenazas de dentro del gobierno que ponen en peligro su propia existencia.Dirigida por Jon M. Chu, y producida por Lorenzo di Bonaventura y Brian Goldner, con un guión de Rhett Reese y Paul Wernick. Basada en los personajes de G.I. Joe® de Hasbro.",
+    "cover": "https://image.tmdb.org/t/p/w500/heX1PtYdzXgfYpEnuWtRqc4rH4x.jpg",
+    "trailerKey": "YxIvZmt8lFs",
+    "sagaId": 135468,
+    "sagaName": "G.I. Joe - Colección",
+    "sagaPoster": "https://image.tmdb.org/t/p/w500/uSOUMiKk6a7YiEdvOJjOlRc33Jt.jpg",
+    "ageRatingSpain": "12"
+  },
+  {
+    "id": 19674,
+    "title": "Atropia",
+    "year": "2025",
+    "duration": "103 minutos",
+    "director": "Hailey Benton Gates",
+    "actors": [
+      {
+        "name": "Alia Shawkat",
+        "photo": "https://image.tmdb.org/t/p/w185/kcTFBrPSQkenbPK76Iwj49c3Dku.jpg"
+      },
+      {
+        "name": "Zahra Alzubaidi",
+        "photo": "https://image.tmdb.org/t/p/w185/aPKpcveUQYLfSzRNYOQw50FJOn5.jpg"
+      },
+      {
+        "name": "Callum Turner",
+        "photo": "https://image.tmdb.org/t/p/w185/b9Sz10HU71SQ5wrx7CfWPKQ4vDJ.jpg"
+      },
+      {
+        "name": "Cristian Valle",
+        "photo": null
+      },
+      {
+        "name": "Toby Nichols",
+        "photo": "https://image.tmdb.org/t/p/w185/3IqdEiAtJGeSKyKx9a5EAF3oWRq.jpg"
+      }
+    ],
+    "genre": "Comedia, Drama",
+    "rating": "5.7",
+    "telegramLink": "https://t.me/c/2474087426/19674",
+    "fileMessageId": "https://t.me/c/2474087426/19675",
+    "fileName": "Atropia.(2025) ª[HD 1080P] Castellano.mp4",
+    "fileSize": "2,51 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 1239288,
+    "plot": "Una aspirante a actriz trabaja en un set de rodaje en una base militar estadounidense que simula ser una zona de guerra iraquí. Cuando se enamora de un soldado que interpreta a un insurgente, sus emociones no simuladas amenazan con hacer descarrilar la representación.",
+    "cover": "https://image.tmdb.org/t/p/w500/qurd8tG5E2T20QihO0ysaJCzAjL.jpg",
+    "trailerKey": "Ch5x7iM9cxM",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 19676,
+    "title": "Diez años después",
+    "year": "2012",
+    "duration": "100 minutos",
+    "director": "Jamie Linden",
+    "actors": [
+      {
+        "name": "Channing Tatum",
+        "photo": "https://image.tmdb.org/t/p/w185/4TpgnS6l8YUXSne9Av9nda6mjxY.jpg"
+      },
+      {
+        "name": "Jenna Dewan",
+        "photo": "https://image.tmdb.org/t/p/w185/8zZkN1ewGxN8MHiqB8lRmBle8yf.jpg"
+      },
+      {
+        "name": "Justin Long",
+        "photo": "https://image.tmdb.org/t/p/w185/7TGXeHw4o86IBm6xknQotpludXK.jpg"
+      },
+      {
+        "name": "Max Minghella",
+        "photo": "https://image.tmdb.org/t/p/w185/AhVDxsOOoAnwwVBL7ZY8W0mGsYJ.jpg"
+      },
+      {
+        "name": "Oscar Isaac",
+        "photo": "https://image.tmdb.org/t/p/w185/dW5U5yrIIPmMjRThR9KT2xH6nTz.jpg"
+      }
+    ],
+    "genre": "Comedia, Drama",
+    "rating": "5.8",
+    "telegramLink": "https://t.me/c/2474087426/19676",
+    "fileMessageId": "https://t.me/c/2474087426/19677",
+    "fileName": "Diez años después (2012).mkv",
+    "fileSize": "1,68 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 58547,
+    "plot": "Jamie Linden dirigirá la película a partir de un guión que él mismo ha escrito, centrándose su argumento en un grupo de amigos que se reúnen diez años después de su graduación en el instituto. Temple Hill y 33andOut Productions, la compañía de Tatum, producirán el filme.",
+    "cover": "https://image.tmdb.org/t/p/w500/wSJ2JweuOyjoWl5e18e0Mpk6mbR.jpg",
+    "trailerKey": "-k5y4bLU5X4",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 19678,
+    "title": "Desapariciones",
+    "year": "2003",
+    "duration": "137 minutos",
+    "director": "Ron Howard",
+    "actors": [
+      {
+        "name": "Cate Blanchett",
+        "photo": "https://image.tmdb.org/t/p/w185/vUuEHiAR0eD3XEJhg2DWIjymUAA.jpg"
+      },
+      {
+        "name": "Tommy Lee Jones",
+        "photo": "https://image.tmdb.org/t/p/w185/mCiZNRAzbnPojJEZwVZWLw9kzxR.jpg"
+      },
+      {
+        "name": "Evan Rachel Wood",
+        "photo": "https://image.tmdb.org/t/p/w185/oVp8ctWKjskREG5bPoMGL1NOGdt.jpg"
+      },
+      {
+        "name": "Jenna Boyd",
+        "photo": "https://image.tmdb.org/t/p/w185/tDMgyuY9KwFHpmJdqyi51aGOkCe.jpg"
+      },
+      {
+        "name": "Aaron Eckhart",
+        "photo": "https://image.tmdb.org/t/p/w185/5EFQvRHlpP1Iaw2e6vjOaBny6DV.jpg"
+      }
+    ],
+    "genre": "Suspense, Western, Aventura",
+    "rating": "6.3",
+    "telegramLink": "https://t.me/c/2474087426/19678",
+    "fileMessageId": "https://t.me/c/2474087426/19679",
+    "fileName": "Desapariciones (2003)(M1080)[Reybrena].m4v",
+    "fileSize": "1,84 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 12146,
+    "plot": "Maggie Gilkenson y sus dos hijas viven aisladas en una región boscosa del suroeste de los EE.UU. Cuando su hija mayor es secuestrada por un brujo indio con extraños poderes, Maggie no tiene más remedio que recurrir a su padre, un hombre que la abandonó siendo una niña. El chamán y sus hombres han secuestrado también a otras jóvenes, dejando una estela de horror y muerte. Maggie y su padre se lanzarán a una desesperada carrera para salvar a la chica antes de que cruce la frontera mexicana y desaparezca para siempre.",
+    "cover": "https://image.tmdb.org/t/p/w500/2y7OqCau4v6Baq7CtXo3L3kMyGt.jpg",
+    "trailerKey": "qp63X34jNB8",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 19680,
+    "title": "Nunca es tarde",
+    "year": "2015",
+    "duration": "106 minutos",
+    "director": "Dan Fogelman",
+    "actors": [
+      {
+        "name": "Al Pacino",
+        "photo": "https://image.tmdb.org/t/p/w185/m8HAAjq1T75JypKk0v1FFQn4ysZ.jpg"
+      },
+      {
+        "name": "Annette Bening",
+        "photo": "https://image.tmdb.org/t/p/w185/kGslMAWcpv8MKzODhDRDkFE0uX7.jpg"
+      },
+      {
+        "name": "Christopher Plummer",
+        "photo": "https://image.tmdb.org/t/p/w185/u0YBwss0ebEUp8sjRtQKnK2wZdR.jpg"
+      },
+      {
+        "name": "Jennifer Garner",
+        "photo": "https://image.tmdb.org/t/p/w185/eiX083VOa0RCGSgwENZgVi5MgDi.jpg"
+      },
+      {
+        "name": "Bobby Cannavale",
+        "photo": "https://image.tmdb.org/t/p/w185/wlp20ggyNI7x0xGUtTjC2Xl2XmD.jpg"
+      }
+    ],
+    "genre": "Música, Comedia, Drama",
+    "rating": "6.8",
+    "telegramLink": "https://t.me/c/2474087426/19680",
+    "fileMessageId": "https://t.me/c/2474087426/19681",
+    "fileName": "Nunca es tarde 2015.mkv",
+    "fileSize": "2,61 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 256924,
+    "plot": "Inspirada en una historia real, Al Pacino interpreta al envejecido rockero de los 70 Danny Collins, que a pesar de su edad no puede renunciar a su vida llena de excesos. Pero cuando su manager le descubre una carta sin entregar que le escribió John Lennon 40 años atrás, decide cambiar de rumbo y embarcarse en un inspirador viaje para redescubrir a su familia, encontrar el amor verdadero y comenzar un segundo acto.",
+    "cover": "https://image.tmdb.org/t/p/w500/yQXuEhpmZCseCwMxmNaVORHZif0.jpg",
+    "trailerKey": "d2U-MnSv8aw",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 19682,
+    "title": "El sendero de la traición",
+    "year": "1988",
+    "duration": "110 minutos",
+    "director": "Costa Gavras",
+    "actors": [
+      {
+        "name": "Debra Winger",
+        "photo": "https://image.tmdb.org/t/p/w185/iHZ2mZHEaNYFhEpnSguk043SKVE.jpg"
+      },
+      {
+        "name": "Tom Berenger",
+        "photo": "https://image.tmdb.org/t/p/w185/8PSsSsFI1EpEvxifq8rPe3412iv.jpg"
+      },
+      {
+        "name": "John Heard",
+        "photo": "https://image.tmdb.org/t/p/w185/zjhcxrCFK4q0C1gtVmeN8FeqCw0.jpg"
+      },
+      {
+        "name": "Betsy Blair",
+        "photo": "https://image.tmdb.org/t/p/w185/yY48dqk7UWxYZZsqiU6SGkrvCeP.jpg"
+      },
+      {
+        "name": "John Mahoney",
+        "photo": "https://image.tmdb.org/t/p/w185/paVSw7Brdp6MKa2j4UPukA0KHs3.jpg"
+      }
+    ],
+    "genre": "Suspense, Crimen, Drama",
+    "rating": "6.1",
+    "telegramLink": "https://t.me/c/2474087426/19682",
+    "fileMessageId": "https://t.me/c/2474087426/19683",
+    "fileName": "El sendero de la traición (1988) (WEB-DL 1080p).Castellano..mkv",
+    "fileSize": "2,79 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 31618,
+    "plot": "En un zona rural y ultraconservadora de Nebraska, Katie Phillips (Debra Winger) conoce a un hombre llamado Gary Simmons (Tom Berenger). En sus primeros encuentros Gary le parece un hombre entrañable, familiar y atractivo...",
+    "cover": "https://image.tmdb.org/t/p/w500/et7Is4beDsNypbvraNTgn2ItT6e.jpg",
+    "trailerKey": "2XTeI5KRG00",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 19684,
+    "title": "Banana Joe",
+    "year": "1982",
+    "duration": "96 minutos",
+    "director": "Steno",
+    "actors": [
+      {
+        "name": "Bud Spencer",
+        "photo": "https://image.tmdb.org/t/p/w185/cVbBoKxRDFOdDKwdpRmxVazDWlE.jpg"
+      },
+      {
+        "name": "Marina Langner",
+        "photo": "https://image.tmdb.org/t/p/w185/xPQfvtS3mX8l7IFkayq5umh81Ax.jpg"
+      },
+      {
+        "name": "Mario Scarpetta",
+        "photo": "https://image.tmdb.org/t/p/w185/eJ3Z44g4O9UEf0lmukofQEw7jLr.jpg"
+      },
+      {
+        "name": "Gianfranco Barra",
+        "photo": "https://image.tmdb.org/t/p/w185/a6Bms9jyF8drPdhP8vEh3YjCtgi.jpg"
+      },
+      {
+        "name": "Enzo Garinei",
+        "photo": "https://image.tmdb.org/t/p/w185/q3FbIE6fP6cAlT6OgMFknSyZfIe.jpg"
+      }
+    ],
+    "genre": "Acción, Comedia",
+    "rating": "6.7",
+    "telegramLink": "https://t.me/c/2474087426/19684",
+    "fileMessageId": "https://t.me/c/2474087426/19685",
+    "fileName": "banana.joe.1982.neo.mp4",
+    "fileSize": "3,91 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 11340,
+    "plot": "Banana Joe, un hombre que vive en una isla paradisíaca sin ningún tipo de actividad comercial, llega con su barco a un puerto, donde le dicen que para utilizar el barco necesita un permiso especial. Joe va a la ciudad para formalizar el permiso y allí descubre los avances de la vida moderna. Cuando regresa a la isla, se encuentra con algunos inversores de la peor calaña con los que acaba enfrentándose.",
+    "cover": "https://image.tmdb.org/t/p/w500/shYVnI5s8kbtpDcDMrAA7sHJQu0.jpg",
+    "trailerKey": "pE3gD4ihsWA",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "A"
+  },
+  {
+    "id": 19686,
+    "title": "Twin Peaks. El fuego camina conmigo",
+    "year": "1992",
+    "duration": "129 minutos",
+    "director": "David Lynch",
+    "actors": [
+      {
+        "name": "Sheryl Lee",
+        "photo": "https://image.tmdb.org/t/p/w185/4w6V09jri2rP6u1JkaEkZC76KLY.jpg"
+      },
+      {
+        "name": "Ray Wise",
+        "photo": "https://image.tmdb.org/t/p/w185/60313U01R1j9eueDBXiIh9o55RQ.jpg"
+      },
+      {
+        "name": "Mädchen Amick",
+        "photo": "https://image.tmdb.org/t/p/w185/Af47IaCUF9BYzmGBycZiKjqIwYf.jpg"
+      },
+      {
+        "name": "Dana Ashbrook",
+        "photo": "https://image.tmdb.org/t/p/w185/Aj2y03r4pEoyvr2Ed1m28aQNmMs.jpg"
+      },
+      {
+        "name": "Phoebe Augustine",
+        "photo": "https://image.tmdb.org/t/p/w185/dXyaG4uweBjtFs0gK9Rz5gJTLTq.jpg"
+      }
+    ],
+    "genre": "Drama, Misterio, Terror",
+    "rating": "7.5",
+    "telegramLink": "https://t.me/c/2474087426/19686",
+    "fileMessageId": "https://t.me/c/2474087426/19687",
+    "fileName": "twin.peaks.fuego.camina.conmigo.1992.1080p.x264.ac3.mkv",
+    "fileSize": "3,59 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 1923,
+    "plot": "Narra los últimos siete días de vida de Laura Palmer, por el día estudia pero por la noche es poseida por un espíritu cruel y pérfido que la sumerge en las drogas y el sexo.",
+    "cover": "https://image.tmdb.org/t/p/w500/4ae4pFtODwowHcierrmgjyzVejh.jpg",
+    "trailerKey": "wtM53AvjgYA",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "18"
+  },
+  {
+    "id": 19688,
+    "title": "Unicorn Wars",
+    "year": "2022",
+    "duration": "82 minutos",
+    "director": "Alberto Vázquez",
+    "actors": [
+      {
+        "name": "Jon Goiri",
+        "photo": null
+      },
+      {
+        "name": "Jaione Insausti",
+        "photo": null
+      },
+      {
+        "name": "Ramón Barea",
+        "photo": "https://image.tmdb.org/t/p/w185/7KJMpbljybgVMhHuNosECDrzact.jpg"
+      },
+      {
+        "name": "Txema Regalado",
+        "photo": null
+      },
+      {
+        "name": "Manu Heras",
+        "photo": null
+      }
+    ],
+    "genre": "Acción, Animación, Fantasía, Terror, Bélica",
+    "rating": "7.7",
+    "telegramLink": "https://t.me/c/2474087426/19688",
+    "fileMessageId": "https://t.me/c/2474087426/19689",
+    "fileName": "unicorn.wars.2022.1080p.x264.mkv",
+    "fileSize": "2,31 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 587092,
+    "plot": "El ejército osito adoctrina a jóvenes reclutas para la guerra que libran contra los unicornios y amenaza la seguridad del pueblo osito. Los hermanos Azulín y Gordi, junto a un inexperto grupo de reclutas, serán enviados a una peligrosa misión para salvar el Bosque Mágico. ¿Estarán los ositos preparados para ello?",
+    "cover": "https://image.tmdb.org/t/p/w500/joOEYpfltqoqkaiQio24TUTntGM.jpg",
+    "trailerKey": "tMBH3V7i4HU",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": ""
+  },
+  {
+    "id": 19690,
+    "title": "50 primeras citas",
+    "year": "2004",
+    "duration": "99 minutos",
+    "director": "Peter Segal",
+    "actors": [
+      {
+        "name": "Adam Sandler",
+        "photo": "https://image.tmdb.org/t/p/w185/iTMnXrPfC1rmom6a9q4hy6YSJWG.jpg"
+      },
+      {
+        "name": "Drew Barrymore",
+        "photo": "https://image.tmdb.org/t/p/w185/8qvMFslwrC3w1OwJYqE3mHPvffr.jpg"
+      },
+      {
+        "name": "Rob Schneider",
+        "photo": "https://image.tmdb.org/t/p/w185/nGHHon86e0rxVV1GVMRuKheqf6L.jpg"
+      },
+      {
+        "name": "Sean Astin",
+        "photo": "https://image.tmdb.org/t/p/w185/As3ctGUtBYmG4zj4Ifyrcqd71HP.jpg"
+      },
+      {
+        "name": "Lusia Strus",
+        "photo": "https://image.tmdb.org/t/p/w185/egCUIOKltvYpJEB7rdeLIyBDv57.jpg"
+      }
+    ],
+    "genre": "Comedia, Romance",
+    "rating": "6.9",
+    "telegramLink": "https://t.me/c/2474087426/19690",
+    "fileMessageId": "https://t.me/c/2474087426/19691",
+    "fileName": "50.primeras.citas.2004.1080p.mp4",
+    "fileSize": "3,91 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 1824,
+    "plot": "Henry Roth (Adam Sandler) es un veterinario marino que vive en Hawái y sale con muchas mujeres. Un día conoce a Lucy Whitmore (Drew Barrymore), una artista que tiene amnesia y no recuerda nada al día siguiente. Henry se enamora de ella y trata de hacer que se enamore de él cada día, inventando nuevas formas de llamar su atención. Pero tendrá que enfrentarse a varios obstáculos, como el ex novio de Lucy, el padre de ella y el olvido de la chica.",
+    "cover": "https://image.tmdb.org/t/p/w500/iuBSUp33aTqXXRokt4v2wZrsqcj.jpg",
+    "trailerKey": "17KJk3ErIx0",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "7"
+  },
+  {
+    "id": 19692,
+    "title": "Good Morning, Vietnam",
+    "year": "1987",
+    "duration": "121 minutos",
+    "director": "Barry Levinson",
+    "actors": [
+      {
+        "name": "Robin Williams",
+        "photo": "https://image.tmdb.org/t/p/w185/lu0gIoH4Bi2CiuMc6WHF9ZIK4PS.jpg"
+      },
+      {
+        "name": "Forest Whitaker",
+        "photo": "https://image.tmdb.org/t/p/w185/4w7l5JUwnwFNBy7J93ZwYN1nihm.jpg"
+      },
+      {
+        "name": "Tom T. Tran",
+        "photo": "https://image.tmdb.org/t/p/w185/xSAv4pTPmP8FKG0nP2qQXVBJPAU.jpg"
+      },
+      {
+        "name": "จินตหรา สุขพัฒน์",
+        "photo": "https://image.tmdb.org/t/p/w185/kY6nSy9R2n0VhIdTNkKbhjS1uMI.jpg"
+      },
+      {
+        "name": "Bruno Kirby",
+        "photo": "https://image.tmdb.org/t/p/w185/rCYOMk34rqf28KusLKi002RNbFg.jpg"
+      }
+    ],
+    "genre": "Comedia, Drama, Bélica",
+    "rating": "7.3",
+    "telegramLink": "https://t.me/c/2474087426/19692",
+    "fileMessageId": "https://t.me/c/2474087426/19693",
+    "fileName": "good.morning.vietnam.1987.1080p.x264.ac3.mkv",
+    "fileSize": "3,01 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 801,
+    "plot": "Vietnam. 1965. Un pinchadiscos de la radio, Adrian Cronauer, es enviado a Saigón para trabajar en la emisora del ejército norteamericano. En contraste con sus aburridos antecesores, Cronauer es pura dinamita, sus comentarios irreverentes, sus tacos e improperios y sus críticas al vicepresidente, le hacen ganarse el aprecio de las tropas. Sin embargo su superior el teniente Hauk no es de la misma opinión.",
+    "cover": "https://image.tmdb.org/t/p/w500/gsh0fhNQZ6O1ZYsDIt3THtBxoeP.jpg",
+    "trailerKey": "JnBXv3W0arQ",
+    "sagaId": null,
+    "sagaName": null,
+    "sagaPoster": null,
+    "ageRatingSpain": "APTA"
+  },
+  {
+    "id": 19694,
+    "title": "Las nuevas desventuras de Cliff Booth",
+    "year": "2026",
+    "duration": "141 minutos",
+    "director": "David Fincher",
+    "actors": [
+      {
+        "name": "Brad Pitt",
+        "photo": "https://image.tmdb.org/t/p/w185/8xILyan6Oq4ExyG3doASX7EcGbS.jpg"
+      },
+      {
+        "name": "Elizabeth Debicki",
+        "photo": "https://image.tmdb.org/t/p/w185/rQfaJSFkOWDrANc1G6liK9O4wy3.jpg"
+      },
+      {
+        "name": "Scott Caan",
+        "photo": "https://image.tmdb.org/t/p/w185/67V8YrMglGzvuTOZGpqygDhNK1z.jpg"
+      },
+      {
+        "name": "Yahya Abdul-Mateen II",
+        "photo": "https://image.tmdb.org/t/p/w185/aBDebGZs2pAucyaK4EhHVJGm0Xu.jpg"
+      },
+      {
+        "name": "Carla Gugino",
+        "photo": "https://image.tmdb.org/t/p/w185/xKPwDM7wIxi9RghhTJRDWgbkz25.jpg"
+      }
+    ],
+    "genre": "Comedia, Drama, Crimen",
+    "rating": "7.4",
+    "telegramLink": "https://t.me/c/2474087426/19694",
+    "fileMessageId": "https://t.me/c/2474087426/19695",
+    "fileName": "Las nuevas desventuras de Cliff Booth (2026).mp4",
+    "fileSize": "3,90 Gb",
+    "isFavorite": false,
+    "tmdb_synced": true,
+    "tmdbId": 1457866,
+    "plot": "Ocho años después de los eventos de \"Érase una vez en... Hollywood\", Cliff Booth regresa a un Los Ángeles cambiante. Ahora trabajando como \"fixer\" en las sombras del sistema de estudios de Hollywood, Cliff se verá envuelto en una peligrosa red de secretos, crímenes y traiciones que pondrán a prueba todo lo que conoce sobre lealtad y supervivencia.",
+    "cover": "https://image.tmdb.org/t/p/w500/f126CpntAx0nRH2E27nIE3ocZJe.jpg",
+    "trailerKey": "fJH-wfSXnWg",
+    "sagaId": 1458846,
+    "sagaName": "Once Upon a Time in... Hollywood Collection",
+    "sagaPoster": "https://image.tmdb.org/t/p/w500/ifmCtmyNsyMiQtM6d3JWdJtq4vQ.jpg",
+    "ageRatingSpain": "16"
   }
 ]
